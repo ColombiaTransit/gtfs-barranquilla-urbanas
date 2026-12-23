@@ -6,7 +6,7 @@ GTFS feed for the city buses (*transporte público colectivo*) of Barranquilla, 
 
 This feed is unofficial. Lines, headways and most stops come from the Área Metropolitana de Barranquilla (AMB). The hours are partly estimated and all passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/releases/latest) list all routes and assumptions.
 
-Transmetro is in [gtfs-barranquilla](https://github.com/ColombiaTransit/gtfs-barranquilla). Stops that are the same in both feeds have the same `stop_id`.
+Transmetro is in [gtfs-barranquilla](https://github.com/ColombiaTransit/gtfs-barranquilla). Stops that are the same in both feeds have the same `stop_id`. That repository also publishes [both feeds in one file](https://github.com/ColombiaTransit/gtfs-barranquilla/releases/latest/download/gtfs-barranquilla-metropolitana.zip), which is best for a trip planner.
 
 ## Building and releasing
 
