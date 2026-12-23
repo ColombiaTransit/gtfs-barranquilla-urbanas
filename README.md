@@ -1,54 +1,37 @@
-# GTFS Barranquilla Urbanas
+# GTFS Barranquilla city buses (TPC)
 
-Research repository for a **static GTFS feed for traditional collective bus transport (TPC)** in the Barranquilla metropolitan area, Colombia. **This is not the Transmetro GTFS feed.**
+GTFS feed for the city buses (*transporte público colectivo*) of Barranquilla, Soledad, Malambo, Galapa and Puerto Colombia in Atlántico, Colombia: 94 routes of 23 companies.
 
-> **Canonical register policy (November 5, 2026):** [Canonical register architecture](docs/canonical_register_architecture.md) governs the build. The generator reads service frequencies and dispatch windows exclusively from `build/registries/route_service.csv`, produced during the workflow. Historical staging and source files provide evidence and quality assurance, not alternative operational inputs.
+**Download:** https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/releases/latest/download/gtfs-barranquilla-urbanas.zip
 
-## Current research status
+This feed is unofficial. Lines, headways and most stops come from the Área Metropolitana de Barranquilla (AMB). The hours are partly from 2020 and all passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/releases/latest) list all routes and assumptions.
 
-**Research-grade GTFS model — not yet verified for public release.** Figures below are from the most recent confirmed successful build, [run 42166319999](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/actions/runs/42166319999), before subsequent changes were revalidated.
+Transmetro is in [gtfs-barranquilla](https://github.com/ColombiaTransit/gtfs-barranquilla). Stops that are the same in both feeds have the same `stop_id`.
 
-| Item | Last confirmed result |
-|---|---|
-| Registered routes / variants | 97 |
-| Generated routes | 73 (23 SIU stop-sequence routes; 50 KMZ-based continuous-boarding routes) |
-| Missing routes | 24 (13 dispatch-window/service holds, 9 geometry mappings, 2 invalid or multipart geometries) |
-| Generated stops | 2,781 |
-| Generated trips | 146, including holiday templates |
-| MobilityData GTFS Validator | 0 errors; warnings remain under review |
+## Building and releasing
 
-Recent unverified changes include provisional 05:00–21:00 dispatch windows for 13 selected routes, display-name normalization for stops, and moving B11-B-4192 and C4-4135 to KMZ-based continuous boarding. **Do not treat these changes as validated until the next workflow report is reviewed.**
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
+```
 
-## Modelling and source policies
+This writes `build/gtfs-barranquilla-urbanas.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
-- Official AMB resolutions are the primary evidence for authorized peak and off-peak headways. Operational service is not independently verified.
-- Missing or invalid dispatch windows for 13 explicitly selected routes may use a **provisional** 05:00–21:00 model; original source values are preserved.
-- No reliable weekday-versus-weekend headway breakdown is currently available. The daily and holiday schedule assumptions are provisional.
-- Official KMZ geometry is preferred. Do not automatically assign a base-route KMZ to unresolved A/B variants.
-- **SIU routes with verified stop order and coordinates can be generated without a shape.** Leave `shape_id` empty and do not enable continuous pickup/drop-off.
-- **KMZ-only routes** may use continuous boarding along a valid, correctly matched shape, with explicitly documented modelled travel times.
-- Routes lacking both usable SIU stop sequences and valid variant geometry remain excluded pending source review.
-- Preserve raw source evidence and provenance. Do not invent stop coordinates, official schedules, or variant directions.
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-## Build and validation
+*Refresh AMB sources* reads the route maps and SIU again and saves them as an artifact. Start it by hand. It does not change the feed.
 
-Run [Build GTFS v2 with Flex and GTFS-RT contract](.github/workflows/build-gtfs-v2.yml) from GitHub Actions. The workflow refreshes the KMZ manifest, consolidates route service inputs, builds the research GTFS feed, runs the MobilityData validator, and uploads QA artifacts.
+## Research
 
-The generated feed is **not automatically approved for publication**. Review `build/gtfs-v2/first_version_route_coverage.csv`, `first_version_missing_routes.csv`, `first_version_summary.json`, and the validator report from the workflow artifact.
+- [Route maps](research/amb_route_maps/), [stops and routes of SIU](research/siu/) and [data from the resolutions](research/amb_resolutions/)
+- [Headway and hours per route, with the source](research/route_service.csv)
+- [Which resolution counts for each route](research/amb_resolution_chains_gtfs_consolidated_2026-11-04.md) (in Dutch)
 
-## Documentation and source registers
+The full research of November 2026 is in the [history](https://github.com/ColombiaTransit/gtfs-barranquilla-urbanas/tree/34b2b47). Some research files point to files that are only there.
 
-- [Canonical register architecture](docs/canonical_register_architecture.md)
-- [GTFS v2 generator design](docs/gtfs-generator-v2-design-2026-11-05.md)
-- [Geometry validator review and deferred shape work](docs/validator_geometry_review_2026-11-06.md)
-- [Closure of legal/source research phase](docs/amb_research_phase_closure_2026-11-04.md)
-- [Source register](docs/bronregister.md)
-- [SIU route and stop research](docs/siu_sibus_mht_route_stop_analysis_2026-11-03.md)
-- [Stop data inventory](docs/stop_data_inventory_2026-11-03.md)
-- [Operator and resolution research](docs/amb_bedrijven/README.md)
+## Next steps
 
-Official AMB transport source: https://www.ambq.gov.co/transporte/transporte-publico-colectivo/
-
-## Documentation language
-
-**English is the required language for public-facing documentation, including the README, research notes, QA summaries, and workflow descriptions.** Preserve Spanish names of operators, routes, legal acts, and original quoted source material. Technical GTFS fields, file paths, identifiers, and source records must not be translated. Historical documentation is being migrated; some archived research notes may still contain Dutch text.
+- Find the current hours, above all for the routes that now end at 15:00 or 16:00.
+- Find out if PT4 and PT5 keep their streets after 21 December 2026.
+- Find the maps of the B variants of PT2, PT3, PT4 and PT5.
+- Link the SIU route *Villa San Pablo* to an AMB code.
