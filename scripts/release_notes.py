@@ -51,7 +51,7 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 - **Peak:** 07:00-09:00 and 17:00-20:00 on weekdays. The resolutions do not say which hours are peak.
 - **Weekends and public holidays:** the hours of a weekday with the off-peak headway. No source gives a separate service.
 - **Other stops:** {source['estimated']} stops are placed near street crossings where no known stop was found.
-- **Stops of SIU on other routes:** SIU gives the stops of 31 routes. The other routes use the same stops where they follow the same street in the same direction.
+- **Stops of SIU on other routes:** SIU gives the stops of 33 routes. The other routes use the same stops where they follow the same street in the same direction.
 - **Travel time:** 15 km/h. This is the middle value that follows from the number of buses and the headway in the resolutions.
 - **Turning point:** every route is one loop. The bus shows another destination from the point that is furthest away.
 
