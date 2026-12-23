@@ -66,7 +66,7 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 - **PT2, PT3, PT4 and PT5:** the resolutions give a headway for variant A and one for variant B. Only PT2 has both variants in this feed, so buses can come more often than shown.
 - **A4 and D8:** the maps of the AMB have loose pieces. They were joined with the street list of the resolution (A4) or the ends of the pieces (D8).
 - **C5** has the code 4135 on the page of the AMB and 4136 in the resolution.
-- **Reuse of the SIU data:** the AMB does not say under which terms the stops may be used.
+- **Terms of use:** the source of the lines, headways and most stops is the Área Metropolitana de Barranquilla (AMB). Its [terms](https://www.ambq.gov.co/condiciones-de-uso/) allow non-commercial use with credit to the source. Commercial use needs written permission from the AMB. The terms do not mention SIU, where the stops come from.
 - **Fares** are not included.
 
 ## Routes
