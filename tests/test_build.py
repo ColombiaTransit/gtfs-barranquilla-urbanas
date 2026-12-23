@@ -101,7 +101,7 @@ class FeedTests(unittest.TestCase):
         share = sum(s in ("siu", "transmetro") for s in self.source.values()) / len(self.source)
         self.assertGreater(share, 0.7)
         # Stops shared with Transmetro have the ID of its feed.
-        self.assertGreater(sum(s.startswith("stop_") for s in self.stops), 150)
+        self.assertGreater(sum(s.startswith("stop_") for s in self.stops), 240)
 
     def test_public_names(self):
         for s in self.t["stops"]:

@@ -1,7 +1,6 @@
 stop_id,stop_name,lat,lon,source
 SIU_000d4116-e2cb-4358-b2b2-943af196d25c,Vía 40 con Calle 58,11.003042,-74.785909,siu
 SIU_001a7e02-2a9d-4b55-b4e1-a667c92022d0,Cancha la Magdalena (Calle 38B),10.943414,-74.793922,siu
-SIU_00325933-3b2a-42b6-9321-4976dc7450af,Curaduría Urbana N° 1 (Vía 40),11.012431,-74.792857,siu
 SIU_003355e2-9be9-4a98-9458-e416c3f462d6,Calle 143C con Carrera 29D,10.958659,-74.866695,siu
 SIU_004e8edc-0d94-4456-ab77-340925bcba79,Mutual Ser EPS (Cordialidad),10.953216,-74.809015,siu
 SIU_0055a6e3-bec4-4a53-90ac-fcaa8b3e2c1a,Entrada Muelle Monomeros (Vía 40),11.037233,-74.817143,siu
@@ -23,7 +22,6 @@ SIU_00f1bfdd-5faf-4baf-ab2e-adf26db420fa,Salida Calzada los Robles (Circunvalar)
 SIU_00f4d7c5-8e61-488b-b1d4-c42981ba4a4b,Entrada Carrera 46 (Circunvalar),11.012890,-74.839939,siu
 SIU_01044a88-d88a-4e6f-b9e8-3a04280b6177,Cordialidad con Calle 75A,10.946450,-74.819526,siu
 SIU_010e34da-040b-49c0-ba4f-8e109991dfae,Homecenter (Calle 100),11.016350,-74.830312,siu
-SIU_01167da3-6ab9-4862-aa1c-99ec651a2adf,Calle 70C con Calle 26D,10.976270,-74.809834,siu
 SIU_013bd0d7-c53f-4767-a43e-c5cf710da436,Sabor Criollo (Calle 83),10.916917,-74.820010,siu
 SIU_014ed84b-7af3-4fb4-b2fc-64a770137dd3,Colegio San Roque (Calle 30),10.975144,-74.777843,siu
 SIU_015a97e1-5f95-4d76-92a0-bc5da0e7f4fd,Terminal de Transporte (Calle 54),10.908515,-74.792277,siu
@@ -55,7 +53,6 @@ SIU_02a0bb76-b783-4b1e-8097-92e1d6cf0d96,Parque San Vicente de Paul (Carrera 16)
 SIU_02aa29e9-d934-44ff-893b-1615acf071e3,CC Único (Calle 74),10.989566,-74.811438,siu
 SIU_02ac3fab-644f-4a60-bdd5-e497210e1bf0,Murillo con Carrera 15E,10.912703,-74.799055,siu
 SIU_02c68b03-3845-4fe9-b381-c1160bc96f4d,Carrera 58 con Calle 75,11.003843,-74.800315,siu
-SIU_02ca1224-1a61-44c8-8c58-3a788bc16e18,Olímpica Carrera 43,10.997290,-74.817288,siu
 SIU_02d41c69-4f10-471a-ab01-6e9de2cbb2e7,Casa de Dios En la Roca Vuelta (Calle 83),10.919970,-74.818775,siu
 SIU_02e5879f-6c49-4b06-aadf-4c92e47a26e5,Calle 77 con Carrera 12C,10.911647,-74.813312,siu
 SIU_02ebcd12-118d-4f91-ba7a-a9ecd1d515c8,Calle 108 con Carrera 14,10.968705,-74.834236,siu
@@ -159,7 +156,6 @@ SIU_074e0b09-d7ba-4e9a-93ea-d0ffa2249c02,Estadio Moderno (Calle 30),10.963817,-7
 SIU_075a8f40-904c-48ff-878b-45af45f1ce6f,Conjunto Villa de Andalucía (Carrera 65),11.016327,-74.812338,siu
 SIU_075ce759-f79f-47f6-be5d-0b08647db49b,Subestación Oasis (Calle 75),11.009330,-74.795673,siu
 SIU_076805a4-a97a-4980-a095-05765f4241a2,Calle 72 con Carrera 59,11.001964,-74.797472,siu
-SIU_0778a37f-455a-4778-ad6c-99dd9192902d,Calle 76 con Carrera 74,11.013828,-74.794803,siu
 SIU_077f99f6-4ba4-40cb-b70d-5987279b3c0d,Calle 83 con Carrera 21D,10.973143,-74.823802,siu
 SIU_07a0e110-b1eb-4d60-a082-67c334bc453d,Calle 18 con Carrera 50,10.942664,-74.770208,siu
 SIU_07aaad80-9d9b-4ad6-bcbf-3b73d6eb878d,Calle 87 con Carrera 9C,10.954435,-74.824416,siu
@@ -168,7 +164,6 @@ SIU_07f104c5-1e84-4f18-9df8-a4575b517d60,Parroquia Santa María (Cordialidad),10
 SIU_07f3ce7f-5188-4197-b62c-299d14ef7cdb,EDS Biomax (Circunvalar),10.930502,-74.784177,siu
 SIU_08247a69-11fc-4ff8-a7bb-192cef21facc,Carrera 4 con Calle 34C,10.939320,-74.788597,siu
 SIU_082c472a-d45c-4bcd-a8a2-4976ddd5ac5d,Carrera 21 con Calle 45E,10.962240,-74.794298,siu
-SIU_0844c348-0128-4ecc-a3d3-00a144078ffa,Carrera 38 con Calle 69C,10.983919,-74.805808,siu
 SIU_0851c2ad-dc46-4487-a4eb-38a94a48b2aa,U. Simón Bolívar (Calle 59),10.994153,-74.792521,siu
 SIU_08611a2e-2cb2-4c6a-b5bc-ce95a74bc242,Entrada Villa del Portal (Murillo),10.897187,-74.803437,siu
 SIU_08706f38-b69a-4863-8f69-59015a6831dc,Tienda Mantaceromania (Calle 70B),10.976605,-74.808623,siu
@@ -217,7 +212,6 @@ SIU_0a7df43e-0df2-430b-86a8-cfe5afb0833a,Ferretería el Puente (Circunvalar),10.
 SIU_0a8c1eb8-5dcf-49e2-a2e0-c99d99b3c6cb,Parque de las Nieves (Calle 24),10.955979,-74.779220,siu
 SIU_0a958db6-7414-4213-8c03-f39fbbaa4a63,Salida San Pedro Alejandrino (Circunvalar),10.950671,-74.834391,siu
 SIU_0a996eb4-2f77-4c2d-932e-c6ce161c43f6,Entrada el Oasis (Calle 30),10.911924,-74.772655,siu
-SIU_0aa08ece-21e3-4825-a133-6037e28af178,Puerta de Oro (Vía 40),11.023246,-74.800950,siu
 SIU_0ab89015-874f-4167-acb2-6080dae8b28f,Carrera 10 con Calle 58,10.956504,-74.808939,siu
 SIU_0abe609a-6ec4-4940-9a1c-77173660edf7,Carrera 27 con Calle 73,10.978534,-74.813218,siu
 SIU_0ac177dd-1e63-42c2-82d1-4e80215299da,Tienda el Binomio de Oro (Calle 46),10.941077,-74.802641,siu
@@ -339,7 +333,6 @@ SIU_0fa8fa2f-9090-4824-91ba-5ae870454d9a,Entrada Villa de Porta 1 (Murillo),10.8
 SIU_0faf3609-0aa8-48a7-bb85-6dc95f608842,Calle 80B con Carrera 39,10.987279,-74.821799,siu
 SIU_0fb288b9-9010-427d-a12a-9e5faf769ad8,Circunvalar - Calle 104,10.932093,-74.833375,siu
 SIU_0fba123c-e826-43f4-a860-07a6706dcd67,Carrera 38 con Calle 70,10.984738,-74.808588,siu
-SIU_0fbfe42c-c183-4685-80ed-846fdca671fe,CC Murillo Plaza (Carrera 43),10.983045,-74.786532,siu
 SIU_0fe4e640-3412-45ea-be47-4029b5ce5245,Calle 72 con Carrera 38B,10.986407,-74.810111,siu
 SIU_0feca574-72ea-4e11-bf54-e79636549117,Carrera 38 con Calle 52,10.981263,-74.792731,siu
 SIU_0ff375cb-026c-4b35-921b-354cbb07e510,Calle 53D con Carrera 33,10.978182,-74.795391,siu
@@ -372,7 +365,6 @@ SIU_117494dd-b123-4a0e-aa8d-9f9290b19ccd,IED Jesús Maestro (Calle 54),10.902045
 SIU_117ea869-2721-4e03-9122-aa22dafbc4b7,Los Cocos (Calle 37),10.960686,-74.787736,siu
 SIU_1184fa1c-a33a-4809-a2d3-69177ab9f3ef,Tiendas ARA (Avenida el Platanal),10.907786,-74.774716,siu
 SIU_1188cc33-0e21-4764-b5f1-1b763dda72fe,Calle 72 con Carrera 38B,10.986846,-74.809927,siu
-SIU_119713f8-0384-4fe9-8fe3-283e97a38afd,Clínica la Merced (Carrera 38),10.983542,-74.798773,siu
 SIU_11b5a7c3-de3f-4405-ac21-7365b2367e9b,Av. Simón Bolívar con Carrera 4B,10.941741,-74.778069,siu
 SIU_11b88dc0-f5a0-4efb-bd9f-b81c3ab89c8e,Entrada Olivos II (Circunvalar),10.974406,-74.836498,siu
 SIU_11c08845-d247-4df2-93c6-a29137239780,Calle 30 con Carrera 39,10.977284,-74.776597,siu
@@ -407,7 +399,6 @@ SIU_13160251-8512-41a0-850c-95cebb3d5d15,Homecenter (Carrera 53),11.014920,-74.8
 SIU_132a2138-1620-4768-ac83-16c6f4485c9e,Calle 68 con Carrera 6 Sur,10.927799,-74.815968,siu
 SIU_1337d6ad-41c1-408a-a147-ba2d9bcdba72,Salida los Olivos (Circunvalar),10.973875,-74.836467,siu
 SIU_134239d1-7805-4ad2-84ce-27f191648286,Calle 87 con Carrera 8B,10.953309,-74.823721,siu
-SIU_1345d232-ef6d-4803-9031-e7fc560a8922,Calle 76 con Carrera 60,11.006949,-74.799958,siu
 SIU_13464529-ee19-438b-acdf-a85a20c8e232,Conjunto Residencial Koralia (Calle 134),10.955111,-74.858265,siu
 SIU_134764ce-405d-46d8-bb5d-eb0555bcfdf5,Calle 119 con Carrera 11K,10.961566,-74.842314,siu
 SIU_135541e3-f644-482b-92d8-cc92a4211859,Estación de Bomberos las Flores (Circunvalar),11.033821,-74.830398,siu
@@ -461,7 +452,6 @@ SIU_15986ba5-2b56-4803-b73d-4d30f4bc8608,Tienda el Aeropuerto (Carrera 13),10.96
 SIU_1599aad3-ac96-458f-a364-4f2ad694554b,Salida Puente Cordilidad (Circunvalar),10.944066,-74.833590,siu
 SIU_15c9725f-7f76-4ea7-abfa-23109ab46f61,IED Jesús Maestro Fe y Alegría (Calle 51B),10.933381,-74.811658,siu
 SIU_15daebad-d7b4-444a-a15f-8c0885f43a12,Calle 72 con Carrera 54,10.999330,-74.801224,siu
-SIU_15defc66-e25a-4d08-8162-afe721aa7982,Entrada Country Club (Calle 76),11.004081,-74.803924,siu
 SIU_15e24eca-1363-4ce3-ba45-1acc534ba4cc,Parqueadero Carrera 38,10.971558,-74.864086,siu
 SIU_15e67ee5-5f87-448f-b3ff-9b1d45c9ed88,Av. Simón Bolívar con Carrera 5C,10.944259,-74.776680,siu
 SIU_15fe7bd1-a30a-4840-b807-d8b6a328a579,Entrada A los Trupillos (Calle 30),10.958561,-74.785378,siu
@@ -555,11 +545,9 @@ SIU_1a04b58c-a0d0-476d-8262-e0e635788fed,Carrera 21 con Calle 35,10.959628,-74.7
 SIU_1a107f09-13d0-40b1-bc65-2e24bb442cae,Entrada Calle 96 (Circunvalar),10.928170,-74.828319,siu
 SIU_1a21ff14-fe85-45fd-a67d-a3c38efbea39,Coolechera la 17 (Calle 17),10.955082,-74.774077,siu
 SIU_1a331cd7-5148-45eb-9fee-060db253af16,Entrada Glorieta las Flores (Circunvalar),11.037733,-74.826890,siu
-SIU_1a4a18be-fcd1-4d6d-8024-f32e1afb3c22,Club de Leones (Carrera 38),10.983261,-74.803118,siu
 SIU_1a503679-810c-4a86-b4a5-f3c4c9255abc,Salida las Granjas (Circunvalar),10.925179,-74.821995,siu
 SIU_1a614859-40d7-42f5-aab1-d5f2379cd84a,Urbanización Doña Manuela,10.897528,-74.789927,siu
 SIU_1a6979f9-04bb-4a93-8b5b-ae838ca03729,CC Lyd House (Calle 98),11.016479,-74.824737,siu
-SIU_1a6ef317-732d-4e69-be9a-0468bbddedae,Parque Central (Carrera 43),10.983887,-74.789885,siu
 SIU_1a858bf3-0100-4e01-a44e-5a77e5fdefdb,Puente Peatonal el Pueblito (Circunvalar),10.965335,-74.838534,siu
 SIU_1a978a98-4a03-4507-afab-46906e513029,Entrada Villa San Carlos (Circunvalar),10.934126,-74.834169,siu
 SIU_1a981080-c45f-467b-9811-4bab3a7f684a,Circunvalar - Calle 46,10.923327,-74.803208,siu
@@ -589,10 +577,8 @@ SIU_1ba23d61-238f-4984-95d0-958999afb544,Parque Salamanca (Calle 18),10.932268,-
 SIU_1ba48a97-fc23-4ed9-98c5-9f1499ff8cf1,Avenida el Platanal con Calle 37,10.906727,-74.774864,siu
 SIU_1ba69fa2-d68a-460c-be7d-cfd170e9ac7c,Calle 12 con Carrera 2,10.855498,-74.779897,siu
 SIU_1ba8390a-fb6d-4230-9e3b-3c0510df4fb4,Conjunto Vipa Verde Torres Verdes (Carrera 9G),10.959068,-74.855786,siu
-SIU_1bb1a3a9-1fa0-42ca-a6cb-c6bc73dc485d,Carrera 38 con Calle 54,10.981892,-74.794954,siu
 SIU_1bbda347-7121-4594-a291-d7ac0afa1c5e,Salud Total (Calle 30),10.922419,-74.776839,siu
 SIU_1bc9364b-71f6-4a29-a8e7-22f2f7a79dfa,Alcaldía de Malambo (Calle 11),10.862741,-74.773635,siu
-SIU_1bdbdbb3-54c6-4944-8d43-685f2fd42fbc,Carrera 38 con Calle 69C,10.983940,-74.805823,siu
 SIU_1be4e86a-64ac-4824-ba39-9e70235e7ef4,Carrera 21 con Cordialidad,10.963117,-74.795174,siu
 SIU_1bf3001d-3963-40d1-b869-11e6d658a070,Conjunto Alto de Campo Alegre (Calle 84B),10.989835,-74.828175,siu
 SIU_1bf6ee6a-aa20-4ebb-8089-414c6d5687d0,Parque la Virgen del Carmen (Calle 47),10.930222,-74.806598,siu
@@ -645,7 +631,6 @@ SIU_1eaa2d1b-0010-43c5-b3cc-4658c331dc07,Parque Jairo Cepeda (Carrera 59B),11.00
 SIU_1ebf45e4-0dbd-4636-8e89-13faadb9ce7c,Calle 17 con Carrera 28,10.965099,-74.775284,siu
 SIU_1ec046f6-78aa-46b9-a6c1-2696840d1f76,Calle 119 con Carrera 11K,10.961588,-74.842316,siu
 SIU_1ec33245-3026-4bad-82ce-ae48a8df6369,Carrera 15 con Calle 69,10.963725,-74.813005,siu
-SIU_1edd666a-1bba-4226-a73e-0678553a01d3,Calle 58E con Carrera 1D (Manuela Beltrán),10.893256,-74.795811,siu
 SIU_1ee46e5b-3c72-4207-9e75-f0d29fd88fe5,Conjunto Álamos del Caribe (Carrera 9G),10.961830,-74.860025,siu
 SIU_1ee81c63-56e4-451f-80be-0d4a9c50871f,Plaza del Sol (Carrera 37),10.926429,-74.779875,siu
 SIU_1eecbdcd-7490-47d2-9c1a-2538ce4d6848,Carrera 42B1 con Calle 90,10.996114,-74.829404,siu
@@ -663,9 +648,7 @@ SIU_1fa5e1af-f497-401c-aec7-e36248980f17,Cordialidad con Carrera 21,10.963220,-7
 SIU_1faa7e2d-eee1-4ecf-acdf-5ec47277ca6e,EDS Miramar (Circunvalar),11.006815,-74.841990,siu
 SIU_1fbc4d2c-a0cf-4552-ae8c-65aa0ca8e1bf,Carrera 18 con Calle 61C,10.917087,-74.798468,siu
 SIU_1fbc5c27-e70f-4b39-983f-cfaa3aac79f8,Politécnico Colombiano (Carrera 38),10.986771,-74.820354,siu
-SIU_1fcda051-b9f3-474f-86ba-e53628c9fe4f,Carrera 38 con Calle 74,10.985683,-74.812076,siu
 SIU_1fdc1e68-527c-4cd8-88ca-49f01ec30b8b,Calle 76 con Carrera 6F,10.948535,-74.821802,siu
-SIU_1fe4b0f1-8e69-4b7e-96ba-ba6077df23ac,Mercedes Benz (Vía 40),11.017872,-74.796640,siu
 SIU_1ff20a0b-791f-4592-a880-dc949d1a01c6,Nuevo Colegio del Prado (Calle 76),11.007881,-74.799105,siu
 SIU_1ff503b5-602b-44d1-9778-95c08374968d,Entrada Soledad 2000 (Calle 30),10.920746,-74.776294,siu
 SIU_1ffe66c0-3089-4683-882b-1b0492cc5941,Compás (Vía 40),11.035825,-74.814847,siu
@@ -673,7 +656,6 @@ SIU_20138ca1-a0de-4724-95dd-8919b84c10e6,Parque Cementerio Central (Calle 21),10
 SIU_2019cae9-4820-407b-a8a3-e29096c09466,Calle 70 con Carrera 58,10.999898,-74.797795,siu
 SIU_201a6bf1-9648-4358-8bb6-3dd907a50ac6,Entrada la Pradera (Circunvalar),10.980475,-74.836188,siu
 SIU_202420c2-3ba9-4113-be11-a5b6d661e0af,EDS los Olivos (Circunvalar Retorno),10.975439,-74.836119,siu
-SIU_202beb35-e255-431d-919d-a16a774abff8,Carrera 38 con Calle 58,10.982714,-74.796917,siu
 SIU_20491ef9-7bf4-4db1-88db-d83cc2a50f5e,Bodegas el Pueblito (Circunvalar),10.962874,-74.838212,siu
 SIU_204f3559-0770-4504-a089-6491569b00f9,Murillo con Carrera 15E 2a Vuelta,10.913045,-74.799204,siu
 SIU_20515b09-28c1-4e2a-9af6-c4ef21a8761d,Los Cocos (Calle 38),10.960488,-74.788742,siu
@@ -684,12 +666,10 @@ SIU_20839209-542d-42f8-b0da-6ab625048a7b,Calle 6 con Carrera 5,10.954305,-74.892
 SIU_208fb12e-32b7-4b1e-ab88-871ef528fba4,Arroyo Carrera 38,10.974573,-74.857859,siu
 SIU_209764bc-dfda-4aec-ad40-0b64504ee2d3,Entrada A Caribe Verde,10.956576,-74.836416,siu
 SIU_20a6c216-d057-4c45-a6bf-070713e52cd3,Carrera 27 con Calle 85,10.977004,-74.829230,siu
-SIU_20c3d541-bd7b-4831-9345-c49d78b5a99c,Zoológico de Barranquilla (Calle 77),11.011563,-74.798699,siu
 SIU_20c9ba99-ffae-4735-8f8c-269d853081ff,Palacio Sugar Baby Rojas (Calle 58),10.994298,-74.790779,siu
 SIU_20d185b0-407e-4663-be11-224a1297e21a,Colegio Americano (Carrera 38),10.986387,-74.815596,siu
 SIU_20da1e85-e9bf-42e5-afe2-3c324463e270,Entrada 2 Metroparque (Circunvalar),10.947590,-74.833832,siu
 SIU_20f8e29e-f347-4b3c-a107-db5008f28e10,Carrera 8 Sur con Calle 66,10.926832,-74.814982,siu
-SIU_20ff382c-024c-44b1-adb5-05d38d68f573,Entrada Deprisa (Calle 30),10.895045,-74.769431,siu
 SIU_20ffd1ee-a829-4382-bb5a-afda05d01b38,CC Plaza del Parque (Calle 98),11.014920,-74.825849,siu
 SIU_21011d8f-0638-4d75-a4b7-07eb777d4275,Murillo con Carrera 15E,10.913045,-74.799204,siu
 SIU_2101b645-7ac9-47ed-8355-84526fc43886,Carrera 21 con Calle 47C,10.964003,-74.796015,siu
@@ -731,7 +711,6 @@ SIU_23377e77-a148-4f76-9ea6-cdbf08b63db2,Calle 30 con Carrera 30,10.969475,-74.7
 SIU_2345c718-2bfd-4988-8438-7381c44f067d,Conjunto Villa de Andalucía (Carrera 65),11.016279,-74.812387,siu
 SIU_23464ae2-a666-4311-a826-e490cde7b86b,ARA Calle 109 (Carrera 38),10.982692,-74.835484,siu
 SIU_2363cf7f-b935-4f24-99f6-ab5d4357acbf,Cerámica San Lorenzo (Carrera 14),10.908922,-74.770684,siu
-SIU_238145ff-adbd-42fc-9018-67b7114561d6,Calle 76 con Carrera 67,11.009247,-74.798117,siu
 SIU_2385370f-248e-4cb7-ae41-4274522ce404,Calle 17 con Carrera 23,10.960958,-74.774996,siu
 SIU_238a90c8-0d8c-41e1-b24d-67f0cfdb7823,Carrera 22 con Calle 48,10.966606,-74.795532,siu
 SIU_23a10184-0a27-4f52-be4f-239e23ff52b4,CC el Prado (Calle 53),10.989031,-74.789417,siu
@@ -767,7 +746,6 @@ SIU_250b724f-585d-4596-9d21-446dd855d529,Calle 36B con Carrera 14,10.952567,-74.
 SIU_250e3589-29d1-4bf2-9044-14055ea1a845,Entrada Aeropuerto (Soledad),10.890835,-74.769753,siu
 SIU_2518fad9-fb01-4cf2-bb53-eb9ed63267cb,Calle 30 con Carrera 45,10.983709,-74.775820,siu
 SIU_2530743a-ae60-42f4-b5e5-4dd67ad57144,IED Olaya (Carrera 27),10.976968,-74.808465,siu
-SIU_2535c66c-f3f6-42a5-99b6-b2d2819fc32f,Panadería Juniorpar (Carrera 38),10.984109,-74.800425,siu
 SIU_2540b0fd-902d-4b40-a13e-07a3a194ef9d,IED Afonso López (Calle 17),10.963087,-74.775225,siu
 SIU_25455a59-4fcf-41fe-ab9e-cade69d71d74,Carrera 38 con Carrera 41B,10.986429,-74.829695,siu
 SIU_254926b1-c35d-4d6a-b63f-20bcaa45d4d5,CC Panorama (Carrera 8),10.946776,-74.785963,siu
@@ -789,7 +767,6 @@ SIU_2631c038-3cf4-4a04-89e4-05f80aa62eea,Calle 85 con Carrera 78A,11.023532,-74.
 SIU_264a38fd-244d-4613-ba7e-ed2a6ae78db0,Calle 40 con Carrera 18,10.955523,-74.792974,siu
 SIU_2660d618-5288-456b-a723-ebae57c176c1,Megacolegio Bicentenario (Manuela Beltrán),10.892368,-74.797498,siu
 SIU_2678a026-05c8-406c-9b51-6eea3bf5c4c8,Retorno Policía (Circunvalar),10.925203,-74.790845,siu
-SIU_26804bc6-f208-4897-a9cc-5005b8aa279f,Entrada Barrio la Candelaria (Manuela Beltrán),10.891017,-74.799831,siu
 SIU_268d3eb5-63ee-4e91-8ab2-deba1d407465,Salón Comunitario V. San Pablo (Calle 143C),10.957999,-74.865943,siu
 SIU_268f2377-84c7-4aba-8a21-45e35f0c7184,Jardín Infantil Primeras Huellas (Calle 63C),10.964115,-74.807020,siu
 SIU_26bbbe48-b993-4ec2-b233-e1d518a4c3ca,Calle 18 con Carrera 36A,10.930987,-74.764473,siu
@@ -797,7 +774,6 @@ SIU_26e208de-4236-45f8-a3a3-3a6ac36cf99c,Carrera 38 con Calle 80,10.986470,-74.8
 SIU_26edfec8-1850-472c-9807-41fa2ee3b6e9,CC Garden Mall (Calle 85),11.001770,-74.821276,siu
 SIU_26f4c60b-88cb-4db1-b055-91f82606e538,Vía 40 con Calle 85,11.026629,-74.804117,siu
 SIU_26fc4d8c-9185-448c-ab8a-efa82b90e2a2,Droguería Farmaluz (Calle 51B),10.923929,-74.815588,siu
-SIU_26fe8b92-c037-4963-95e2-e11d0addf55b,Entrada Barrio la Candelaria (Manuela Beltrán),10.891012,-74.799802,siu
 SIU_2725197a-abc6-428b-961e-9da76e89f760,Carrera 8 con Murillo,10.946176,-74.800192,siu
 SIU_272add3a-d155-42a2-a901-f5457fd45e92,Colegio Gimnasio del Country (Calle 64),10.995643,-74.795119,siu
 SIU_2730ab62-81c3-457d-b896-36a73bab9720,Conjunto Residencial Villas del Puerto II (Calle 92),11.024401,-74.813771,siu
@@ -866,7 +842,6 @@ SIU_2a77f0ed-8b44-4960-8b3f-ae99a1dd0197,Entrada Caribe Verde (Circunvalar),10.9
 SIU_2a7908e9-c1d4-4a42-b186-31af737c2b48,Carrera 14 Entrada Terminal de Transporte (Murillo),10.909776,-74.799218,siu
 SIU_2a827e65-70e3-4765-8baa-5bd374def7e5,Colegio Colón (Calle 54),10.983475,-74.793267,siu
 SIU_2a840295-e803-453b-a126-0df563d93d8b,Calle 18 con Carrera 31 (Soledad),10.926964,-74.764156,siu
-SIU_2a8a80bb-1da1-4b5f-85c2-bd2927f9398c,Calle 76 con Carrera 51B,11.001928,-74.806899,siu
 SIU_2a8d344f-63e5-4866-9d82-6b144453451c,Europark (Circunvalar),10.939423,-74.834164,siu
 SIU_2a9872fd-31a3-4cf7-870c-40110d9baf3a,Carnes & Carnes Hc (Carrera 15),10.963760,-74.810433,siu
 SIU_2a9fa9fc-38b2-47a2-a71c-ce1b04c98eda,Circunvalar con Calle 54,10.924584,-74.792283,siu
@@ -884,10 +859,8 @@ SIU_2b4211c2-41a4-44a6-be27-7383fd138cbf,Tecnoglass (Circunvalar),11.034003,-74.
 SIU_2b4415f6-0ab9-496d-bccf-44229d876411,Parque la Unión (Carrera 14),10.951519,-74.789170,siu
 SIU_2b6d7415-c086-44df-aec2-0983c1e7e31d,Centro Veterinario Zoo (Calle 68),10.969562,-74.809588,siu
 SIU_2b6d89a7-82bc-47de-890d-b2979b6c1c99,Calle 72 con Carrera 53,10.998517,-74.802221,siu
-SIU_2b94d097-65c4-4651-a6c0-8e2744a53918,Parque las Mercedes (Calle 79A),10.983895,-74.817779,siu
 SIU_2baf5257-4f01-45e1-8ef6-c39c5f8a872f,Calle 68 con Carrera 63,11.000880,-74.792568,siu
 SIU_2bb786ab-dd25-4c36-95a0-1a3f8d50e1db,Cordialidad con Carrera 9M,10.953298,-74.809078,siu
-SIU_2bb93976-c114-4f12-a235-bd57976cd14b,U. Simón Bolívar (Carrera 54),10.993506,-74.792383,siu
 SIU_2bbd042a-a925-4a9d-9e75-28d5025e9749,Entrada 1 Metroparque (Circunvalar),10.949528,-74.834380,siu
 SIU_2bc58a91-fd6f-4538-bacd-b1a1176c73a9,CAI Coolechera (Calle 17),10.954868,-74.773935,siu
 SIU_2be139fd-9f0e-4261-9ab4-110bc7c87cde,Cordialidad con Calle 72,10.947501,-74.816359,siu
@@ -941,21 +914,18 @@ SIU_2ea31e05-623a-4e35-a41f-ae1cff3bc786,Carrera 21 con Calle 87,10.970294,-74.8
 SIU_2ed02a33-1bfa-499e-aceb-65884b72d753,Calle 40 con Carrera 30,10.970276,-74.785874,siu
 SIU_2ee0a84c-9f9a-44c8-aa93-866f87b32dad,Carrera 6 con Calle 52,10.897968,-74.787972,siu
 SIU_2ef3116d-9940-4f95-aa31-a737f2802e85,Carrera 21 con Calle 44,10.961404,-74.792338,siu
-SIU_2efe2fa1-4eef-4ef4-b921-edeb3b5a2b61,Unibol (Calle 30),10.897002,-74.769146,siu
 SIU_2f03a2ae-d2b0-4b1c-8706-ac0b587c6d53,IED San José (Carrera 21),10.960640,-74.790532,siu
 SIU_2f315c6d-fb67-4868-844c-903e4436806b,Paso las Flores (Vía 40),11.039248,-74.826048,siu
 SIU_2f3e29aa-4d7e-4c14-8a2e-9280650ff595,IED Jesús Maestro (Carrer 9D),10.902335,-74.791617,siu
 SIU_2f4410fd-b36c-44d7-a316-ad9124dbe7b3,Conjunro Residencial Villa Castello (Carrera 51B),11.015078,-74.837119,siu
 SIU_2f56d677-8a46-40c6-a52a-ca7f7627b13e,Cordialidad con Carrera 10,10.954719,-74.807553,siu
 SIU_2f6aabc1-da13-4f30-be6e-2689a4667620,Calle 52 con Carrera 35,10.978149,-74.793397,siu
-SIU_2f77bf60-0208-4650-90db-89472d3fca24,Calle 77 con Carrera 62,11.008725,-74.800733,siu
 SIU_2f8dd800-153a-41f3-9869-22b2339264b7,Calle 64 con Carrera 46,10.990733,-74.798590,siu
 SIU_2fa9d88a-e293-40a4-84bb-cc3de02caa99,Farmanorte (Calle 98),11.017111,-74.824221,siu
 SIU_2fd1e23d-6fcb-4762-91ac-c0ee26e54a66,Calle 87 con Carrera 8B,10.953272,-74.823686,siu
 SIU_2fd33b47-f9a7-4036-a1f0-c985c2003bde,Calle 51B con Carrera 7G,10.945162,-74.806113,siu
 SIU_2fd5a2ae-38f5-4253-a46a-266aa52bd000,Vía 40 con Calle 66,11.005007,-74.788485,siu
 SIU_2fddc902-b919-4238-832e-e90a3496a12a,Carrera 44 con Calle 47,10.984946,-74.787238,siu
-SIU_2fe254da-ef7d-4612-beca-f67b2d6c46ae,Club de Leones (Carrera 38),10.983285,-74.802784,siu
 SIU_2fe812e6-86a3-4799-bbcb-dc0b9413152a,Circunvalar con Carrera 21,10.969498,-74.837808,siu
 SIU_2ff7cd33-558a-4c17-9aca-3fc027734c0a,Entrada Carrera 19 (Calle 30),10.918354,-74.775323,siu
 SIU_30113f8f-8262-472b-ab40-b95bcdd31b26,Carrera 34 con Calle 71,10.982413,-74.811103,siu
@@ -1009,7 +979,6 @@ SIU_333facc2-4ea7-40c4-b8af-6480e975b79e,Centro Corona (Calle 30),10.947807,-74.
 SIU_334d654c-0f72-4d8c-ae5d-1d7710170edb,Calle 45 con Carrera 26A (Villa Mudvi),10.923476,-74.786451,siu
 SIU_335e3b8e-92e2-4232-b200-84b3d2f5485e,Entrada Urb. Terranova II (Murillo),10.902554,-74.802249,siu
 SIU_33677d6b-d1d3-4bf0-9bf6-585f8f93e29b,Carrera 7 con Calle 47A,10.943535,-74.805238,siu
-SIU_33763496-3fed-4d9a-8482-e4c1f785495d,Carrera 38 con Diagonal 34,10.984264,-74.807407,siu
 SIU_337b7660-08e0-4b50-a914-464d70b924f9,Carrera 3A Sur con Calle 11,10.848239,-74.780672,siu
 SIU_3385756e-9fe2-45ff-b5f7-97dde3db8418,Nevada Coolitoral (Calle 17),10.966613,-74.774922,siu
 SIU_33ab05ef-327c-4ada-92fd-69b8996578d4,Coca Cola (Calle 30),10.956990,-74.785813,siu
@@ -1044,7 +1013,6 @@ SIU_356d0ccf-1ee9-4c9e-b6ab-7225db510a64,Carrera 51B con Calle 96A,11.010386,-74
 SIU_3576ecc6-93e6-49b1-b98d-806691616a21,Calle 72 con Carrera 12G1 (Manantial),10.906859,-74.809388,siu
 SIU_35812fe8-b12d-48df-a412-a6f7a543a859,Calle 51B con Carrera 4 Sur,10.929984,-74.813411,siu
 SIU_35b7e55a-1283-4259-8777-1ed07926a7c3,Escuela de Policía (Circunvalar),10.927210,-74.787723,siu
-SIU_35bf1efe-3971-4df4-83f4-c41195f81834,Clínica el Carmen (Carrera 38),10.985162,-74.810112,siu
 SIU_35cd0278-a7de-43e2-b776-a5f3c72e825d,La Torre del Pescado (Calle 55E),10.929031,-74.792232,siu
 SIU_35d07e53-4339-4905-9bc2-29e4a930c7a1,Proymetal (Carrera 38),10.968979,-74.869433,siu
 SIU_35d3371c-6e70-411d-87a1-1faa8e718a2c,Parque de la Independencia (Calle 38),10.978986,-74.781556,siu
@@ -1056,7 +1024,6 @@ SIU_365a0abb-5794-406e-9342-83f556d0d5ed,Cárcel Modelo (Vía 40),10.998465,-74.
 SIU_365cdd8c-2cbd-40ed-9b7e-4828c73d10e5,Carrera 6 Sur con Calle 48A,10.926695,-74.808799,siu
 SIU_365cf455-1f42-45cf-aa94-4e8dedec5007,Air-E Calle 30,10.949714,-74.785645,siu
 SIU_36659ded-96e1-45db-8cdd-e936f115a5f7,IED José Manti (Calle 18),10.947999,-74.773374,siu
-SIU_36668373-710e-413c-b2a8-96d986b269ad,Iglesia San Francisco (Carrera 38),10.985085,-74.810309,siu
 SIU_367095e4-3f60-411e-8553-d7ed448492b0,Calle 40 con Carrera 39,10.979038,-74.782734,siu
 SIU_3680036d-7471-4447-92bb-6ba3bd382a27,Carrera 58 con Calle 76,11.005132,-74.801397,siu
 SIU_3684d8ea-a756-4a05-9afe-d3d105fd244d,CAI Villa Carolina (Carrera 71),11.020115,-74.814390,siu
@@ -1124,7 +1091,6 @@ SIU_3afbe3f3-f5cd-47df-abcb-1ed24e31c9d1,J1,11.012795,-74.793165,siu
 SIU_3b1c53cb-b0b7-4c13-a29f-1d55e52e87a1,Parque Ernesto Mccausland (Calle 17),10.950315,-74.773717,siu
 SIU_3b2038e3-9f75-4ba9-b753-4e2d068aa434,CAI Juan Mina (Carrera 38),10.958247,-74.891768,siu
 SIU_3b2bc407-8ed3-4554-b31f-42862f0f1901,Calle 30 con Carrera 39,10.976859,-74.776968,siu
-SIU_3b316d65-6659-4557-8ad0-23fd01a1d16a,Tanque las Delicias (Carrera 38),10.985542,-74.811886,siu
 SIU_3b41eabd-4e5b-4def-8c36-0ffe844a6694,Calle 79 con Carrera 73,11.016749,-74.802799,siu
 SIU_3b505cbe-86b1-4307-875a-5361475e0389,Puerta Dorada,10.929652,-74.831014,siu
 SIU_3b90f235-000f-4491-b87f-4e7032e9c434,ARA las Moras (Murillo),10.914117,-74.799032,siu
@@ -1211,7 +1177,6 @@ SIU_405c30d1-54b6-42e6-a6aa-1c79ab604a3c,Calle 36B con Carrera 9G,10.949300,-74.
 SIU_4066b133-430c-4cb0-b279-e3d8eccc2f8d,Circunvalar con Carrera 14 Sur,10.923019,-74.808391,siu
 SIU_407b850e-656d-49e3-8c02-83404a788321,Vía 40 con Calle 79B,11.021808,-74.799886,siu
 SIU_4093542a-4586-43b0-a3bd-b430dd8ac06b,Olímpica 516 (Cordialidad),10.959635,-74.801867,siu
-SIU_40c12706-e8f8-413f-9baa-6cea9472b848,Billares Golden Tiger (Carrera 43),10.996278,-74.815412,siu
 SIU_40f69f9f-2751-4aca-9964-30772fbc22de,Carrera 4 con Calle 30,10.939826,-74.783235,siu
 SIU_40f86384-9b3d-421e-9122-00a3f4aef1d1,Carrera 75A con Calle 87,11.022378,-74.811456,siu
 SIU_410ab0b7-70cc-47d7-b48c-37fc0baf1fef,Calle 46 con Carrera 1C2 (Ciudadela),10.931061,-74.802351,siu
@@ -1262,7 +1227,6 @@ SIU_441edb64-bf87-4bba-9337-9a396d1340dd,Club Campestre (Carrera 51B),11.017546,
 SIU_441f3ff4-576f-4b68-8ba9-da67254893ab,Carrera 38 con Calle 84B,10.982764,-74.834502,siu
 SIU_44248881-5b2c-4013-9dd3-16ebbaf87fd3,Vía 40 con Calle 72,11.007513,-74.790300,siu
 SIU_444683d1-df71-4546-b7d5-60bca61c90fe,Carrera 15 Salida Terminal de Transporte (Murillo),10.910702,-74.799018,siu
-SIU_445c7352-79be-487a-9318-64b740ae981b,Calle 76 con Carrera 51,11.000901,-74.807951,siu
 SIU_445d5caf-cbac-437f-a3cc-fe527a03ce33,Calle 78 con Carrera 21B,10.971220,-74.822964,siu
 SIU_4460a7c3-2ce8-4029-a087-75063b6afe6b,Tienda la Platica de Mi Barrio (Calle 87),10.956514,-74.823688,siu
 SIU_44c55fbd-1b80-44bb-ba9d-1ec313131e4d,Conjunto Parque de Bolívar - Calle 37 (Manuela Beltrán),10.907070,-74.774004,siu
@@ -1304,7 +1268,6 @@ SIU_4732dfcd-3cae-4a85-869a-5e5db34b7fb0,Carrera 90 con Calle 107,11.042813,-74.
 SIU_473671b6-8737-41c8-b20f-fe869fffd713,Carrera 41 con Calle 65B,10.986042,-74.801226,siu
 SIU_4739eb5d-b27a-4ab8-83a2-cad6dc9d37cb,Entrada Carrera 43 (Circunvalar),10.991884,-74.837790,siu
 SIU_473e83e1-6592-4ea0-bd9e-2ef95cdd5373,Carrera 8 con Calle 35A,10.946126,-74.791223,siu
-SIU_47494082-8b73-49b8-a074-97158eff4660,Zoológico de Barranquilla (Calle 76),11.010300,-74.797359,siu
 SIU_47627634-13f5-491e-a0ef-4d8e6c331be9,Calle 74 con Calle 38D,10.987962,-74.812030,siu
 SIU_477e4128-294e-4649-980b-5dbd797af0e3,Carrera 14 con Calle 38B,10.952747,-74.792598,siu
 SIU_47aa1026-d548-44c4-835b-5eac42715ebe,Colombo Americano (Carrera 43),10.984205,-74.791147,siu
@@ -1327,7 +1290,6 @@ SIU_48a6376a-4987-45d4-a74e-030c20a0ac18,Conjunto Villas del Puerto (Carrera 75A
 SIU_48c46cce-94a8-49a7-830a-3d4a70e9a480,Porcicarnes (Calle 84B),10.998670,-74.820844,siu
 SIU_48dae9df-a470-4119-b65f-ce756f0e8b7a,Conjunto Vipa Verde Torres Verdes (Carrera 9G),10.958821,-74.855896,siu
 SIU_48e62d2f-05ed-4f32-aa58-1bcf24f19f7b,Calle 30 con Carrera 28,10.967020,-74.781892,siu
-SIU_48e8f9ef-1f4d-4232-b63a-66f60c5afe0d,Carrera 4 con Calle 34C,10.939291,-74.788589,siu
 SIU_49059dbd-9685-4e00-a594-bc6f4b3af10e,Calle 99C con Carrera 8E,10.954401,-74.831187,siu
 SIU_490a0085-30b1-4ecd-8703-161d733a48da,Av. Simón Bolívar con Carrera 41,10.938667,-74.779081,siu
 SIU_49147b6e-8795-4379-b861-33c5e4f759f7,Nueva Alcaldía de Soledad (Carrera 17),10.913366,-74.778246,siu
@@ -1359,7 +1321,6 @@ SIU_4b1edcb1-d426-4dc8-a3f6-ea4f99b2b406,Carrera 14 con Calle 46B,10.958442,-74.
 SIU_4b24a797-e1ff-4da0-8e52-ae90338b5a4d,Calle 123 con Carrera 37,10.978642,-74.845712,siu
 SIU_4b2b0bd3-873d-4014-864c-da1bdb166058,Circunvalar - Calle 95,10.928227,-74.827968,siu
 SIU_4b43cad7-0255-4a8b-92a3-97f4bd93d7c2,Calle 88 con Carrera 75D,11.023094,-74.810125,siu
-SIU_4b66d94b-6bbf-441d-a175-6d75b3bc4ae8,Calle 79A con Carrera 35D,10.985704,-74.818132,siu
 SIU_4b6e8994-143c-4cc6-ad72-71f88725d517,Portal de los Manantiales Mz 6 (Calle 74),10.903480,-74.811829,siu
 SIU_4ba4df19-3147-4904-83a5-e620035f8c65,Calle 84 con Carrera 45,11.001084,-74.819221,siu
 SIU_4ba67347-6a92-4828-8f0e-1fd8c4e765b7,Calle 82 con Carrera 58,11.009360,-74.811501,siu
@@ -1382,8 +1343,6 @@ SIU_4cc99d4b-3728-44b6-89ba-51fb1a50f4ee,Calle 51C con Carrera 3B,10.938849,-74.
 SIU_4ce6c3d1-1037-4013-862f-7b407893bff9,Droguería Dismer (Carrera 42H),10.996444,-74.817661,siu
 SIU_4ce7036d-9e66-4566-885d-ffe8b2212acb,Parque Simón Bolívar (Carrera 7D),10.948075,-74.775089,siu
 SIU_4ce8b8a1-c90d-4d8c-bbc4-da7d4aa77c08,Ipuc Caribe Verde (Calle 130),10.951316,-74.854935,siu
-SIU_4d137aa8-bf5a-40fb-bdd8-044932abf266,Tienda la Bodega (Carrera 18),10.917105,-74.793852,siu
-SIU_4d24dffb-c1d1-4506-b002-b0d0a5510fbb,Ferretería Don Kike (Carrera 43),10.998280,-74.819373,siu
 SIU_4d41d423-bf36-4370-ae47-ebaa780f6267,Calle 40 con Carrera 31,10.971462,-74.785269,siu
 SIU_4d4da5c1-a783-4c3c-8686-be90a798dc0d,Colegio Americano (Carrera 38),10.986382,-74.815318,siu
 SIU_4d50c6b4-ffc6-4346-9841-a607d144cc5e,Calle 18 con Carrera 24 (Soledad),10.919844,-74.764011,siu
@@ -1432,7 +1391,6 @@ SIU_50b97cd3-ba98-4b84-8b8a-76c87bb95f8b,Calle 51B con Carrera 8B Sur,10.926356,
 SIU_50bed204-a512-4b90-bc1b-1e763f27fad0,Parque San Salvador,11.024102,-74.806360,siu
 SIU_50cd1862-c475-46ac-b3d6-bbda15dabc57,Calle 87 con Carrera 9H,10.959327,-74.825832,siu
 SIU_50f45d18-b92e-4719-9629-9a0094ff53e2,Calle 113 con Carrera 37,10.981265,-74.837678,siu
-SIU_50fe3620-90a0-4437-aa24-40e0129e90e9,Univerisdad Metroploitana (Calle 76),10.993311,-74.813652,siu
 SIU_511af783-8079-4528-87ee-76da77f692f2,Entrada Circunvalar (Cordialidad),10.943287,-74.831140,siu
 SIU_5126b799-5189-4fe2-8174-834f0ee8b45b,Calle 70 con Carrera 58,10.999847,-74.797832,siu
 SIU_512adc08-277d-45df-95ff-3f6ae5f8a8df,EDS Gazel Autónoma (Carrera 46),11.002681,-74.822410,siu
@@ -1487,7 +1445,6 @@ SIU_548c7023-b3bb-4836-96e0-4340395815c9,Calle 18 con Carrera 50 (Soledad),10.94
 SIU_548ec9ab-4cb1-49dc-940e-74244cb66033,Jardín Infantil Teach Kids (Carrera 53),11.012197,-74.821984,siu
 SIU_548fb21a-fedb-4608-8cf1-9f2cf5a2580c,Nevada Coochofal (Murillo),10.893479,-74.804080,siu
 SIU_5490e549-9c3a-4abe-94a1-76aaf1c2e7b3,Calle 87 con Carrera 14,10.966296,-74.829014,siu
-SIU_54985c67-694b-432a-8fb5-1232c383cd9e,Clínica la Merced (Carrera 38),10.983477,-74.798591,siu
 SIU_5499e642-7fac-40d2-a523-593cb2e33a36,Instituo Luis Sánchez (Soledad 2000),10.906424,-74.781813,siu
 SIU_54bbe8f2-5bf5-48ac-8501-eee3478e78d3,Calle 84 con Carrera 57,11.009462,-74.813056,siu
 SIU_54bd586f-b74a-4351-8db5-f92ba3ce0163,Carrera 10 con Calle 50A,10.952286,-74.804313,siu
@@ -1512,7 +1469,6 @@ SIU_569bf0eb-3f8c-4b4e-bdbd-3c9c5c44058b,Calle 18 con Carrera 48,10.940494,-74.7
 SIU_56a0e37f-6453-44e9-99e3-012968ae879f,Carrera 30 con Calle 38,10.925221,-74.783081,siu
 SIU_56a67d13-baef-4165-94a6-03d0c238172b,Calle 72 con Carrera 43,10.991272,-74.807397,siu
 SIU_56b4550b-218b-46b6-b48f-c2e49f638d13,Carrera 12 con Calle 60C,10.904327,-74.797328,siu
-SIU_56ecd478-faef-45fd-866e-d4773790ec46,Calle 76 con Carrera 72,11.012332,-74.795865,siu
 SIU_56f93d01-ed22-4800-b428-2ea6bc7a0d6b,Calle 24 con Carrera 20C,10.958011,-74.779649,siu
 SIU_5708de7e-6642-4348-93dc-69b1a1b48c1e,Carrera 42F con Calle 76B,10.993832,-74.813944,siu
 SIU_570bc550-9133-4498-a351-0a7b7a0435b0,Carrera 8 con Calle 131,10.951917,-74.857618,siu
@@ -1523,7 +1479,6 @@ SIU_578f1672-52e2-47c8-9820-9112fbe45efe,Carrera 21 con Calle 84,10.970736,-74.8
 SIU_579b9dcb-5730-4dba-9ed4-b3aa77ec2e2c,Granitos de la Costa (Calle 30),10.972421,-74.779236,siu
 SIU_57a81405-4d40-4b45-8a5b-32ebb8ff24a4,Hospital Universitario (Carrera 42F),10.993327,-74.812643,siu
 SIU_57b49ce4-1671-4357-9de4-8544848ce393,Vía 40 con Calle 79,11.019772,-74.798094,siu
-SIU_57c2743f-73b3-4138-b38c-5cddda563bb4,Calle 37C con Carrera 2,10.934734,-74.791283,siu
 SIU_57fe8be4-4c81-4373-a0ed-21cc71ad61c8,Carrera 9G con Diagonal 136,10.961103,-74.859169,siu
 SIU_58005e29-145d-4487-b599-3d0ed772b310,Carrera 22 con Calle 1C,11.022447,-74.841926,siu
 SIU_5825d0d3-f24e-4075-9db8-2a6443e029b3,Punto de la Belleza (Calle 64C),10.964300,-74.809866,siu
@@ -1623,7 +1578,6 @@ SIU_60db66ed-8cad-41b7-85bb-d61b58e6cff6,Carrera 4 Sur con Calle 10A,10.846827,-
 SIU_60ec2909-79f1-4c4d-aa0c-6476b4d144bb,Punto de Salud la Chinita (Calle 17),10.951469,-74.773874,siu
 SIU_60fdee8e-3907-4ce2-bd60-c789cdffdf6c,Carrera 38 con Carrera 31,10.979387,-74.847875,siu
 SIU_60ffc4e1-a642-4621-9083-386c3f795265,SENA Módulo Construcción (Carrera 9G),10.960726,-74.859469,siu
-SIU_610964ab-4c3b-455c-887b-7519575df3d1,Calle 45 con Carrera 25 (Villa Mudvi),10.922463,-74.787143,siu
 SIU_61351197-d1fc-4e5d-b686-2e20bdd4698a,Merka Full Vía Pinar del Río,10.964063,-74.867259,siu
 SIU_613b723a-36aa-42f0-a70e-cce01b2ba6d3,Carrera 43B con Calle 65,10.988569,-74.799800,siu
 SIU_614a3086-cba6-4c1a-87eb-db82db60c2df,Calle 87 con Carrera 12A,10.963100,-74.827941,siu
@@ -1664,7 +1618,6 @@ SIU_63db0b5e-96ad-400e-904b-72cac5b84044,Calle 30 con Carrera 30,10.969665,-74.7
 SIU_64230cc1-f825-4829-bdbb-5cc5af3c9b97,Calle 36B con Carrera 7D,10.944294,-74.791920,siu
 SIU_643fd314-4a2c-4bae-b923-c61ac8a27e8d,Calle 143D con Carrera 29B,10.957762,-74.866781,siu
 SIU_645694b4-eb66-44ae-83e4-7cc5370faa60,Central Telefónica San Vicente Movistar (Calle 87),11.006334,-74.821216,siu
-SIU_64741b1c-3173-4e74-a3ad-2131c911cfd2,Calle 77 con Vía 40,11.015678,-74.795712,siu
 SIU_64850609-cb72-4ae2-a07f-de5d93ed7dc8,Entrada Parque 100 - Miramar (Circunvalar),10.999005,-74.840436,siu
 SIU_64873a33-394b-4bdf-b41d-926cc13e9f68,Universidad del Atlántico Carrera 51B,11.020166,-74.870696,siu
 SIU_648de590-9c68-4f99-961f-8c94da0033ac,Casa de la Cultura (Carrera 54),10.992985,-74.787883,siu
@@ -1696,7 +1649,6 @@ SIU_679ded79-3f60-46a2-813a-f4de57b9b12f,Hotel Charthon (Carrera 45),11.003743,-
 SIU_67a3022b-7241-4f26-9e4e-8cafa9e078cd,Carrera 7 con Calle 23B,10.947380,-74.777245,siu
 SIU_67b9cd38-e415-4e81-a3c0-76a24659ab32,Calle 10 con Carrera 14,10.861035,-74.773790,siu
 SIU_67c13071-705d-4d29-b4d4-550e7ba263d4,Centro de Ventas Alameda del Río (Circunvalar),10.996815,-74.839840,siu
-SIU_67dab56e-1be3-40a1-9148-6df41dadb627,Éxito Calle 77,11.012704,-74.797882,siu
 SIU_67f6886a-c06a-443a-98f2-f7b21dfe732f,Carrera 27 con Calle 72C,10.977740,-74.811561,siu
 SIU_680a1c06-3c7c-4dbe-9280-49b304077ee3,CC Panorama (Carrera 11),10.950476,-74.790229,siu
 SIU_68133928-933a-4c6c-b8f0-67c22564734b,Circunvalar - Carrera 14,10.971900,-74.836950,siu
@@ -1707,7 +1659,6 @@ SIU_685a1467-7d17-481f-a3b5-d5868b8019c1,Colegio David Sánchez Juliao (Calle 64
 SIU_686b88aa-d0b8-4925-b5f8-3c995858b5e7,Centro Comercial Plaza los Robles (Calle 77),10.913648,-74.812467,siu
 SIU_68b695b2-c4e3-4fa8-b33e-6a8eb3a2c136,Calle 94 con Carrera 58,11.016040,-74.820251,siu
 SIU_68d8c823-19fe-4250-833e-b4db4489ace3,Carrera 9G con Calle 99A,10.957536,-74.831375,siu
-SIU_68e77571-0c95-4c00-81c8-2233144ae35e,Calle 79A con Carrera 28,10.981596,-74.818433,siu
 SIU_68e9854a-b652-431c-97a7-24fe9ecbb719,Carrera 26B con Calle 68,10.976124,-74.807381,siu
 SIU_6972ea95-b18d-490e-ac54-38e8e8b8227d,Entrada A la Pradera (Circunvalar),10.981660,-74.836185,siu
 SIU_6974d4c6-5d9d-41bb-81c5-d1f17cd60ff5,Parque Dos Villas,11.015361,-74.811258,siu
@@ -1745,7 +1696,6 @@ SIU_6c7273fd-a2bf-4115-98c6-21e7d576ef4a,EDS Zeus Manantial (Carrera 12),10.9037
 SIU_6c925269-ed20-46a4-b926-a9da5e58330d,Calle 49 con Carrera 2E (Ciudadela),10.935258,-74.804253,siu
 SIU_6c991319-fb09-4e0d-916e-c2d0342bb85c,Autonorte Hyundari (Circunvalar),11.000098,-74.841053,siu
 SIU_6ca253f9-d926-4f43-8bdb-618b1c8e7a80,Carrera 76 con Calle 82,11.020423,-74.806195,siu
-SIU_6cc5974a-72a0-45f9-a624-75547e1526d2,Carrera 43 con Calle 87,11.000031,-74.824325,siu
 SIU_6d03dc29-c111-44d4-b87e-e16ac3028a63,Ciudad Cortizo 3 (Avenida el Platanal),10.903425,-74.772164,siu
 SIU_6d10c315-6c5b-4e8b-a714-62d54ea49137,Calle 46B con Carrera 17A,10.915757,-74.784618,siu
 SIU_6d1e3e89-2c4d-4384-83cc-51c591df4751,Calle 74 con Carrera 38D,10.988157,-74.811985,siu
@@ -1804,7 +1754,6 @@ SIU_71cc1706-b200-4bb8-8f0a-3c5c1f9c66df,Super Efectivo (Carrera 9G),10.959411,-
 SIU_71e22c7e-912a-4681-a9d2-bc5f8c8119f4,Cordialidad con Carrera 18,10.960619,-74.799879,siu
 SIU_71ee77c4-07fb-443d-b512-818e8d42043c,Carrera 7 con Calle 46,10.942300,-74.803337,siu
 SIU_71f4cc6b-056a-46ce-89c6-17a8c68e2060,Centro de Salud Ciudadela Metropolitana (Carrera 8),10.901898,-74.789547,siu
-SIU_720a6169-459d-46e5-b037-bcb303bd0cd5,Carrera 43 con Calle 84B,10.998862,-74.821485,siu
 SIU_720c13ec-319c-4e26-8386-d357a1978a67,Conjunto Palmeras del Caribe (Calle 130),10.957396,-74.854394,siu
 SIU_7212aa0a-912f-44f4-9293-7bb8be249d69,Iglesia la Gloria de Dios (Calle 70C),10.959442,-74.819472,siu
 SIU_721869cb-2496-45e9-9e43-0c41979a8f5f,Calle 56 con Carrera 29,10.976206,-74.799521,siu
@@ -2198,10 +2147,8 @@ SIU_99f008ee-2efb-4749-b8ca-1d68bf52429e,Carrera 71 con Calle 91,11.020234,-74.8
 SIU_9a10ed6f-225e-4fa3-9ae8-fe395997dfee,Calle 50A con Carrera 9,10.950111,-74.805863,siu
 SIU_9a26b94c-25a0-489e-a427-fbb6999a8fff,Calle 87 con Carrera 43B,11.000967,-74.823546,siu
 SIU_9a2f5372-6a77-4a51-8b37-d0a400d73204,Calle 54 con Carrera 11,10.954930,-74.805663,siu
-SIU_9a3942c8-4f20-43c2-abed-fe7a8287721a,Calle 51B con Carrera 8B,10.947507,-74.806126,siu
 SIU_9a515bc4-3979-489a-8034-07b834e1ecea,Colegio la Enseñanza (Calle 87),11.008099,-74.820354,siu
 SIU_9a53a2ca-8a0d-4465-a25a-017a87421a2e,Olímpica la Paz (Carrera 13),10.966910,-74.835716,siu
-SIU_9a5d6132-3696-48ca-8dcd-e5196eae2143,Combarranquilla (Calle 76),11.005321,-74.802220,siu
 SIU_9aaa5474-9932-47b8-8ee1-f91804388392,Ferremateriales (Carrera 8E),10.954100,-74.830531,siu
 SIU_9abf9c36-f6a1-4e3d-a9f3-46193f54f5b1,Mercedes Benz (Vía 40),11.017326,-74.796331,siu
 SIU_9adc60ea-53fe-4f99-9911-08ef9baa61ee,Olímpica de la 98 (Carrera 56),11.015638,-74.825034,siu
@@ -2281,7 +2228,6 @@ SIU_a2ae5def-601a-4213-a42a-6b2502eb71b4,Puente Circunvalar,10.934955,-74.780382
 SIU_a2afccaa-25f2-4c7e-b5bd-5022c7dd5acf,Carrera 27 con Calle 31,10.966517,-74.783103,siu
 SIU_a329a64e-82f7-4cb3-afbd-6dfccaca8cb7,Calle 99C con Carrera 9E,10.957038,-74.832676,siu
 SIU_a337da3f-4ee9-42f7-a216-e1235cd9c3c2,IED San José (Carrera 21),10.960506,-74.790168,siu
-SIU_a36deb20-c9ee-4f7b-ab5e-24450d9dcdff,Carrera 12 con Calle 70C (Manantiales),10.903030,-74.808857,siu
 SIU_a36f50e0-4a15-4402-ba0e-d26a12d8e4c4,Carrera 10 con Calle 50A,10.952290,-74.804278,siu
 SIU_a38138f1-c25f-41fb-bb02-ad4678424476,Cancha de Fútbol Villa San Pablo (Carrera 9G),10.959983,-74.857877,siu
 SIU_a3866d29-6f78-4c96-81ac-325994042624,Calle 85 con Carrera 77A,11.023015,-74.807642,siu
@@ -2295,7 +2241,6 @@ SIU_a465ab25-8234-4443-8966-dadd0c2b513c,CC Aqualina Plaza (Carrera 5B),11.01416
 SIU_a4906df5-e70b-48ad-b3c3-5edb5cf867bf,Calle 90 con Carrera 5D,10.944358,-74.824053,siu
 SIU_a4913d19-32e8-48b4-88af-f587d512b9ec,Av. Simón Bolívar con Carrera 44,10.940536,-74.778266,siu
 SIU_a49eece7-8551-4ddc-8199-b3ecb2d3058b,Gres Caribe (Carrera 38),10.962222,-74.883464,siu
-SIU_a4f6fff7-6c06-4b09-aae9-b3bd6cbd9b5e,Colchones Relax (Calle 77),11.007803,-74.801449,siu
 SIU_a4f7299a-ab8b-4bec-a365-7b44581aebe7,Calle 74 con Carrera 53,11.000134,-74.803186,siu
 SIU_a5025424-5e49-4766-9654-3906e84bce3d,Carrera 1 D con Calle 4A2,10.849108,-74.771584,siu
 SIU_a51c4b94-c4e5-4e83-8c0b-7d36863c80b6,Vía 40 con Carrera 65,11.000164,-74.783984,siu
@@ -2324,7 +2269,6 @@ SIU_a77bcd3b-3144-4a27-974a-5dcd47540c80,Los Cocos (Carrera 21),10.959836,-74.78
 SIU_a78acfe8-7897-444c-bd68-1a4b320e8370,Calle 76 con Carrera 6F,10.948649,-74.821808,siu
 SIU_a78fb4e7-6941-4ea8-b037-ea8bee11a71d,Transportadores Gandur (Calle 8),10.976076,-74.772043,siu
 SIU_a7918d2c-075a-409c-a1b0-ca46b1914796,Carrera 38 con Carrera 8,10.957385,-74.893489,siu
-SIU_a84936e3-5e17-4e40-a20f-31a0a7e9c87f,Parque las Mercedes (Calle 79A),10.983500,-74.817930,siu
 SIU_a8922194-dfaf-4e19-bf74-c250273db003,Cordialidad con Carrera 13B,10.958146,-74.804003,siu
 SIU_a8a230c1-f3f4-410e-a020-4949331abdcc,Circunvalar - Carrera 13C,10.970557,-74.837374,siu
 SIU_a8b82ca9-56d7-4b5b-9b0d-e99bf7a6b618,Carrera 26C7 con Calle 75B,10.979664,-74.816808,siu
@@ -2353,7 +2297,6 @@ SIU_aa5934c0-d927-4234-8676-068ecf0305ae,Calle 63C con Carrera 18,10.966065,-74.
 SIU_aa8916c0-f0b1-4110-b0da-21cb99cb5b95,Parroquia Santa María (Cordialidad),10.946947,-74.818119,siu
 SIU_aa8bcf02-109c-47b4-9a0a-c35692aa285a,Calle 49 con Carrera 6G,10.901651,-74.785509,siu
 SIU_aaa12490-ba3d-4c8f-9cc2-d155d1a3859a,Batallón N° 2 (Calle 58),10.996208,-74.791349,siu
-SIU_aac35969-643a-4bd8-a317-fff9c947d960,Panadería Juniorpar (Carrera 38),10.984144,-74.800402,siu
 SIU_aac84199-0f5c-4d00-bdb5-1ccaa07d52c9,Plaza del Sol (Carrera 30),10.926375,-74.779786,siu
 SIU_aace2a63-dbdc-4a30-ae5a-46ce75bcb547,Acceso Vía Pinar del Río,10.969808,-74.866361,siu
 SIU_aadadab7-d620-417d-8f6c-3980d1e1e8ea,Calle 85 con Carrera 78,11.023475,-74.807030,siu
@@ -2465,7 +2408,6 @@ SIU_b7ef67c6-d8c2-44fb-b095-d895694281eb,Calle 55B con Transversal 1E,10.940555,
 SIU_b80d65ed-6086-4a6c-bfc8-5343e0327d73,Calle 49 con Carrera 7 Sur,10.926208,-74.811328,siu
 SIU_b850da6b-df7e-4084-a6c8-792c5578b7f8,Conjunto Residencial Malta (Carrera 22),11.023175,-74.840399,siu
 SIU_b8593775-ae6e-470f-99c5-9eccd688453c,Tienda Isimo Manantial (Carrera 12),10.903688,-74.806107,siu
-SIU_b8678bb8-cd0e-4957-a35c-d5694a82ebbe,Calle 96 con Carrera 42D,10.998878,-74.831192,siu
 SIU_b88e6a7c-3ff9-45be-94c5-75f160b12a62,Carrera 58 con Calle 68,10.998210,-74.796250,siu
 SIU_b8b310a5-e380-416c-9d42-66b78f8ecc51,Uniclaretiana (Carrera 13),10.965450,-74.833250,siu
 SIU_b8c8d534-dba9-404b-8e5d-711f12e68182,Conjunto Alegría (Manantiales),10.903403,-74.807413,siu
@@ -2521,7 +2463,6 @@ SIU_c03a905f-9d1f-476b-bc28-5047a37e012d,Conjunto Villa Tarel (Calle 72),11.0071
 SIU_c064bba9-8e11-4c1a-849e-11ee2b694181,Calle 68 con Carrera 3 Sur,10.930105,-74.816359,siu
 SIU_c09af76f-3de6-4c57-bdf6-15bf7b8d4632,Calle 53D con Carrera 20,10.966115,-74.801468,siu
 SIU_c0f4d71f-bae0-409d-88b5-351f627412e3,Alianza Francesa (Carrera 54),10.992662,-74.789083,siu
-SIU_c15ef403-9b72-4360-999e-e6028131ade2,Carrera 12 con Calle 75,10.903229,-74.813860,siu
 SIU_c1601d9c-49da-4c96-b898-ce15c6ed4ea4,Bodega Cerámica Italia (Calle 98),11.029633,-74.813991,siu
 SIU_c161df5b-5e47-453e-94e6-b9939cf492ba,Universidad del Norte - Entrada Puerta 7 (Calle 2),11.019113,-74.849484,siu
 SIU_c164ee13-e4a5-4d43-bc2d-c8282dec9e24,Calle 24 con Carrera 13,10.951831,-74.778365,siu
@@ -2579,7 +2520,6 @@ SIU_c74d92ca-8603-44a7-abce-c2098ca85a77,Cancha de Fútbol (Carrera 3A Sur),10.8
 SIU_c77253be-0a52-4338-a813-eaa8510d5b03,Exito Metropolitano,10.923857,-74.795439,siu
 SIU_c79d7251-b07d-4aef-b97d-8d1fce1c184d,Calle 54 con Carrera 13,10.956340,-74.803746,siu
 SIU_c79e0c60-2c01-405a-b0a1-ac681b7d5e8b,Ferroalquimar (Vía 40),11.028814,-74.806040,siu
-SIU_c815164b-a53c-4080-bbb8-4932b6ffbfbe,Parque Residencial San Antonio (Carrera 12),10.903074,-74.811875,siu
 SIU_c81807d2-09e1-497d-ae8a-7cad78176c9c,Calle 66 con Carrera 12H,10.904387,-74.803994,siu
 SIU_c86b5595-b7be-49b2-b288-46699ec1290f,Carrera 15 con Calle 28,10.951991,-74.783610,siu
 SIU_c8db605a-bae0-42d3-9821-71e1ed26055f,Carrera 65A con Calle 106,11.027634,-74.830455,siu
@@ -2904,7 +2844,6 @@ SIU_f5877e88-5abe-4926-8c68-40a909e35473,Carrera 10 Sur con Calle 50,10.924049,-
 SIU_f589658d-a55d-4929-ad61-508f3ee1a7ca,Estadio Edgar Rentería (Carrera 54),10.994730,-74.783550,siu
 SIU_f5a51fa5-486d-42c0-82e9-e07332adcad1,CC Plaza del Parque (Carrera 56),11.015959,-74.825958,siu
 SIU_f5a90f83-44c3-436c-ae4f-7fa34a2920c4,Calle 53D con Carrea 26B,10.972120,-74.797089,siu
-SIU_f5ee0d24-d975-4669-b5b1-4b2c18892f16,ARA Carrera 21,10.968336,-74.800601,siu
 SIU_f5f25d99-ec3f-4c31-88c2-3d568fd1e733,Iglesia Ríos Avivamiento (Calle 70C),10.963487,-74.813987,siu
 SIU_f5f42797-0841-4f12-bc82-f589bfddb6a5,Calle 87 con Carrera 9G,10.958417,-74.825149,siu
 SIU_f5fcb2c9-cff2-4b3c-8172-aeb49c2625d0,Calle 68 con Carrera 63,11.000939,-74.792644,siu
@@ -3426,7 +3365,6 @@ e-calle-74c-con-carrera-24a-1,Calle 74C con Carrera 24A,10.974736,-74.816210,est
 e-calle-74c-con-carrera-26d-1,Calle 74C con Carrera 26D,10.979453,-74.815091,estimated
 e-calle-74c-con-carrera-27-1,Calle 74C con Carrera 27,10.979800,-74.814755,estimated
 e-calle-75-con-calle-74c-1,Calle 75 con Calle 74C,10.971311,-74.817407,estimated
-e-calle-75-con-carrera-12f-1,Calle 75 con Carrera 12F,10.906055,-74.812516,estimated
 e-calle-75-con-carrera-21b-1,Calle 75 con Carrera 21B,10.969480,-74.819173,estimated
 e-calle-75-con-carrera-26b-2-1,Calle 75 con Carrera 26B 2,10.977849,-74.816848,estimated
 e-calle-75-con-carrera-26c-2-1,Calle 75 con Carrera 26C 2,10.978688,-74.816499,estimated
@@ -3438,7 +3376,6 @@ e-calle-76-con-calle-77-1,Calle 76 con Calle 77,10.990594,-74.813800,estimated
 e-calle-76-con-carrera-13-1,Calle 76 con Carrera 13,10.908733,-74.810694,estimated
 e-calle-76-con-carrera-17c-1,Calle 76 con Carrera 17C,10.915900,-74.808966,estimated
 e-calle-76-con-carrera-35d-1,Calle 76 con Carrera 35D,10.985170,-74.816628,estimated
-e-calle-76-con-carrera-38b-1,Calle 76 con Carrera 38B,10.988041,-74.815379,estimated
 e-calle-76-con-carrera-38c-1,Calle 76 con Carrera 38C,10.988281,-74.814974,estimated
 e-calle-76-con-carrera-41d-1,Calle 76 con Carrera 41D,10.991556,-74.813288,estimated
 e-calle-76-con-carrera-47-1,Calle 76 con Carrera 47,10.997628,-74.809740,estimated
@@ -3497,7 +3434,6 @@ e-calle-87-con-carrera-26a-1,Calle 87 con Carrera 26A,10.974974,-74.831837,estim
 e-calle-87-con-carrera-74-1,Calle 87 con Carrera 74,11.020928,-74.811847,estimated
 e-calle-88-con-carrera-5-1,Calle 88 con Carrera 5,10.941991,-74.821945,estimated
 e-calle-88-con-carrera-72-1,Calle 88 con Carrera 72,11.020074,-74.812985,estimated
-e-calle-90-con-carrera-42c-1,Calle 90 con Carrera 42C,10.996986,-74.828306,estimated
 e-calle-90-con-carrera-42d-1,Calle 90 con Carrera 42D,10.997158,-74.827987,estimated
 e-calle-90-con-carrera-42g-1,Calle 90 con Carrera 42G,10.999512,-74.826710,estimated
 e-calle-90-con-carrera-42g-2,Calle 90 con Carrera 42G,10.999213,-74.826706,estimated
@@ -3664,7 +3600,6 @@ e-carrera-23-con-calle-19-1,Carrera 23 con Calle 19,10.960831,-74.776327,estimat
 e-carrera-23-con-calle-1d-1,Carrera 23 con Calle 1D,11.020088,-74.845111,estimated
 e-carrera-23-con-calle-21-1,Carrera 23 con Calle 21,10.960822,-74.777331,estimated
 e-carrera-23-con-calle-33-1,Carrera 23 con Calle 33,10.962776,-74.785047,estimated
-e-carrera-23-con-calle-53c-1,Carrera 23 con Calle 53C,10.969424,-74.798464,estimated
 e-carrera-23-con-calle-58-1,Carrera 23 con Calle 58,10.969973,-74.801723,estimated
 e-carrera-23-con-calle-63b-1,Carrera 23 con Calle 63B,10.970038,-74.804791,estimated
 e-carrera-23-con-calle-65b-1,Carrera 23 con Calle 65B,10.970593,-74.807923,estimated
@@ -3681,7 +3616,6 @@ e-carrera-24-con-calle-44-1,Carrera 24 con Calle 44,10.966251,-74.790591,estimat
 e-carrera-24-con-calle-47b-1,Carrera 24 con Calle 47B,10.967475,-74.793311,estimated
 e-carrera-24-con-calle-52-1,Carrera 24 con Calle 52,10.968997,-74.796259,estimated
 e-carrera-24-con-calle-53d-1,Carrera 24 con Calle 53D,10.970887,-74.798574,estimated
-e-carrera-24-con-calle-54c-1,Carrera 24 con Calle 54C,10.921181,-74.792194,estimated
 e-carrera-24-con-calle-55b-1,Carrera 24 con Calle 55B,10.920836,-74.793170,estimated
 e-carrera-24-con-calle-57-1,Carrera 24 con Calle 57,10.971292,-74.801379,estimated
 e-carrera-24-con-calle-57b-1,Carrera 24 con Calle 57B,10.921222,-74.794348,estimated
@@ -3689,7 +3623,6 @@ e-carrera-24-con-calle-61a-1,Carrera 24 con Calle 61A,10.921268,-74.797853,estim
 e-carrera-24-con-calle-63-1,Carrera 24 con Calle 63,10.971386,-74.804311,estimated
 e-carrera-24-con-calle-65b-1,Carrera 24 con Calle 65B,10.972018,-74.807831,estimated
 e-carrera-24-con-calle-81-1,Carrera 24 con Calle 81,10.922286,-74.814722,estimated
-e-carrera-24-con-diagonal-56-1,Carrera 24 con Diagonal 56,10.921137,-74.794428,estimated
 e-carrera-25-con-calle-37-1,Carrera 25 con Calle 37,10.965396,-74.785615,estimated
 e-carrera-25-con-calle-58-1,Carrera 25 con Calle 58,10.972785,-74.801573,estimated
 e-carrera-25-con-calle-63b-1,Carrera 25 con Calle 63B,10.972950,-74.804640,estimated
@@ -3718,7 +3651,6 @@ e-carrera-27-con-calle-13c-1,Carrera 27 con Calle 13C,10.870244,-74.773614,estim
 e-carrera-27-con-calle-17-1,Carrera 27 con Calle 17,10.870702,-74.775804,estimated
 e-carrera-27-con-calle-58-1,Carrera 27 con Calle 58,10.975270,-74.801505,estimated
 e-carrera-27-con-calle-60-1,Carrera 27 con Calle 60,10.975334,-74.802819,estimated
-e-carrera-27-con-calle-61-1,Carrera 27 con Calle 61,10.975459,-74.803457,estimated
 e-carrera-27-con-calle-63-1,Carrera 27 con Calle 63,10.975713,-74.803775,estimated
 e-carrera-27-con-calle-75-1,Carrera 27 con Calle 75,10.980305,-74.815179,estimated
 e-carrera-27-con-calle-84a-1,Carrera 27 con Calle 84A,10.977270,-74.828245,estimated
@@ -4010,7 +3942,6 @@ e-los-laureles-1,Los Laureles,11.008008,-74.823413,estimated
 e-maranatha-1,Maranatha,10.863393,-74.800607,estimated
 e-montecarlo-1,Montecarlo,10.846116,-74.778652,estimated
 e-montes-1,Montes,10.966441,-74.781927,estimated
-e-naos-developers-1,Naos Developers,10.886493,-74.805437,estimated
 e-san-roque-1,San Roque,10.973741,-74.782725,estimated
 e-suroccidente-1,Suroccidente,10.964728,-74.823114,estimated
 e-transversal-1-con-calle-66-1,Transversal 1 con Calle 66,10.884297,-74.806676,estimated
@@ -4071,8 +4002,11 @@ e-villanova-2,Villanova,10.943713,-74.832342,estimated
 e-villas-de-la-cordialidad-1,Villas de La Cordialidad,10.939638,-74.860092,estimated
 e-zafiro-1,Zafiro,10.998056,-74.841094,estimated
 e-zafiro-2,Zafiro,10.998356,-74.841818,estimated
+stop_10110,Carrera 43 con Calle 45 Ara,10.983073,-74.786588,siu
 stop_11118,Carrera 14 con Calle 47 Drog. Santa Lucia Soledad,10.908438,-74.784507,siu
 stop_11203,Carrera 8 con Calle 41 Lado Sur,10.946113,-74.795858,siu
+stop_11305,Calle 37C con Carrera 2 Esq,10.934685,-74.791298,siu
+stop_11308,Carrera 4 con Calle 34B Esq,10.939295,-74.788622,siu
 stop_11351,Calle 49 con Carrera 12 sur Lado Occidente,10.923305,-74.812088,siu
 stop_11352,Av. Circunvalar con Calle 51B,10.922777,-74.814132,siu
 stop_11353,Calle 51B con Carrera 10 sur,10.925147,-74.814770,siu
@@ -4093,8 +4027,38 @@ stop_16609,Carrera 1 con Calle 48C,10.930910,-74.809012,transmetro
 stop_16610,Carrera 1 No. 47B-03,10.930875,-74.807262,transmetro
 stop_16611,Calle 47 No. 3A sur - 18,10.929415,-74.806049,transmetro
 stop_17117,Carrera 46 No. 85-163 Lado Sur,11.002598,-74.822492,siu
+stop_17123,Calle 90 No. 42B1-61,10.996676,-74.828564,transmetro
+stop_17126,Calle 96 con Carrera 42D Lado Oriente,10.998999,-74.831184,siu
+stop_17304,Carrera 38 No. 54-60 I. E. Elyon Yireh Lado Norte,10.981928,-74.795022,siu
+stop_17306,Carrera 38 con Calle 60 Clinica La Merced Lado Nor,10.983574,-74.798686,siu
+stop_17307,Carrera 38 No. 63A-30 Junior Pan Lado Norte,10.984157,-74.800379,siu
+stop_17308,Carrera 38 No. 66-90 Club de Leones Lado Norte,10.983306,-74.802905,siu
+stop_17309,Carrera 38 No. 69-128 Lado Norte,10.983986,-74.805814,siu
+stop_17312,Carrera 38 con Calle 71 Lado Norte,10.985193,-74.810056,siu
+stop_17313,Carrera 38 con Calle 73 C.C. Americano Lado Norte,10.985753,-74.812098,siu
+stop_17320,Carrera 38 con Calle 72 Lado Sur,10.985471,-74.811784,siu
+stop_17322,Carrera 38 No. 70B-135 Drogueria Inglesa Lado Sur,10.985015,-74.810241,siu
+stop_17323,Carrera 38 No. 69C-127 Lado Sur,10.984235,-74.807373,siu
+stop_17324,Carrera 38 No. 69-121 Lado Sur,10.983861,-74.805799,siu
+stop_17325,Carrera 38 No. 65-85 Club de Leones Lado Sur,10.983206,-74.803017,siu
+stop_17326,Carrera 38 con Calle 63B Lado Sur,10.984046,-74.800375,siu
+stop_17327,Carrera 38 con Calle 60 Clinica La Merced Lado Sur,10.983458,-74.798707,siu
+stop_17328,Carrera 38 No. 57-53 Lado Sur,10.982645,-74.796901,siu
+stop_18207,Calle 77 con Carrera 59,11.007761,-74.801429,siu
+stop_18208,Calle 77 No. 62-40,11.008762,-74.800668,siu
+stop_18209,Calle 77 con Carrera 68 Sutherland,11.011585,-74.798637,siu
+stop_18210,Calle 77 con Carrera 71,11.012723,-74.797825,siu
+stop_18211,Calle 77 con Via 40 Outlet Continente,11.015658,-74.795680,siu
+stop_18212,Calle 76 con Carrera 74 Lado Occidente,11.013732,-74.794887,siu
+stop_18213,Calle 76 con Carrera 72,11.012275,-74.795943,siu
+stop_18214,Calle 76 No. 66-55,11.009217,-74.798164,siu
+stop_18215,Calle 76 con Carrera 60,11.007005,-74.799925,siu
+stop_18216,Calle 76 con Carrera 57 Combarranquilla,11.005315,-74.802280,siu
+stop_18218,Calle 76 No. 50-13,11.000842,-74.808020,siu
 stop_18219,Calle 76 No. 47-57,10.997883,-74.809325,siu
 stop_18306,Carrera 54 No. 59-144 Lado Norte,10.995495,-74.794170,siu
+stop_18311,Calle 76 con Carrera 55 Country Club,11.004092,-74.803937,siu
+stop_18316,Carrera 54 No. 55-147 Lado Sur,10.993490,-74.792297,siu
 stop_19104,Carrera 53 con Calle 78 Villa Country,11.003743,-74.806597,transmetro
 stop_19105,Carrera 53 con Calle 80 Parque Washington,11.005348,-74.811113,transmetro
 stop_19106,Carrera 53 No. 82-86 C.C. Ocean Tower,11.006475,-74.814095,transmetro
@@ -4120,6 +4084,7 @@ stop_20007,Carrera 11 con Calle 52 Siete Bocas Soledad,10.905058,-74.789035,siu
 stop_20018,Carrera 11 No. 41-45 Soledad,10.905640,-74.780105,siu
 stop_20020,Calle 43 con Carrera 13 Soledad,10.908305,-74.780645,siu
 stop_20026,Calle 54 No. 14-3-110 Compraventa Express Soledad,10.910017,-74.792017,siu
+stop_20054,Carrera 43 No. 50-12 Parque Central,10.983870,-74.789823,siu
 stop_20101,Calle 65 con Carrera 8 Los Loteros Lado Occidental,10.901335,-74.802702,siu
 stop_20103,Calle 65 La Candelaria Lado Occidental,10.895028,-74.804075,siu
 stop_20114,Calle 65 con Diagonal 56 EDS La Inmaculada Soledad,10.889405,-74.803507,siu
@@ -4138,6 +4103,16 @@ stop_20178,Carrera 15 Sur con Calle 46H,10.922848,-74.804888,transmetro
 stop_20179,Av. Circunvalar con Calle 45H Puente Peat. Velodro,10.923168,-74.801603,siu
 stop_20201,Carrera 11 No. 39-33 Iglesia San Luis B. Soledad,10.905064,-74.778243,siu
 stop_20202,Carrera 11 con Calle 37,10.904495,-74.776799,siu
+stop_20224,Carrera 23 con Calle 53C Lado Norte,10.969630,-74.798731,transmetro
+stop_20225,Carrera 21B con Calle 53D Esq,10.968360,-74.800675,siu
+stop_20232,Calle 70C No. 26B-44,10.976285,-74.809790,siu
+stop_20243,Calle 79A con Carrera 28 Lado Oriente,10.981656,-74.818395,siu
+stop_20244,Calle 79A No. 34-22 Lado Oriente,10.983975,-74.817752,siu
+stop_20252,Calle 76 con Carrera 42B U. Metropolitana Occident,10.993318,-74.813655,siu
+stop_20254,Calle 76 No. 38A-53 Col. Betania Lado Occidente,10.987803,-74.815632,transmetro
+stop_20256,Calle 79A No. 35C-43 Lado Occidente,10.985725,-74.818157,siu
+stop_20257,Calle 79A con Carrera 33 Parque Lado Occidente,10.983492,-74.817963,siu
+stop_20264,Carrera 27 con Calle 61 Parque Los Andes,10.975587,-74.803722,transmetro
 stop_20365,Carrera 16 con Calle 68 Esq Soledad,10.914585,-74.801387,transmetro
 stop_20366,Carrera 15 con Calle 69 Centro Salud Adela de Char,10.913761,-74.803263,transmetro
 stop_20370,Calle 76 con Carrera 18C Esq Soledad,10.916982,-74.808981,transmetro
@@ -4149,6 +4124,8 @@ stop_20383,Via 40 con Calle 80 Lado Sur,11.023185,-74.800988,transmetro
 stop_20384,Calle 80 con Carrera 69 Esq,11.014148,-74.805830,transmetro
 stop_20385,Calle 82 con Carrera 56 Esq,11.008120,-74.811997,siu
 stop_20397,Carrera 46 No. 94-11 Lado Sur,11.005008,-74.827770,siu
+stop_20400,Carrera 43 No. 79-212,10.996353,-74.815472,siu
+stop_20402,Carrera 43 No. 84-154 Narcobollo,10.998865,-74.821442,siu
 stop_20415,Carrera 5 con Calle 66C Lado Norte Soledad,10.891468,-74.806688,transmetro
 stop_20416,Carrera 5 con Calle 68B Esq Lado Norte Soledad,10.891413,-74.808489,transmetro
 stop_20417,Calle 69 con Carrera 4 Soledad,10.889523,-74.808669,transmetro
@@ -4159,11 +4136,17 @@ stop_20422,Carrera 5 con Calle 66A Lado Sur Soledad,10.891378,-74.806367,transme
 stop_20451,Calle 74A con Carrera 14 Soledad,10.913403,-74.807091,transmetro
 stop_20452,Calle 76 No. 16-22 Soledad,10.914396,-74.808772,transmetro
 stop_20453,Carrera 1E con Calle 46K,10.932930,-74.803165,siu
+stop_20475,Diagonal 56 Las Cometas Lado Sur,10.890973,-74.799828,siu
+stop_20477,Diagonal 56 Villa Maria 1ra Etapa Lado Sur,10.893240,-74.795803,siu
+stop_20494,Diagonal 56 Las Cometas Lado Norte,10.890955,-74.799928,siu
 stop_20501,Carrera 18 con Calle 70 Esq Soledad,10.916551,-74.804415,transmetro
 stop_20505,Calle 77 con Carrera 23D Lado Oriente Soledad,10.921120,-74.811620,transmetro
 stop_20506,Calle 79 con Carrera 18 Soledad,10.917057,-74.816365,transmetro
 stop_20507,Carrera 18 No. 80C-12 Lado Norte Soledad,10.917393,-74.817938,transmetro
 stop_20508,Carrera 18 No. 81-29 Lado Sur Soledad,10.917537,-74.818362,transmetro
+stop_20513,Carrera 43 No. 80-182,10.997342,-74.817303,siu
+stop_20515,Carrera 43 No. 87-40,11.000108,-74.824375,siu
+stop_20518,Carrera 43 No. 82-178 Ferreteria Don Kike,10.998343,-74.819477,siu
 stop_20522,Calle 65 Gran Central de Abastos del Caribe,10.887832,-74.803852,transmetro
 stop_20540,Calle 41 No. 14-68 Barrio La Fe Soledad,10.910237,-74.779402,siu
 stop_20554,Calle 49 No. 6E-22 Lado Nororiental Soledad,10.901700,-74.785527,siu
@@ -4172,9 +4155,14 @@ stop_20639,Carrera 4 con Calle 71 Lado Sur Soledad,10.889353,-74.810478,transmet
 stop_20643,Carrera 11 con Calle 46 Soledad,10.906155,-74.783343,siu
 stop_20645,Carrera 14 con Calle 50 Soledad,10.908898,-74.787952,siu
 stop_20646,Carrera 14 con Calle 52 Soledad,10.908058,-74.789332,siu
+stop_20651,Carrera 24 con Calle 57D Lado Sur Soledad,10.921237,-74.794565,transmetro
+stop_20660,Carrera 24 con Calle 54C Lado Norte Soledad,10.921133,-74.792250,transmetro
+stop_20663,Carrera 18 No. 56-46 Soledad,10.917155,-74.793930,siu
 stop_20674,Diagonal 71 con Transversal 1A4 Lado Oriente,10.888243,-74.811850,transmetro
+stop_20680,Calle 45 con Carrera 25 esq Lado Oriental Soledad,10.922547,-74.787095,siu
 stop_20700,Calle 54 con Carrera 14 El Percal Lado Oriental,10.906856,-74.791828,transmetro
 stop_20716,Carrera 54 No. 59-167 Lado Sur,10.994747,-74.793875,siu
+stop_20724,Centro de convenciones Puerta de Oro,11.023213,-74.800891,siu
 stop_20725,Carrera 53 No. 79-128,11.004786,-74.809310,transmetro
 stop_20726,Carrera 51B con Calle 82,11.004579,-74.814745,transmetro
 stop_20727,Carrera 54 con Calle 64 Lado Norte,10.996074,-74.795307,siu
@@ -4185,6 +4173,7 @@ stop_20756,Carrera 8 No. 30-158 Lado Norte Torres de Las Palm,10.946696,-74.7868
 stop_20758,Carrera 8 con Calle 35A Lado Norte,10.946205,-74.791229,siu
 stop_20759,Carrera 8 No. 47-84 Lado Norte,10.946134,-74.802865,siu
 stop_20760,Carrera 8 No. 49-64 Lado Norte,10.946182,-74.805547,siu
+stop_20761,Calle 51B con Carrera 8B Lado Oriente,10.947604,-74.806106,siu
 stop_20770,Carrera 8 con Calle 49 Lado Sur,10.946058,-74.805661,siu
 stop_20773,Carrera 8 con Calle 37D Lado Norte,10.945931,-74.793248,siu
 stop_20778,Carrera 12 con Calle 56 Lado Sur Soledad,10.904918,-74.793891,siu
@@ -4193,6 +4182,7 @@ stop_20788,Carrera 12 con Calle 57 Lado Norte Soledad,10.904914,-74.794149,siu
 stop_20795,Calle 55 No. 46-26,10.989590,-74.791674,transmetro
 stop_20797,Calle 55 con Carrera 53,10.992340,-74.791164,transmetro
 stop_20798,Calle 94 No. 54-14,11.013379,-74.822499,siu
+stop_20810,Carrera 12 con Calle 70 Lado Sur Soledad,10.902996,-74.808909,siu
 stop_20816,Carrera 46 con Calle 92 frente a Mundo Deportivo,11.004343,-74.826533,siu
 stop_20848,Calle 50 con Carrera 8 Soledad,10.903081,-74.786663,siu
 stop_20851,Calle 50 con Carrera 13A Soledad,10.907761,-74.787615,siu
@@ -4202,14 +4192,18 @@ stop_20863,Carrera 64 No. 96-136,11.018581,-74.822228,transmetro
 stop_20868,Conj. Residencial Puerto Millo Soledad,10.916096,-74.783519,siu
 stop_20869,Calle 48 con Carrera 16A Soledad,10.914996,-74.785003,transmetro
 stop_20870,Carrera 15B con Calle 46 Soledad,10.912683,-74.784008,transmetro
+stop_20873,Calle 75 con Carrera 12F P. de los Manantiales 8,10.906114,-74.812490,transmetro
 stop_20879,Calle 30 No. 10-220 Lado Oriente,10.949986,-74.785527,siu
 stop_20887,Carrera 30 con Calle 23 Lado Sur Soledad,10.926339,-74.767494,transmetro
+stop_20896,Calle 76 con Carrera 51B Lado Occidente,11.001941,-74.806909,siu
 stop_20941,Corredor U. Comfamiliar Lado Sur,11.016377,-74.843022,siu
 stop_20959,Calle 93 # 46 - 196,11.006519,-74.826278,siu
 stop_20960,Calle 93 # 49C - 130 Ara el Poblado,11.007950,-74.825742,siu
 stop_20961,Carrera 51B # 94 - 70,11.009813,-74.825811,transmetro
 stop_20964,Calle 96 # 49C 235,11.009475,-74.827347,siu
 stop_20965,Calle 96 # 46 87,11.006505,-74.828950,siu
+stop_21017,Calle 30 No. 1 - 635 Soledad Pirotecnicos del Caribe,10.894987,-74.769471,siu
+stop_21022,Calle 30 No. 2 - 20 Soledad UNIBOL S.A.S,10.896967,-74.769127,siu
 stop_2105,Av. Las Torres No. 41C-93 Lado Sur,10.929695,-74.796522,transmetro
 stop_2106,Av. Las Torres No. 56A-93 Lado Sur Soledad,10.929483,-74.794390,transmetro
 stop_2107,Av. Las Torres con Calle 44B Lado Sur,10.929922,-74.798772,transmetro
@@ -4238,6 +4232,7 @@ stop_2138,Av. Las Torres No. 43-76 Lado Norte,10.930047,-74.798235,transmetro
 stop_2139,Av. Las Torres con Calle 45 Lado Norte,10.930197,-74.799847,transmetro
 stop_2145,Carrera 30 con Calle 24 Lado Norte Soledad,10.926667,-74.768853,transmetro
 stop_6584,Carrera 65 No. 84-52,11.013717,-74.810343,siu
+stop_7668,Calle 76 con Carrera 68 Zoologico de Barranquilla,11.010262,-74.797417,siu
 stop_8072,Calle 80 No. 72-43,11.016795,-74.805148,transmetro
 stop_8075,Calle 80 No. 75-25,11.018630,-74.804693,transmetro
 stop_8251,Calle 82 con Carrera 51 Carulla,11.003610,-74.815011,siu
@@ -4247,6 +4242,11 @@ stop_8455,Calle 84 No. 55-82,11.008560,-74.814133,siu
 stop_8459,Calle 84 con Carrera 59B Fundemabu,11.011007,-74.811630,siu
 stop_8675,Calle 84 No. 75C-146,11.021702,-74.807692,transmetro
 stop_9157,Carrera 54 con Calle 74,11.000818,-74.803025,siu
+stop_nuevo-carrera-12-con-calle-73-frente-a-olimpica,Carrera 12 con Calle 73 frente a Olimpica,10.903071,-74.811927,siu
+stop_nuevo-carrera-12-con-calle-74-manantiales-de-sevilla,Carrera 12 con Calle 74 Manantiales de Sevilla,10.903207,-74.813905,siu
+stop_nuevo-carrera-3a-no-65-215-c-r-naos,Carrera 3a No. 65-215 C.R. Naos,10.886664,-74.805329,transmetro
+stop_nuevo-via-40-no-73-290,Via 40 No. 73 - 290,11.012541,-74.792915,siu
+stop_nuevo-via-40-no-77b-20,Via 40 No. 77B - 20,11.017948,-74.796690,siu
 t-terminal-cooasoatlan-1,Terminal Cooasoatlán,10.885109,-74.805256,terminal
 t-terminal-coochofal-1,Terminal Coochofal,10.891385,-74.804106,terminal
 t-terminal-coochofal-2,Terminal Coochofal,10.923222,-74.814806,terminal
