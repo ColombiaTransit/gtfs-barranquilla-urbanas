@@ -5,7 +5,9 @@ Made on 23 December 2026 from:
 - **Route maps of the AMB:** 93 KMZ files, in [research](../research/amb_route_maps/). A check on 23 December 2026 found no changes since 8 November.
 - **SIU**, the information system of the AMB: routes with stops in order and coordinates, in [research](../research/siu/). On 23 December 2026 it had the same number of routes and stops as on 8 November.
 - **Resolutions of the AMB:** headways. The table [route_service.csv](../research/route_service.csv) names the resolution per route.
-- **Posters of the AMB of July 2020:** hours, in [research](../research/dispatch_times_2020.csv).
+- **Coolitoral:** hours from its [timetable](https://coolitoral.com/pages/rutas.html), read on 23 December 2026. The page has no date. The hours are in [company_hours.csv](../research/company_hours.csv).
+- **Sobusa:** hours of C11 from a post on Facebook, read through a search engine.
+- **Posters of the AMB of July 2020:** other hours, in [research](../research/dispatch_times_2020.csv).
 - **Transmetro:** stops of the feeder buses, from the [feed](https://github.com/ColombiaTransit/gtfs-barranquilla) of 21 December 2026.
 - **OpenStreetMap:** streets, crossings and neighbourhoods.
 
@@ -25,6 +27,8 @@ Made on 23 December 2026 from:
 - **A4:** the map has six loose pieces. They were joined in the [street order of the resolution](../research/coolitoral-a4-4109-official-recorrido-geometry-review-2026-11-05.md) (in Dutch). The parts between the pieces near Calle 93 were filled in along the streets.
 - **D8:** the map has 237 pieces. They were joined at their ends. The result is 48.2 km, and the resolution says 47.9 km.
 - **PT2 B:** no map. The line follows the 217 stops of the SIU route *Calle 30 - Prado - Los Manantiales*.
+- **PT1:** the second variant (`PT1VSP`) follows the 141 stops of the SIU route *Villa San Pablo*, along the streets of OpenStreetMap. That route starts on Vía 40. In the timetable of Coolitoral, *Villas de San Pablo* is below PT1 at the depot on Vía 40.
+- **Hours:** first those of the companies. For the other routes: the first departure of the poster of 2020, and a last departure of at least 20:00. A last departure of 18:00 became 21:00. On Sundays and public holidays the service starts 30 minutes later and ends 90 minutes earlier. In the published timetables the median difference is 30 and 95 minutes.
 - **Stops:** first the stops of SIU for the route itself. Then stops of SIU from other routes, and stops of Transmetro feeders, in the same street and direction. The remaining gaps got an estimated stop just before a crossing. Routes in the same street share their stops.
 - **Stops of SIU that are also Transmetro stops:** 80 stops within 15 metres and in the same direction. They have the ID, name and place of Transmetro.
 - **Routes of SIU:** the [matches of November](../research/siu/route_matches.csv), with one change. *Villa Carolina Zoológico* belongs to B11 and not to B11-B: 94 per cent of its stops are on the line of B11, and 68 per cent on that of B11-B.

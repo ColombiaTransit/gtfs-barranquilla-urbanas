@@ -146,6 +146,7 @@ SIU_06d70d55-7296-4ade-8a35-a3cb2ecb6b73,Carrera 1D con Calle 4B5,10.850334,-74.
 SIU_06d989bd-3a05-4793-825f-90b98baa9f13,Inserbar (Vía 40),10.993121,-74.780287,siu
 SIU_06e1b59c-8813-4a77-98c5-7ccff6f1490f,Carrera 27 con Calle 70C,10.976885,-74.809221,siu
 SIU_06e76a69-bd2c-42cc-872b-663d50d624b4,Calle 84B con Carrera 40A,10.986145,-74.832586,siu
+SIU_06eeeb64-06e1-4c6b-87a0-880692b858cf,Merka Full Vía Pinar del Río,10.964213,-74.867097,siu
 SIU_06f78375-1a78-4b90-b256-e9fb4eacb6bf,Carrera 44 con Calle 41,10.983735,-74.781937,siu
 SIU_06f925cf-543e-4322-bafc-42648e8fc9e9,Diagonal 138 con Carrera 9E (Villa San Pablo),10.960525,-74.862182,siu
 SIU_0709084d-effd-448d-a484-8c3ba137e490,Granabasto (Manuela Beltrán),10.889181,-74.802849,siu
@@ -544,6 +545,7 @@ SIU_19997e2e-eb6f-4239-80f8-3c0be1b6b65b,Exito (Calle 72),10.985108,-74.811477,s
 SIU_19aeb544-9b01-4b50-a800-a73ee3893eb3,Entrada Ciudad Camelot (Murillo),10.898982,-74.803196,siu
 SIU_19b464e5-5da4-4fb7-b54e-c29414817cad,Calle 18 con Carrera 7A,10.946237,-74.772381,siu
 SIU_19b7e3f7-76bd-4320-a6de-068112ea06f9,Carrera 43 con Calle 85,10.999349,-74.822791,siu
+SIU_19c3494e-6e41-4d5e-bd0e-7cec36751d4b,Calle 134 con Carrera 30,10.959527,-74.866261,siu
 SIU_19ecd4cc-b2ef-4a0f-a990-e4cd6fe20c53,Cordialidad con Carrera 10,10.954817,-74.807592,siu
 SIU_19ef443f-153c-4174-9a19-4379fe4716f1,Carrera 9G con Calle 77,10.958972,-74.821719,siu
 SIU_19f1e6c6-33ae-425e-aae1-ec8a78db150a,Cancha Sintética de Mallorquín (Carrera 22),11.022025,-74.844188,siu
@@ -914,6 +916,7 @@ SIU_2d0373ef-3b6f-419e-a162-177bdc07b92c,Cancha Ringo Makro (Carrera 52),11.0168
 SIU_2d077a53-1d95-424f-bcec-f1c4a707108b,Carrera 42F con Calle 74,10.992615,-74.810103,siu
 SIU_2d3a99fd-5009-4805-9aa0-eb13947ec278,Parque Industrial las Granjas (Calle 30),10.937458,-74.781966,siu
 SIU_2d546fd5-ae2a-4a81-8c27-6b44c91893a4,Mcdonald´s (Carrera 43),10.990593,-74.805246,siu
+SIU_2d554d6a-9607-4fac-bb21-4f12f1585926,Acceso Vía Pinar del Río,10.970140,-74.866376,siu
 SIU_2d668727-32fc-4588-a0dc-18be3b6de107,Entrada 1 Estación Pacho Galán (Murillo),10.916752,-74.799229,siu
 SIU_2d6f493c-a118-4615-b4dc-34f555a1acad,Susuki Motors (Vía 40),11.011375,-74.792268,siu
 SIU_2d76a56e-10e8-4612-a82c-c200efc52cf3,Carrera 38 con Calle 84B,10.982826,-74.834720,siu
@@ -2270,6 +2273,7 @@ SIU_a1f65e0a-d31b-42d5-87d7-2b14e4a887c2,Calle 108 Co Carrera 15,10.969398,-74.8
 SIU_a214a9f5-af48-4205-8951-1279406c650b,Calle 87 con Carrera 15C,10.969808,-74.829966,siu
 SIU_a2310b3a-d7ed-4bbd-aeee-de2d09376163,Calle 58 con Carrera 70,11.002680,-74.786719,siu
 SIU_a2337844-bacc-40d4-af86-5965768db7e5,CC Distrito 90 (Calle 90),11.003371,-74.824578,siu
+SIU_a23faf03-bb89-477b-876e-f998640a8701,Cancha de Fútbol Pinar del Río,10.965745,-74.866548,siu
 SIU_a268e5c9-d812-4a9e-a4fd-23cf31899eab,Calle 30 con Carrera 21B (Ns*),10.960165,-74.784796,siu
 SIU_a299b489-4e04-4cf7-98e0-1f3d54f8ff9c,Calle 75 con Carrera 57,11.003812,-74.801155,siu
 SIU_a2a6b33e-cc78-47d3-80dd-36345cbd2cb6,Villa Paulina (Carrera 15),10.953565,-74.775938,siu
@@ -2299,6 +2303,7 @@ SIU_a5307916-5e96-4f16-9627-3bc8ba23101e,Carrera 44 con Calle 84,11.000455,-74.8
 SIU_a536f647-59f7-4f87-b79a-fe9c5a7341b5,Camino Adelita de Char (Carrera 21),10.965560,-74.797438,siu
 SIU_a5548a0a-3faf-4741-b0ca-ff3d43a9e2e5,Calle 48 con Carrera 20 (Soledad),10.918341,-74.784931,siu
 SIU_a56268f0-bd25-40d9-b77d-fd749f8553c2,Calle 134 con Carrera 29,10.958816,-74.865179,siu
+SIU_a56514cc-1044-46c0-ab90-abe42264f3ec,Entrada Pinar del Río Carrera 38,10.970515,-74.866281,siu
 SIU_a5720da4-3186-46ef-95aa-bc1ad601562a,Camino el Pueblito (Carrera 12),10.963464,-74.839454,siu
 SIU_a572ed41-2982-4896-949a-c4eb41a48044,Alianza Francesa de Barranquilla (Calle 52),10.993524,-74.788706,siu
 SIU_a59661e0-beef-487b-84d2-82fc013b6d90,Sura (Carrera 49C),11.000747,-74.812712,siu
@@ -2772,6 +2777,8 @@ SIU_e2ae4748-f9b7-4b79-bbdd-a4fbbfe40d71,Carrera 71 con Calle 96,11.021484,-74.8
 SIU_e2be7853-7f18-4de6-aed2-a62e05ecf339,Conjunto Amore (Carrera 22),11.023173,-74.848469,siu
 SIU_e32143c5-b49b-40b1-be0c-977aa134a4c8,Carrera 39 con Calle 35,10.978447,-74.779816,siu
 SIU_e32381c5-05aa-41f0-8a9e-5fb36f869de2,Carrera 42 con Calle 81B,10.989430,-74.824092,siu
+SIU_e3502149-f622-4b28-9fa2-bbc5f4c1b721,Ferretodo (Vía Pinar del Río),10.962688,-74.868405,siu
+SIU_e35d9e6a-8dc9-4160-902f-29e5916be4da,Cancha de Fútbol Pinar del Río,10.965834,-74.866508,siu
 SIU_e3b99a5f-f798-4935-a0e2-55a23afd12d5,Calle 30 con Carrera 39,10.977104,-74.776664,siu
 SIU_e4348a51-579d-4a52-9ffd-d6967c07b427,Polideportivo los Almendros (Calle 83),10.914197,-74.821057,siu
 SIU_e4431fb5-b414-4317-8b43-773817a4f949,Carrera 25B con Calle 70C,10.974611,-74.810701,siu
@@ -4243,12 +4250,18 @@ stop_9157,Carrera 54 con Calle 74,11.000818,-74.803025,siu
 t-terminal-cooasoatlan-1,Terminal Cooasoatlán,10.885109,-74.805256,terminal
 t-terminal-coochofal-1,Terminal Coochofal,10.891385,-74.804106,terminal
 t-terminal-coochofal-2,Terminal Coochofal,10.923222,-74.814806,terminal
+t-terminal-coochofal-3,Terminal Coochofal,10.892466,-74.804171,terminal
+t-terminal-coochofal-4,Terminal Coochofal,10.922715,-74.814555,terminal
 t-terminal-coolitoral-1,Terminal Coolitoral,10.899070,-74.783886,terminal
+t-terminal-coolitoral-10,Terminal Coolitoral,10.89989,-74.784086,terminal
 t-terminal-coolitoral-2,Terminal Coolitoral,10.958189,-74.842134,terminal
 t-terminal-coolitoral-3,Terminal Coolitoral,10.964665,-74.866612,terminal
 t-terminal-coolitoral-4,Terminal Coolitoral,10.904859,-74.770353,terminal
 t-terminal-coolitoral-5,Terminal Coolitoral,10.989730,-74.779268,terminal
 t-terminal-coolitoral-6,Terminal Coolitoral,10.901695,-74.785486,terminal
+t-terminal-coolitoral-7,Terminal Coolitoral,10.900928,-74.784404,terminal
+t-terminal-coolitoral-8,Terminal Coolitoral,10.957772,-74.842263,terminal
+t-terminal-coolitoral-9,Terminal Coolitoral,10.957388,-74.842275,terminal
 t-terminal-cootrab-1,Terminal Cootrab,10.899148,-74.783874,terminal
 t-terminal-cootransco-1,Terminal Cootransco,10.947005,-74.768334,terminal
 t-terminal-cootransnorte-1,Terminal Cootransnorte,11.031541,-74.859733,terminal
@@ -4275,13 +4288,7 @@ t-terminal-transportes-monterrey-2,Terminal Transportes Monterrey,11.040977,-74.
 t-terminal-transurbar-1,Terminal Transurbar,10.913456,-74.799317,terminal
 t-terminal-trasalfa-1,Terminal Trasalfa,10.835293,-74.771589,terminal
 t-terminal-trasalfa-2,Terminal Trasalfa,10.981229,-74.769816,terminal
+t-terminal-trasalfa-3,Terminal Trasalfa,10.833525,-74.771115,terminal
 t-terminal-trasalianco-1,Terminal Trasalianco,10.922733,-74.814589,terminal
 t-terminal-trasalianco-2,Terminal Trasalianco,10.872876,-74.783761,terminal
 t-terminal-trasalianco-3,Terminal Trasalianco,10.835868,-74.771654,terminal
-t-terminal-coolitoral-7,Terminal Coolitoral,10.900928,-74.784404,terminal
-t-terminal-coolitoral-8,Terminal Coolitoral,10.957772,-74.842263,terminal
-t-terminal-coochofal-3,Terminal Coochofal,10.892466,-74.804171,terminal
-t-terminal-coochofal-4,Terminal Coochofal,10.922715,-74.814555,terminal
-t-terminal-trasalfa-3,Terminal Trasalfa,10.833525,-74.771115,terminal
-t-terminal-coolitoral-9,Terminal Coolitoral,10.957388,-74.842275,terminal
-t-terminal-coolitoral-10,Terminal Coolitoral,10.89989,-74.784086,terminal
