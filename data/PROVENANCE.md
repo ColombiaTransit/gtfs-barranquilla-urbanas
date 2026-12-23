@@ -8,7 +8,7 @@ Made on 23 December 2026 from:
 - **Coolitoral:** hours from its [timetable](https://coolitoral.com/pages/rutas.html), read on 23 December 2026. The page has no date. The hours are in [company_hours.csv](../research/company_hours.csv).
 - **Sobusa:** hours of C11 from a post on Facebook, read through a search engine.
 - **Posters of the AMB of July 2020:** other hours, in [research](../research/dispatch_times_2020.csv).
-- **Transmetro:** stops of the feeder buses, from the [feed](https://github.com/ColombiaTransit/gtfs-barranquilla) of 21 December 2026.
+- **Transmetro:** stops of the feeder buses, from the [feed](https://github.com/ColombiaTransit/gtfs-barranquilla) of 23 December 2026.
 - **OpenStreetMap:** streets, crossings and neighbourhoods.
 
 | File | Contents |
@@ -30,7 +30,7 @@ Made on 23 December 2026 from:
 - **PT1:** the second variant (`PT1VSP`) follows the 141 stops of the SIU route *Villa San Pablo*, along the streets of OpenStreetMap. That route starts on Vía 40. In the timetable of Coolitoral, *Villas de San Pablo* is below PT1 at the depot on Vía 40.
 - **Hours:** first those of the companies. For the other routes: the first departure of the poster of 2020, and a last departure of at least 20:00. A last departure of 18:00 became 21:00. On Sundays and public holidays the service starts 30 minutes later and ends 90 minutes earlier. In the published timetables the median difference is 30 and 95 minutes.
 - **Stops:** first the stops of SIU for the route itself. Then stops of SIU from other routes, and stops of Transmetro feeders, in the same street and direction. The remaining gaps got an estimated stop just before a crossing. Routes in the same street share their stops.
-- **Stops of SIU that are also Transmetro stops:** 80 stops within 15 metres and in the same direction. They have the ID, name and place of Transmetro.
+- **Stops of SIU that are also Transmetro stops:** 141 stops within 15 metres and in the same direction. They have the ID, name and place of Transmetro. Another 104 stops of Transmetro were used where SIU has none.
 - **Routes of SIU:** the [matches of November](../research/siu/route_matches.csv), with one change. *Villa Carolina Zoológico* belongs to B11 and not to B11-B: 94 per cent of its stops are on the line of B11, and 68 per cent on that of B11-B.
 - **Names of stops:** from SIU, with the same style for all, accents and spelling corrected and the marks for the direction (*NS*, *SN*, *EO*, *OE*) removed.
 - **Names of routes:** from the resolutions, press releases and a study of the AMB, made shorter.
