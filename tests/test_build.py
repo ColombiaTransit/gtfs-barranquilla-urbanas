@@ -43,7 +43,21 @@ class FeedTests(unittest.TestCase):
         for r in b.read("routes"):
             row = register[renamed.get(r["amb_code"], r["amb_code"])]
             used = {int(f["headway_secs"]) for f in self.t["frequencies"] if f["trip_id"] == r["route_id"] + "-weekday"}
-            self.assertEqual(used, {int(row["peak_headway_secs"]), int(row["offpeak_headway_secs"])}, r["route_id"])
+            share = 2 if r["route_id"] == "PT1" else 1  # Two variants share the buses
+            self.assertEqual(used, {share * int(row["peak_headway_secs"]), share * int(row["offpeak_headway_secs"])}, r["route_id"])
+
+    def test_hours_follow_the_companies(self):
+        hours = {}
+        for f in self.t["frequencies"]:
+            pid, day = f["trip_id"].rsplit("-", 1)
+            first, last = hours.get((pid, day), ("99", ""))
+            hours[pid, day] = min(first, f["start_time"][:5]), max(last, f["end_time"][:5])
+        with (ROOT / "research/company_hours.csv").open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                for pid in {"A1": ("A1A", "A1B"), "PT2": ("PT2", "PT2B")}.get(r["route"], (r["route"],)):
+                    self.assertEqual(hours[pid, r["service_id"]], (r["first"], r["last"]), (pid, r["service_id"]))
+        for (pid, day), (_, last) in hours.items():
+            self.assertGreaterEqual(last, "17:30" if day == "sunday" else "19:00", (pid, day))
 
     def beside(self, pid):
         line, i = self.lines[pid], 1
