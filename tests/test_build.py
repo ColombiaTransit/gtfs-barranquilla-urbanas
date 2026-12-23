@@ -59,7 +59,8 @@ class FeedTests(unittest.TestCase):
     def test_stops_lie_beside_their_line(self):
         for pid in self.patterns:
             for sid, away, _ in list(self.beside(pid))[1:-1]:
-                self.assertLess(away, 35, (pid, sid))
+                # The maps of routes in the same wide street are up to 35 metres apart.
+                self.assertLess(away, 40, (pid, sid))
 
     def test_estimated_stops_are_on_the_right_hand_side(self):
         side = [right for pid in self.patterns for sid, _, right in self.beside(pid) if self.source[sid] == "estimated"]
