@@ -3341,7 +3341,7 @@ B1,B1,0,107,SIU_a5720da4-3186-46ef-95aa-bc1ad601562a,28062.3,6735,El Pueblo
 B1,B1,0,108,SIU_2dec6145-5a75-47dc-8c37-56d9480a022d,28257.4,6782,El Pueblo
 B1,B1,0,109,SIU_134764ce-405d-46d8-bb5d-eb0555bcfdf5,28490.0,6838,El Pueblo
 B1,B1,0,110,t-terminal-coolitoral-2,28928.4,6943,El Pueblo
-B2A,B2A,0,1,t-terminal-coolitoral-1,0,0,Calle 72
+B2A,B2A,0,1,t-terminal-coolitoral-7,0,0,Calle 72
 B2A,B2A,0,2,SIU_352648eb-3b4c-4d38-ac1e-4940cca6ce1a,454.2,109,Calle 72
 B2A,B2A,0,3,SIU_63602a80-6448-4003-9658-cdd1a7549486,684.1,164,Calle 72
 B2A,B2A,0,4,SIU_4bc327e8-6a68-4ef3-89de-fba08600e9ad,912.5,219,Calle 72
@@ -3479,7 +3479,7 @@ B2A,B2A,0,135,SIU_5f875c5b-db73-49f1-9137-4f6c651baaea,30529.3,7327,Manuela Belt
 B2A,B2A,0,136,SIU_0c0ab55b-3f70-4451-a0ae-569089e0be5c,30763.4,7383,Manuela Beltrán
 B2A,B2A,0,137,SIU_79f05cc1-cd06-474a-a058-189b67f24fe2,30991.0,7438,Manuela Beltrán
 B2A,B2A,0,138,SIU_12560e8f-a801-4049-ba2f-a288637d052c,31103.5,7465,Manuela Beltrán
-B2A,B2A,0,139,t-terminal-coolitoral-1,31351.7,7524,Manuela Beltrán
+B2A,B2A,0,139,t-terminal-coolitoral-7,31351.7,7524,Manuela Beltrán
 B2B,B2B,0,1,t-terminal-trasalfa-2,0,0,Los Nogales
 B2B,B2B,0,2,e-avenida-portuaria-con-calle-6-1,423.2,102,Los Nogales
 B2B,B2B,0,3,e-carrera-38-cerca-de-avenida-portuaria-1,917.7,220,Los Nogales
@@ -3587,7 +3587,7 @@ B2B,B2B,0,104,e-carrera-38-cerca-de-calle-2-1,30021.4,7205,Barranquillita
 B2B,B2B,0,105,SIU_d0bca57e-eb2c-4121-b739-480745b2352a,30303.5,7273,Barranquillita
 B2B,B2B,0,106,e-avenida-portuaria-con-calle-6-2,30673.1,7362,Barranquillita
 B2B,B2B,0,107,t-terminal-trasalfa-2,31123.0,7470,Barranquillita
-B3,B3,0,1,t-terminal-coolitoral-2,0,0,Centro
+B3,B3,0,1,t-terminal-coolitoral-8,0,0,Centro
 B3,B3,0,2,SIU_5dc11415-5248-465b-bc6f-24958c63736d,223.3,54,Centro
 B3,B3,0,3,SIU_09b89692-fdb0-4b31-90ea-4b999eb47b22,547.4,131,Centro
 B3,B3,0,4,SIU_0294aaec-ad9a-4967-ab97-6201e44fdcc8,1052.0,252,Centro
@@ -3736,7 +3736,7 @@ B3,B3,0,146,SIU_a5720da4-3186-46ef-95aa-bc1ad601562a,31559.6,7574,El Pueblo
 B3,B3,0,147,SIU_2dec6145-5a75-47dc-8c37-56d9480a022d,31755.4,7621,El Pueblo
 B3,B3,0,148,SIU_134764ce-405d-46d8-bb5d-eb0555bcfdf5,31994.6,7679,El Pueblo
 B3,B3,0,149,SIU_55ca3fdb-2987-466f-822e-3c2198cb2ce4,32116.0,7708,El Pueblo
-B3,B3,0,150,t-terminal-coolitoral-2,32359.5,7766,El Pueblo
+B3,B3,0,150,t-terminal-coolitoral-8,32359.5,7766,El Pueblo
 B4,B4,0,1,t-terminal-cootrantico-1,0,0,Galapa
 B4,B4,0,2,e-avenida-portuaria-con-carrera-45-1,373.1,90,Galapa
 B4,B4,0,3,e-avenida-portuaria-con-carrera-48-1,611.3,147,Galapa
@@ -8660,7 +8660,7 @@ C1B,C1B,0,167,e-transversal-1a-4-con-calle-68b-1,47696.6,11447,San Antonio
 C1B,C1B,0,168,e-transversal-1b-sur-con-calle-68b-1,48081.1,11539,San Antonio
 C1B,C1B,0,169,e-calle-68-con-transversal-2-1,48517.8,11644,San Antonio
 C1B,C1B,0,170,t-terminal-cooasoatlan-1,48877.7,11731,San Antonio
-C2,C2,0,1,t-terminal-coochofal-1,0,0,Centro
+C2,C2,0,1,t-terminal-coochofal-3,0,0,Centro
 C2,C2,0,2,SIU_0a27728f-b389-4952-9b29-10ca5265f406,316.0,76,Centro
 C2,C2,0,3,e-carrera-4-con-calle-67b-1,687.4,165,Centro
 C2,C2,0,4,stop_20639,1031.3,248,Centro
@@ -8818,7 +8818,7 @@ C2,C2,0,155,stop_20101,41580.6,9979,Granabastos
 C2,C2,0,156,SIU_19aeb544-9b01-4b50-a800-a73ee3893eb3,41846.4,10043,Granabastos
 C2,C2,0,157,SIU_0fa8fa2f-9090-4824-91ba-5ae870454d9a,42056.5,10094,Granabastos
 C2,C2,0,158,stop_20103,42294.2,10151,Granabastos
-C2,C2,0,159,t-terminal-coochofal-1,42572.0,10217,Granabastos
+C2,C2,0,159,t-terminal-coochofal-3,42572.0,10217,Granabastos
 C2B,C2B,0,1,t-terminal-coochofal-2,0,0,Centro
 C2B,C2B,0,2,SIU_93e128dd-7612-4253-b91c-85e48847708c,242.3,58,Centro
 C2B,C2B,0,3,SIU_d4df4537-1e53-48ab-b420-98128943ff62,497.7,119,Centro
@@ -8961,7 +8961,7 @@ C2B,C2B,0,139,SIU_ba9b64ff-a927-4e87-925e-1d712d63fa3e,28614.0,6867,Los Robles
 C2B,C2B,0,140,SIU_0412d576-72d3-464f-94cd-0afe7f2ba9a9,28772.8,6905,Los Robles
 C2B,C2B,0,141,SIU_26fc4d8c-9185-448c-ab8a-efa82b90e2a2,29030.5,6967,Los Robles
 C2B,C2B,0,142,t-terminal-coochofal-2,29179.3,7003,Los Robles
-C3,C3,0,1,t-terminal-coochofal-1,0,0,Centro
+C3,C3,0,1,t-terminal-coochofal-3,0,0,Centro
 C3,C3,0,2,SIU_0a27728f-b389-4952-9b29-10ca5265f406,285.7,69,Centro
 C3,C3,0,3,stop_20114,804.8,193,Centro
 C3,C3,0,4,stop_20115,1095.4,263,Centro
@@ -9110,8 +9110,8 @@ C3,C3,0,146,stop_20101,37079.8,8899,Granabastos
 C3,C3,0,147,SIU_19aeb544-9b01-4b50-a800-a73ee3893eb3,37345.6,8963,Granabastos
 C3,C3,0,148,SIU_0fa8fa2f-9090-4824-91ba-5ae870454d9a,37555.7,9013,Granabastos
 C3,C3,0,149,stop_20103,37793.5,9070,Granabastos
-C3,C3,0,150,t-terminal-coochofal-1,38056.5,9134,Granabastos
-C4,C4,0,1,t-terminal-coochofal-1,0,0,San Francisco
+C3,C3,0,150,t-terminal-coochofal-3,38056.5,9134,Granabastos
+C4,C4,0,1,t-terminal-coochofal-3,0,0,San Francisco
 C4,C4,0,2,SIU_0a27728f-b389-4952-9b29-10ca5265f406,319.6,77,San Francisco
 C4,C4,0,3,stop_20114,839.9,202,San Francisco
 C4,C4,0,4,stop_20115,1130.6,271,San Francisco
@@ -9279,7 +9279,7 @@ C4,C4,0,165,stop_20101,39060.2,9374,Granabastos
 C4,C4,0,166,SIU_19aeb544-9b01-4b50-a800-a73ee3893eb3,39326.0,9438,Granabastos
 C4,C4,0,167,SIU_0fa8fa2f-9090-4824-91ba-5ae870454d9a,39536.1,9489,Granabastos
 C4,C4,0,168,stop_20103,39773.8,9546,Granabastos
-C4,C4,0,169,t-terminal-coochofal-1,40039.4,9609,Granabastos
+C4,C4,0,169,t-terminal-coochofal-3,40039.4,9609,Granabastos
 C5,C5,0,1,t-terminal-cootrab-1,0,0,Universidades
 C5,C5,0,2,stop_20554,362.8,87,Universidades
 C5,C5,0,3,stop_20848,572.7,137,Universidades
@@ -9916,7 +9916,7 @@ C8,C8,0,149,SIU_24333a6e-56fe-4161-b1b0-a1924b7fdb31,39854.2,9565,Las Nieves
 C8,C8,0,150,SIU_2c92cd81-f3bd-46e1-a2ad-de7a8cc7e3f6,40069.9,9617,Las Nieves
 C8,C8,0,151,e-carrera-23-con-calle-19-1,40416.1,9700,Las Nieves
 C8,C8,0,152,t-terminal-cootransporcar-1,40718.8,9773,Las Nieves
-C9,C9,0,1,t-terminal-coochofal-2,0,0,El Silencio
+C9,C9,0,1,t-terminal-coochofal-4,0,0,El Silencio
 C9,C9,0,2,SIU_ad5ca8a1-9ebe-4ecc-9624-13e34b9ab570,231.1,55,El Silencio
 C9,C9,0,3,SIU_0f4588dc-ec9b-4e8b-925b-b50377635023,417.6,100,El Silencio
 C9,C9,0,4,SIU_132a2138-1620-4768-ac83-16c6f4485c9e,710.8,171,El Silencio
@@ -10054,7 +10054,7 @@ C9,C9,0,135,SIU_c064bba9-8e11-4c1a-849e-11ee2b694181,32033.8,7688,7 de Abril
 C9,C9,0,136,SIU_1b310090-5b40-4788-9e99-fb1968dd5939,32229.9,7735,7 de Abril
 C9,C9,0,137,SIU_21937dc3-4eb6-47ac-915f-a4c155c27564,32447.9,7788,7 de Abril
 C9,C9,0,138,SIU_b32d5d4a-0757-4b96-b12e-7090f079c801,32770.0,7865,7 de Abril
-C9,C9,0,139,t-terminal-coochofal-2,33004.7,7921,7 de Abril
+C9,C9,0,139,t-terminal-coochofal-4,33004.7,7921,7 de Abril
 C11,C11,0,1,t-terminal-sobusa-1,0,0,La Playa
 C11,C11,0,2,stop_20114,345.4,83,La Playa
 C11,C11,0,3,stop_20115,635.4,153,La Playa
@@ -11756,7 +11756,7 @@ C17,C17,0,215,SIU_168f37d3-6fdc-4b77-88df-762cebba8856,58980.8,14155,Malambo
 C17,C17,0,216,SIU_136ee65b-137b-4a77-93c4-02ad482ec8ea,59205.8,14209,Malambo
 C17,C17,0,217,SIU_edfa62d8-9c75-472f-9ee4-fd6900b2f6a4,59408.9,14258,Malambo
 C17,C17,0,218,t-terminal-transmecar-1,59628.1,14311,Malambo
-C18,C18,0,1,t-terminal-coochofal-2,0,0,El Silencio
+C18,C18,0,1,t-terminal-coochofal-4,0,0,El Silencio
 C18,C18,0,2,stop_11353,289.8,70,El Silencio
 C18,C18,0,3,SIU_0f4588dc-ec9b-4e8b-925b-b50377635023,417.6,100,El Silencio
 C18,C18,0,4,SIU_20f8e29e-f347-4b3c-a107-db5008f28e10,539.6,130,El Silencio
@@ -11910,8 +11910,8 @@ C18,C18,0,151,SIU_1b310090-5b40-4788-9e99-fb1968dd5939,31756.8,7622,7 de Abril
 C18,C18,0,152,SIU_21937dc3-4eb6-47ac-915f-a4c155c27564,31974.9,7674,7 de Abril
 C18,C18,0,153,SIU_8ff795fa-e2f4-448e-9581-2b40a373e2b4,32105.2,7705,7 de Abril
 C18,C18,0,154,SIU_b32d5d4a-0757-4b96-b12e-7090f079c801,32297.0,7751,7 de Abril
-C18,C18,0,155,t-terminal-coochofal-2,32531.6,7808,7 de Abril
-C19,C19,0,1,t-terminal-coolitoral-2,0,0,Centro
+C18,C18,0,155,t-terminal-coochofal-4,32531.6,7808,7 de Abril
+C19,C19,0,1,t-terminal-coolitoral-8,0,0,Centro
 C19,C19,0,2,SIU_5dc11415-5248-465b-bc6f-24958c63736d,198.2,48,Centro
 C19,C19,0,3,SIU_09b89692-fdb0-4b31-90ea-4b999eb47b22,522.3,125,Centro
 C19,C19,0,4,SIU_0294aaec-ad9a-4967-ab97-6201e44fdcc8,1026.9,246,Centro
@@ -12038,7 +12038,7 @@ C19,C19,0,124,SIU_a5720da4-3186-46ef-95aa-bc1ad601562a,29298.3,7032,El Pueblo
 C19,C19,0,125,SIU_2dec6145-5a75-47dc-8c37-56d9480a022d,29494.1,7079,El Pueblo
 C19,C19,0,126,SIU_134764ce-405d-46d8-bb5d-eb0555bcfdf5,29729.8,7135,El Pueblo
 C19,C19,0,127,SIU_55ca3fdb-2987-466f-822e-3c2198cb2ce4,29851.2,7164,El Pueblo
-C19,C19,0,128,t-terminal-coolitoral-2,30153.5,7237,El Pueblo
+C19,C19,0,128,t-terminal-coolitoral-8,30153.5,7237,El Pueblo
 C20,C20,0,1,t-terminal-cooasoatlan-1,0,0,Vía 40
 C20,C20,0,2,e-calle-66-con-diagonal-1d-1,340.9,82,Vía 40
 C20,C20,0,3,e-calle-68a-con-calle-67-1,618.6,148,Vía 40
@@ -15125,7 +15125,7 @@ D13,D13,0,165,e-carrera-48-con-calle-23-1,45238.5,10857,Villa Sol
 D13,D13,0,166,SIU_569bf0eb-3f8c-4b4e-bdbd-3c9c5c44058b,45554.4,10933,Villa Sol
 D13,D13,0,167,SIU_912d6807-301f-46b1-9c92-baa84f448056,45790.6,10990,Villa Sol
 D13,D13,0,168,t-terminal-transoledad-1,46115.1,11068,Villa Sol
-D14,D14,0,1,t-terminal-trasalfa-1,0,0,Vía 40
+D14,D14,0,1,t-terminal-trasalfa-3,0,0,Vía 40
 D14,D14,0,2,SIU_1b540f75-89a5-4494-b2f6-1951bf1c3b0b,590.6,142,Vía 40
 D14,D14,0,3,SIU_09b89ab7-44b2-4edd-99e9-6b279589193e,751.7,180,Vía 40
 D14,D14,0,4,SIU_753982fa-dffb-491c-973d-9b3175923ada,1014.4,243,Vía 40
@@ -15346,7 +15346,7 @@ D14,D14,0,218,SIU_0ccbc01e-ef7d-42fb-a67c-48ec7d688c73,52446.8,12587,Malambo
 D14,D14,0,219,SIU_73ccc1d1-de86-4aaa-a197-2fe32dd6a07e,52819.3,12677,Malambo
 D14,D14,0,220,SIU_0f13583c-4b7f-4eee-a78b-668ab1d2cc44,53351.1,12804,Malambo
 D14,D14,0,221,SIU_1b246f8a-f802-415b-9af3-cc6ebbcfc6a5,53507.6,12842,Malambo
-D14,D14,0,222,t-terminal-trasalfa-1,53970.6,12953,Malambo
+D14,D14,0,222,t-terminal-trasalfa-3,53970.6,12953,Malambo
 D15,D15,0,1,t-terminal-trasalfa-1,0,0,Vía 40
 D15,D15,0,2,SIU_1b540f75-89a5-4494-b2f6-1951bf1c3b0b,397.7,95,Vía 40
 D15,D15,0,3,SIU_09b89ab7-44b2-4edd-99e9-6b279589193e,558.8,134,Vía 40
@@ -16606,7 +16606,7 @@ D20,D20,0,132,SIU_6c2dbdd5-9918-456c-8414-a2aa2557bb76,32604.4,7825,7 de Abril
 D20,D20,0,133,SIU_8ff795fa-e2f4-448e-9581-2b40a373e2b4,32867.3,7888,7 de Abril
 D20,D20,0,134,SIU_b32d5d4a-0757-4b96-b12e-7090f079c801,33061.1,7935,7 de Abril
 D20,D20,0,135,t-terminal-coochofal-2,33241.4,7978,7 de Abril
-PT1,PT1,0,1,t-terminal-coolitoral-2,0,0,Centro
+PT1,PT1,0,1,t-terminal-coolitoral-9,0,0,Centro
 PT1,PT1,0,2,SIU_5dc11415-5248-465b-bc6f-24958c63736d,295.7,71,Centro
 PT1,PT1,0,3,SIU_09b89692-fdb0-4b31-90ea-4b999eb47b22,619.7,149,Centro
 PT1,PT1,0,4,SIU_0294aaec-ad9a-4967-ab97-6201e44fdcc8,1124.4,270,Centro
@@ -16818,8 +16818,8 @@ PT1,PT1,0,209,SIU_08e30606-ae8c-4684-8182-346dcda25517,54277.0,13026,El Pueblo
 PT1,PT1,0,210,SIU_70310d42-f57b-46e3-ac5c-f49cd4e030fe,54595.7,13103,El Pueblo
 PT1,PT1,0,211,SIU_9371e44e-13bd-42d6-b023-0afba94f796b,54833.8,13160,El Pueblo
 PT1,PT1,0,212,SIU_3ca6f063-e82b-4b0a-b08d-b2fa90cbeb12,55016.4,13204,El Pueblo
-PT1,PT1,0,213,t-terminal-coolitoral-2,55409.4,13298,El Pueblo
-PT2,PT2,0,1,t-terminal-coolitoral-1,0,0,Universidad del Atlántico
+PT1,PT1,0,213,t-terminal-coolitoral-9,55409.4,13298,El Pueblo
+PT2,PT2,0,1,t-terminal-coolitoral-10,0,0,Universidad del Atlántico
 PT2,PT2,0,2,stop_20554,272.5,65,Universidad del Atlántico
 PT2,PT2,0,3,stop_20848,485.9,117,Universidad del Atlántico
 PT2,PT2,0,4,SIU_73baf060-5c49-40ce-afbc-1d8e27356661,698.5,168,Universidad del Atlántico
@@ -17020,7 +17020,7 @@ PT2,PT2,0,198,SIU_18094c52-ed56-4321-8e71-bf630668d505,52560.7,12615,Soledad
 PT2,PT2,0,199,SIU_a9165294-2ca4-4501-8384-34aae8705185,52872.4,12689,Soledad
 PT2,PT2,0,200,SIU_6189104f-11cc-4206-8e2e-c699f4e903fe,53077.7,12739,Soledad
 PT2,PT2,0,201,SIU_16262bc0-cdaf-4018-b1ca-43b14791d181,53295.9,12791,Soledad
-PT2,PT2,0,202,t-terminal-coolitoral-1,53570.3,12857,Soledad
+PT2,PT2,0,202,t-terminal-coolitoral-10,53570.3,12857,Soledad
 PT2B,PT2B,0,1,t-terminal-coolitoral-6,0,0,Circunvalar
 PT2B,PT2B,0,2,stop_20848,197.0,47,Circunvalar
 PT2B,PT2B,0,3,SIU_3129049f-896d-4cd4-ad5a-30e6c4944262,336.1,81,Circunvalar
@@ -17240,7 +17240,7 @@ PT2B,PT2B,0,216,SIU_a9165294-2ca4-4501-8384-34aae8705185,53554.6,12853,Soledad
 PT2B,PT2B,0,217,SIU_6189104f-11cc-4206-8e2e-c699f4e903fe,53758.6,12902,Soledad
 PT2B,PT2B,0,218,SIU_aa8bcf02-109c-47b4-9a0a-c35692aa285a,53981.5,12956,Soledad
 PT2B,PT2B,0,219,t-terminal-coolitoral-6,54191.0,13006,Soledad
-PT3,PT3,0,1,t-terminal-coolitoral-1,0,0,Universidad del Atlántico
+PT3,PT3,0,1,t-terminal-coolitoral-10,0,0,Universidad del Atlántico
 PT3,PT3,0,2,stop_20554,272.5,65,Universidad del Atlántico
 PT3,PT3,0,3,stop_20848,485.9,117,Universidad del Atlántico
 PT3,PT3,0,4,SIU_73baf060-5c49-40ce-afbc-1d8e27356661,698.5,168,Universidad del Atlántico
@@ -17461,7 +17461,7 @@ PT3,PT3,0,218,SIU_8f541f82-706e-42ce-8230-6cad925bb3b9,53083.2,12740,Soledad
 PT3,PT3,0,219,SIU_a9165294-2ca4-4501-8384-34aae8705185,53154.1,12757,Soledad
 PT3,PT3,0,220,SIU_6189104f-11cc-4206-8e2e-c699f4e903fe,53359.4,12806,Soledad
 PT3,PT3,0,221,SIU_aa8bcf02-109c-47b4-9a0a-c35692aa285a,53583.9,12860,Soledad
-PT3,PT3,0,222,t-terminal-coolitoral-1,53851.9,12924,Soledad
+PT3,PT3,0,222,t-terminal-coolitoral-10,53851.9,12924,Soledad
 PT4,PT4,0,1,t-terminal-coolitoral-5,0,0,Circunvalar - Vía 40
 PT4,PT4,0,2,SIU_1d9c1f28-0437-4c53-b75a-7b60dc866fa1,210.7,51,Circunvalar - Vía 40
 PT4,PT4,0,3,e-calle-30-con-carrera-46-1,424.8,102,Circunvalar - Vía 40

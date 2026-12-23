@@ -47,7 +47,7 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 
 ## Assumptions
 
-- **Last departure at 21:00** for the routes where the poster of 2020 says 18:00 or gives no usable time. No newer list of hours was found. The other routes keep the time of 2020, which can be too early. Examples are A1 to A4 and B18 (16:00), B1 (15:00) and D13 (15:30).
+- **Last departure at 21:00** for the routes where the poster of 2020 says 18:00 or gives no usable time. No newer list of hours was found. The other routes keep the time of 2020, which can be too early: 40 routes end before 20:00. Examples are A1 to A4 and B18 (16:00), B1 (15:00) and D13 (15:30).
 - **Peak:** 07:00-09:00 and 17:00-20:00 on weekdays. The resolutions do not say which hours are peak.
 - **Weekends and public holidays:** the hours of a weekday with the off-peak headway. No source gives a separate service.
 - **Other stops:** {source['estimated']} stops are placed near street crossings where no known stop was found.
