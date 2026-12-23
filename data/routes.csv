@@ -1,0 +1,95 @@
+route_id,agency_id,short_name,name,color,amb_code
+A1A,coolitoral,A1 A,Silencio - Los Nogales - Corredor Universitario - Circunvalar,9E9D24,A1-4106 A
+A1B,coolitoral,A1 B,Silencio - Los Nogales - Corredor Universitario - Vía 40,9E9D24,A1-4106 B
+A2,coolitoral,A2,Vía 40 - Riomar - Villa Carolina - Corredor Universitario,9E9D24,A2-4107
+A3,coolitoral,A3,El Pueblo - Los Nogales - Barlovento,9E9D24,A3-4108
+A4,coolitoral,A4,El Pueblo - Universidades - Riomar - Barlovento,9E9D24,A4-4109
+A5,cootransnorte,A5,La Playa - Miramar - Silencio - Cordialidad,37474F,A5-4110
+A6,cootransnorte,A6,La Playa - Vía 40 - Prado - Centro,37474F,A6-4111
+A7,flotaangulo,A7,Barranquillita - La Pradera - Alameda del Río,1565C0,A7-4112
+A8,flotaroja,A8,La Arboleda - Centro - Calle 84 - Vía 40,2E7D32,A8-4113
+A10A,transdiaz,A10 A,Soledad - Circunvalar - La Paz - Villa Carolina,EF6C00,A10-4114 A
+A10B,transdiaz,A10 B,Soledad - Circunvalar - Calle 84,EF6C00,A10-4114 B
+A11,transdiaz,A11,Soledad - Circunvalar - Malvinas - Ciudad Jardín - Villa Carolina - Centro,EF6C00,A11-4115
+A14,transurbar,A14,Manuela Beltrán - Calle 30 - Centro - Vía 40 - Circunvalar,006064,A14-4116
+A15,coochofal,A15,Granabastos - Soledad 2000 - Calle 30 - Carrera 38 - Calle 84,283593,A15-4159
+A16A,lacarolina,A16 A,Terminal de Transportes - Carrera 38 - Miramar - Alameda del Río,558B2F,A16-4161 A
+A16B,lacarolina,A16 B,Las Gaviotas - Calle 76,558B2F,A16-4161 B
+A18,cootrantico,A18,Barranquillita - Cevillar - Recreo - Universidades,5D4037,A18-4183
+B1,coolitoral,B1,El Pueblo - Calle 72 - Carrera 21,9E9D24,B1-4117
+B2A,coolitoral,B2A,Manuela Beltrán - Calle 30 - Carrera 21 - Calle 72 - Vía 40,9E9D24,B2A-4177
+B2B,trasalfa,B2B,Barranquillita - Calle 72 - Vía 40,00695C,B2-B-4118
+B3,coolitoral,B3,Villas de San Pablo - El Pueblo - Centro,9E9D24,B3-4119
+B4,cootrantico,B4,Barranquillita - Prado - Calle 72 - Nueva Colombia - Cordialidad - Galapa,5D4037,B4-4120
+B5,cootrantico,B5,Barranquillita - Toboganes - Circunvalar - Caribe Verde,5D4037,B5-4121
+B5B,cootrantico,B5B,Barranquillita - Por Fin - La Manga,5D4037,B5-B-4190
+B6,cootrantico,B6,Barranquillita - Prado - Circunvalar - Caribe Verde,5D4037,B6-4122
+B7,cootrantico,B7,Barranquillita - Sourdis - El Bosque - Buenavista,5D4037,B7-4123
+B8,monterrey,B8,Manuela Beltrán - Circunvalar - El Bosque - Campo Alegre - Prado,AD1457,B8-4124
+B9,embusa,B9,Barranquillita - Santuario - Prado - Las Flores,00838F,B9-4125
+B10,lolaya,B10,Manuela Beltrán - La Victoria - El Carmen - Calle 72 - Villa Carolina - La Playa,D84315,B10-4126
+B10B,lolaya,B10B,Manuela Beltrán - Los Manantiales - Los Robles - Cordialidad - Calle 72 - San Vicente,D84315,B10-B-4193
+B11,monterrey,B11,Manuela Beltrán - Villa Estadio - Sourdis - Ciudad Jardín - Villa Carolina,AD1457,B11-4166
+B11B,monterrey,B11B,Manuela Beltrán - Villa Carolina - Zoológico,AD1457,B11-B-4192
+B12,monterrey,B12,Las Flores - Vía 40 - Calle 30 - Carrera 27 - El Bosque - La Paz,AD1457,B12-4127
+B13,sodetrans,B13,Villas de San Pablo - Riomar,827717,B13-4128
+B13B,sodetrans,B13B,Villas de San Pablo - Riomar - Siape,827717,B13-B-4189
+B14,sodetrans,B14,Villas de San Pablo - Buenavista - Villa Carolina,827717,B14-4174
+B15A,sodetrans,B15 A,Villas de San Pablo - La Manga - Centro,827717,B15-4129 A
+B15B,sodetrans,B15 B,Villas de San Pablo - Carrera 38 - Centro,827717,B15-4129 B
+B16,transdiaz,B16,Soledad - Calle 17 - La Paz - Los Olivos - Alameda del Río,EF6C00,B16-4130
+B17,coolitoral,B17,Aeropuerto - Calle 30 - Circunvalar - Makro - Buenavista,9E9D24,B17-4163
+B18A,sobusa,B18 A,Granabastos - Los Cocos - Las Flores - La Playa,33691E,B18-4175 A
+B18B,sobusa,B18 B,Granabastos - Las Flores - La Playa,33691E,B18-4175 B
+B19,trasalianco,B19,Los Robles - Los Almendros - Centro,880E4F,B19-4176
+B20,cootrantico,B20,Barranquillita - La Pradera,5D4037,B20-4180
+B20B,cootrantico,B20B,Barranquillita - Las Colinas,5D4037,B20-B-4191
+C1,cooasoatlan,C1,San Antonio - La Central - Calle 84,E65100,C1-4132
+C1B,cooasoatlan,C1B,San Antonio - Ciudad Jardín - Calle 84,E65100,C1-B-4186
+C2,coochofal,C2,La Central - Circunvalar - Gardenias - Cordialidad - Centro,283593,C2-4133
+C2B,coochofal,C2B,Los Robles - El Campito - Centro,283593,C2-B-4187
+C3,coochofal,C3,Granabastos - El Manantial - Los Robles - Circunvalar - Calle 30 - Centro,283593,C3-4134
+C4,coochofal,C4,Granabastos - El Manantial - Los Robles - Calle 72 - San Francisco,283593,C4-4135
+C5,cootrab,C5,Villa Severa - Las Palmas - Universidades,6A1B9A,C5-4135
+C6,cootrab,C6,Manuela Beltrán - La Arboleda - Las Nieves - Universidades - Vía 40,6A1B9A,C6-4137
+C7,cootransco,C7,El Ferry - Primero de Mayo - Los Trupillos - Calle 72 - Villa Carolina - Centro,0277BD,C7-4138
+C8,cootransporcar,C8,Las Nieves - Rebolo - Calle 72 - La Concepción - Villa Carolina,4E342E,C8-4139
+C9,coochofal,C9,7 de Abril - Cordialidad - Los Andes - Silencio - UCC - Calle 30,283593,C9-4140
+C11,sobusa,C11,Granabastos - Silencio - La Playa,33691E,C11-4168
+C12A,sobusa,C12 A,Granabastos - Manuela Beltrán - Vivero - Paraíso,33691E,C12-4169 A
+C12B,sobusa,C12 B,Granabastos - Las Moras - Vivero - Paraíso,33691E,C12-4169 B
+C13,sobusa,C13,Granabastos - Los Nísperos - Carrera 50 - Paraíso,33691E,C13-4143
+C14,sobusa,C14,Granabastos - Carrera 54 - La Playa,33691E,C14-4170
+C16A,sobusa,C16 A,Granabastos - Manuela Beltrán - Calle 72 - La Playa,33691E,C16-4167 A
+C16B,sobusa,C16 B,Granabastos - Las Moras - Calle 72 - La Playa,33691E,C16-4167 B
+C17,transmecar,C17,Malambo - Vía 40,C62828,C17-4160
+C18,coochofal,C18,7 de Abril - Santo Domingo - Cordialidad - Calle 30 - Silencio - Los Andes,283593,C18-4141
+C19,coolitoral,C19,Villas de San Pablo - El Pueblo - Centro,9E9D24,C19-4178
+C20,cooasoatlan,C20,San Antonio - Villa Katanga - La Arboleda - Las Palmas - Calle 72 - Vía 40,E65100,C20-4181
+C20B,cooasoatlan,C20B,San Antonio - Villa Katanga - Circunvalar - 20 de Julio - Calle 72 - Vía 40,E65100,C20-B-4187
+C21A,sodetrans,C21 A,Soledad 2000 - Calle 30 - Carrera 8 - Corredor Universitario,827717,C21-4182 A
+C21B,sodetrans,C21 B,Soledad 2000 - Circunvalar - Corredor Universitario,827717,C21-4182 B
+D3,cootrasol,D3,San Fernando - American Bar - Las Nieves - Paseo Bolívar - Prado,7B1FA2,D3-4147
+D4,cootrasol,D4,Ciudad Bonita - Las Moras - Calle 30 - Paseo Bolívar - Prado,7B1FA2,D4-4148
+D5,cootrasol,D5,El Edén - Calle 30 - Hipódromo - Paseo Bolívar - Prado,7B1FA2,D5-4149
+D6,lacarolina,D6,Terminal de Transportes - Calle 30 - Centro - La Playa,558B2F,D6-4150
+D7,lacarolina,D7,Terminal de Transportes - Calle 17 - La Playa,558B2F,D7-4151
+D8,lolaya,D8,Manuela Beltrán - Los Puertos - La Victoria - Olaya - La Concepción,D84315,D8-4165
+D9,transmecar,D9,San Bernardo - Soledad - Centro,C62828,D9-4152
+D10,transmecar,D10,Malambo - Caracolí - Centro,C62828,D10-4172
+D11,transmecar,D11,Malambo - Barrio Abajo,C62828,D11-4153
+D12,trasalianco,D12,Malambo - Prado,880E4F,D12-4154
+D13,transoledad,D13,Villa Sol - Soledad - Barranquilla,B71C1C,D13-4155
+D14,trasalfa,D14,Malambo - Barranquillita - Vía 40 (placa roja),00695C,D14-4156
+D15,trasalfa,D15,Malambo - Barranquillita - Pimsa (placa negra),00695C,D15-4157
+D16,transurbar,D16,Villa Estadio - Circunvalar - Vía 40 - Centro,006064,D16-4173
+D17,trasalianco,D17,Malambo - Prado,880E4F,D17-4158
+D18,trasalianco,D18,Ciudad Caribe - Murillo - Circunvalar - Carrera 43 - Calle 76,880E4F,D18-4179
+D19,transurbar,D19,Villa Estadio - Circunvalar - Cordialidad - Centro - Vía 40 - Las Flores,006064,D19-4184
+D20,coochofal,D20,7 de Abril - Cordialidad - Carrera 43 - Calle 84,283593,D20-4185
+PT1,coolitoral,PT1,Villas de San Pablo - Juan Mina - Carrera 38 - Centro,9E9D24,PT1-4101
+PT2,coolitoral,PT2,Soledad - Calle 30 - Vía 40 - Circunvalar - Universidad del Atlántico,9E9D24,PT2-4102
+PT2B,coolitoral,PT2 B,Soledad - Calle 30 - Prado - Circunvalar - Los Manantiales,9E9D24,PT2-4102 B
+PT3,coolitoral,PT3,Soledad - Circunvalar - Universidad del Atlántico - Vía 40 - Calle 30,9E9D24,PT3-4103
+PT4,coolitoral,PT4,Calle 17 - Circunvalar - Vía 40 (circular),9E9D24,PT4-4104
+PT5,coolitoral,PT5,Vía 40 - Circunvalar - Calle 17 (circular),9E9D24,PT5-4105

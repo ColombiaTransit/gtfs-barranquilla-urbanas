@@ -1,0 +1,25 @@
+name: Refresh AMB sources
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2,<3' 'beautifulsoup4>=4,<5' playwright && playwright install --with-deps chromium
+      - name: Route maps
+        run: python scripts/harvest_amb_kmz_routes.py --output build/amb_route_maps
+      - name: Routes and stops in SIU
+        run: python scripts/extract_siu_public_itinerary_stops.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amb-sources
+          path: build/
+          retention-days: 30
