@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install 'requests>=2,<3' 'beautifulsoup4>=4,<5'
+      - run: pip install 'requests>=2,<3' 'beautifulsoup4>=4,<5' playwright && playwright install --with-deps chromium
       - run: python scripts/harvest_amb_kmz_routes.py --output sources/amb/kmz || true
       - run: python scripts/extract_siu_public_itinerary_stops.py || true
       - run: |
