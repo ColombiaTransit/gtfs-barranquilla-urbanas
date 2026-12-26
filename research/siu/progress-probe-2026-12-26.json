@@ -1,0 +1,215 @@
+{
+  "method": "Direct anonymous POST, aggregate progress/passages only",
+  "source": "https://siu.ambq.gov.co/api/pis-gateway/graphql/http",
+  "started_utc": "2026-12-26T16:42:35+00:00",
+  "samples": [
+    {
+      "started_utc": "2026-12-26T16:42:35+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1139213,
+      "result": "ok",
+      "compressed_bytes": 854288,
+      "decompressed_bytes": 4278670,
+      "elapsed_seconds": 6.77,
+      "finished_utc": "2026-12-26T16:42:41+00:00",
+      "sample": 1,
+      "counts": {
+        "regular_itineraries": 34,
+        "static_stop_records": 6624,
+        "numeric_dis": 3623,
+        "routes_all_numeric_dis": 20,
+        "routes_nondecreasing_dis": 20,
+        "services": 170,
+        "started": 53,
+        "dts_values": 2677,
+        "dts_not_future": 2677,
+        "dts_within_5min": 215,
+        "services_with_dts": 52,
+        "services_dts_nondecreasing": 49,
+        "started_with_numeric_td": 53,
+        "started_td_within_route_dis_range": 52,
+        "started_with_td_and_dts": 52,
+        "td_at_or_after_last_dts_stop": 51,
+        "td_dts_next_stop_comparisons": 51,
+        "td_between_last_dts_and_next_stop": 50,
+        "td_between_with_100_source_units_tolerance": 50,
+        "services_dts_prefix_from_first_stop": 10
+      },
+      "source_statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 96,
+        "STARTED": 53,
+        "READY_TO_START": 21
+      },
+      "ts_punctuality": {
+        "null": 117,
+        "SLIGHTLY_AHEAD_OF_TIME": 4,
+        "AHEAD_OF_TIME": 11,
+        "DELAYED": 26,
+        "SLIGHTLY_DELAYED": 8,
+        "ON_TIME": 4
+      },
+      "dis_increment_divided_by_straight_line_m": {
+        "n": 3595,
+        "min": 0.99,
+        "median": 1.003,
+        "p90": 1.296,
+        "max": 22.907
+      },
+      "td_minus_last_dts_stop_dis_started": {
+        "n": 52,
+        "min": -219.0,
+        "median": 0.0,
+        "p90": 277.0,
+        "max": 704.0
+      },
+      "adjacent_dts_intervals_seconds": {
+        "n": 2523,
+        "min": 0.0,
+        "median": 34.9,
+        "p90": 87.0,
+        "max": 5617.0
+      },
+      "adjacent_dts_speed_kmh_if_dis_meters": {
+        "n": 2509,
+        "min": 0.2,
+        "median": 24.5,
+        "p90": 47.8,
+        "max": 208.1
+      },
+      "dts_minus_eta_seconds": {
+        "n": 2677,
+        "min": -5504.8,
+        "median": -7.7,
+        "p90": 1984.2,
+        "max": 13173.2
+      },
+      "ambiguous_service_keys": 0,
+      "ambiguous_stop_keys": 0
+    },
+    {
+      "started_utc": "2026-12-26T16:43:42+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1144121,
+      "result": "ok",
+      "compressed_bytes": 857968,
+      "decompressed_bytes": 4334766,
+      "elapsed_seconds": 3.05,
+      "finished_utc": "2026-12-26T16:43:45+00:00",
+      "sample": 2,
+      "counts": {
+        "regular_itineraries": 34,
+        "static_stop_records": 6624,
+        "numeric_dis": 3623,
+        "routes_all_numeric_dis": 20,
+        "routes_nondecreasing_dis": 20,
+        "services": 173,
+        "started": 53,
+        "dts_values": 2601,
+        "dts_not_future": 2601,
+        "dts_within_5min": 203,
+        "services_with_dts": 51,
+        "services_dts_nondecreasing": 48,
+        "started_with_numeric_td": 53,
+        "started_td_within_route_dis_range": 52,
+        "started_with_td_and_dts": 51,
+        "td_at_or_after_last_dts_stop": 50,
+        "td_dts_next_stop_comparisons": 50,
+        "td_between_last_dts_and_next_stop": 49,
+        "td_between_with_100_source_units_tolerance": 49,
+        "services_dts_prefix_from_first_stop": 9
+      },
+      "source_statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 99,
+        "STARTED": 53,
+        "READY_TO_START": 21
+      },
+      "ts_punctuality": {
+        "null": 120,
+        "SLIGHTLY_AHEAD_OF_TIME": 4,
+        "AHEAD_OF_TIME": 12,
+        "DELAYED": 25,
+        "SLIGHTLY_DELAYED": 7,
+        "ON_TIME": 5
+      },
+      "dis_increment_divided_by_straight_line_m": {
+        "n": 3595,
+        "min": 0.99,
+        "median": 1.003,
+        "p90": 1.296,
+        "max": 22.907
+      },
+      "td_minus_last_dts_stop_dis_started": {
+        "n": 51,
+        "min": -219.0,
+        "median": 0.0,
+        "p90": 205.0,
+        "max": 452.0
+      },
+      "adjacent_dts_intervals_seconds": {
+        "n": 2449,
+        "min": 0.0,
+        "median": 34.0,
+        "p90": 86.0,
+        "max": 5617.0
+      },
+      "adjacent_dts_speed_kmh_if_dis_meters": {
+        "n": 2435,
+        "min": 0.2,
+        "median": 24.9,
+        "p90": 48.2,
+        "max": 208.1
+      },
+      "dts_minus_eta_seconds": {
+        "n": 2601,
+        "min": -5504.8,
+        "median": 23.2,
+        "p90": 2014.2,
+        "max": 13173.2
+      },
+      "ambiguous_service_keys": 0,
+      "ambiguous_stop_keys": 0,
+      "comparison": {
+        "counts": {
+          "matched_started_with_td": 52,
+          "td_unchanged": 27,
+          "td_increased": 25,
+          "previous_dts_still_populated": 2558,
+          "newly_populated_dts": 43,
+          "new_dts_within_observation_interval": 32,
+          "new_dts_before_previous_observation": 11
+        },
+        "td_delta_started": {
+          "n": 52,
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 639.0,
+          "max": 8006.0
+        },
+        "td_change_speed_kmh_if_meters": {
+          "n": 52,
+          "min": 0.0,
+          "median": 0.0,
+          "p90": 36.4,
+          "max": 456.0
+        },
+        "new_dts_age_seconds": {
+          "n": 43,
+          "min": 13.9,
+          "median": 48.9,
+          "p90": 69.9,
+          "max": 167.0
+        },
+        "td_minus_dis_of_new_dts": {
+          "n": 43,
+          "min": 0.0,
+          "median": 176.0,
+          "p90": 418.0,
+          "max": 859.0
+        }
+      }
+    }
+  ],
+  "interval_seconds": 60
+}

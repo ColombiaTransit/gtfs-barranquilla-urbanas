@@ -1,0 +1,1169 @@
+{
+  "method": "Static ID membership only; historical aliases are unconfirmed, no order/geometry/route authority",
+  "regular_itineraries": 34,
+  "source_stop_occurrences": 6624,
+  "direct_stop_id_present": 2900,
+  "candidate_alias_only_present": 3058,
+  "direct_used_in_any_pattern": 2900,
+  "alias_only_used_in_any_pattern": 3058,
+  "itineraries_best_pattern_at_least_70pct": 33,
+  "itineraries_best_pattern_at_least_90pct": 15,
+  "itineraries": [
+    {
+      "siu_itinerary_uuid": "6948fedb-74b6-4a1f-9c33-dcac379a736b",
+      "siu_name": "ALAMEDA DEL RIO",
+      "source_occurrences": 127,
+      "direct_stop_id_present": 64,
+      "candidate_alias_only_present": 57,
+      "direct_used_in_any_pattern": 64,
+      "alias_only_used_in_any_pattern": 57,
+      "historical_amb_candidate": "A7-4112",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A7",
+          "route_id": "A7",
+          "direct": 61,
+          "candidate_alias_only": 52,
+          "total": 113
+        },
+        {
+          "pattern_id": "B5",
+          "route_id": "B5",
+          "direct": 17,
+          "candidate_alias_only": 31,
+          "total": 48
+        },
+        {
+          "pattern_id": "A4",
+          "route_id": "A4",
+          "direct": 20,
+          "candidate_alias_only": 22,
+          "total": 42
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "a1091edb-327c-4cc5-be74-72e378ccb4bb",
+      "siu_name": "CALLE 17",
+      "source_occurrences": 358,
+      "direct_stop_id_present": 165,
+      "candidate_alias_only_present": 167,
+      "direct_used_in_any_pattern": 165,
+      "alias_only_used_in_any_pattern": 167,
+      "historical_amb_candidate": "D7-4151",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D7",
+          "route_id": "D7",
+          "direct": 163,
+          "candidate_alias_only": 164,
+          "total": 327
+        },
+        {
+          "pattern_id": "D6",
+          "route_id": "D6",
+          "direct": 53,
+          "candidate_alias_only": 94,
+          "total": 147
+        },
+        {
+          "pattern_id": "PT2",
+          "route_id": "PT2",
+          "direct": 22,
+          "candidate_alias_only": 39,
+          "total": 61
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "4cc2ed1d-9fcd-440c-8373-84e51f9fc04a",
+      "siu_name": "CALLE 30",
+      "source_occurrences": 353,
+      "direct_stop_id_present": 157,
+      "candidate_alias_only_present": 161,
+      "direct_used_in_any_pattern": 157,
+      "alias_only_used_in_any_pattern": 161,
+      "historical_amb_candidate": "D6-4150",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D6",
+          "route_id": "D6",
+          "direct": 155,
+          "candidate_alias_only": 159,
+          "total": 314
+        },
+        {
+          "pattern_id": "D7",
+          "route_id": "D7",
+          "direct": 58,
+          "candidate_alias_only": 89,
+          "total": 147
+        },
+        {
+          "pattern_id": "PT3",
+          "route_id": "PT3",
+          "direct": 15,
+          "candidate_alias_only": 46,
+          "total": 61
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "88f217f7-c9b5-4174-a03f-74444e346646",
+      "siu_name": "CALLE 30  PRADO  LOS MANTIALES",
+      "source_occurrences": 217,
+      "direct_stop_id_present": 43,
+      "candidate_alias_only_present": 0,
+      "direct_used_in_any_pattern": 43,
+      "alias_only_used_in_any_pattern": 0,
+      "historical_amb_candidate": "",
+      "historical_decision": "",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT2B",
+          "route_id": "PT2B",
+          "direct": 42,
+          "candidate_alias_only": 0,
+          "total": 42
+        },
+        {
+          "pattern_id": "B18B",
+          "route_id": "B18B",
+          "direct": 11,
+          "candidate_alias_only": 0,
+          "total": 11
+        },
+        {
+          "pattern_id": "C3",
+          "route_id": "C3",
+          "direct": 11,
+          "candidate_alias_only": 0,
+          "total": 11
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "34a1ac7c-aa2f-485f-a706-398a2d994d88",
+      "siu_name": "CALLE 72 VIA 40",
+      "source_occurrences": 134,
+      "direct_stop_id_present": 47,
+      "candidate_alias_only_present": 83,
+      "direct_used_in_any_pattern": 47,
+      "alias_only_used_in_any_pattern": 83,
+      "historical_amb_candidate": "B2A-4177",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B2A",
+          "route_id": "B2A",
+          "direct": 47,
+          "candidate_alias_only": 82,
+          "total": 129
+        },
+        {
+          "pattern_id": "D15",
+          "route_id": "D15",
+          "direct": 9,
+          "candidate_alias_only": 51,
+          "total": 60
+        },
+        {
+          "pattern_id": "D14",
+          "route_id": "D14",
+          "direct": 5,
+          "candidate_alias_only": 39,
+          "total": 44
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "1db9b442-5cb5-4de9-a1ee-4ae5faae9485",
+      "siu_name": "CENTRO CIRCUNVALAR",
+      "source_occurrences": 216,
+      "direct_stop_id_present": 57,
+      "candidate_alias_only_present": 136,
+      "direct_used_in_any_pattern": 57,
+      "alias_only_used_in_any_pattern": 136,
+      "historical_amb_candidate": "A14-4116",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A14",
+          "route_id": "A14",
+          "direct": 57,
+          "candidate_alias_only": 134,
+          "total": 191
+        },
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 22,
+          "candidate_alias_only": 84,
+          "total": 106
+        },
+        {
+          "pattern_id": "PT2B",
+          "route_id": "PT2B",
+          "direct": 15,
+          "candidate_alias_only": 55,
+          "total": 70
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "d9f4ff62-7d83-4a57-ae23-a04a845008f3",
+      "siu_name": "CENTRO PUEBLO SAN PABLO",
+      "source_occurrences": 144,
+      "direct_stop_id_present": 63,
+      "candidate_alias_only_present": 66,
+      "direct_used_in_any_pattern": 63,
+      "alias_only_used_in_any_pattern": 66,
+      "historical_amb_candidate": "B3-4119",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B3",
+          "route_id": "B3",
+          "direct": 62,
+          "candidate_alias_only": 65,
+          "total": 127
+        },
+        {
+          "pattern_id": "B5",
+          "route_id": "B5",
+          "direct": 15,
+          "candidate_alias_only": 29,
+          "total": 44
+        },
+        {
+          "pattern_id": "B13B",
+          "route_id": "B13B",
+          "direct": 12,
+          "candidate_alias_only": 19,
+          "total": 31
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "898b90e0-678a-4f86-800d-77e482c4b035",
+      "siu_name": "CIRCULAR",
+      "source_occurrences": 152,
+      "direct_stop_id_present": 69,
+      "candidate_alias_only_present": 78,
+      "direct_used_in_any_pattern": 69,
+      "alias_only_used_in_any_pattern": 78,
+      "historical_amb_candidate": "C18-4141",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C18",
+          "route_id": "C18",
+          "direct": 69,
+          "candidate_alias_only": 78,
+          "total": 147
+        },
+        {
+          "pattern_id": "C9",
+          "route_id": "C9",
+          "direct": 22,
+          "candidate_alias_only": 28,
+          "total": 50
+        },
+        {
+          "pattern_id": "B11B",
+          "route_id": "B11B",
+          "direct": 18,
+          "candidate_alias_only": 20,
+          "total": 38
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "e5d0c488-0326-4c45-aa32-d5710d1cd296",
+      "siu_name": "CIRCUNVALAR CENTRO",
+      "source_occurrences": 230,
+      "direct_stop_id_present": 54,
+      "candidate_alias_only_present": 152,
+      "direct_used_in_any_pattern": 54,
+      "alias_only_used_in_any_pattern": 152,
+      "historical_amb_candidate": "D16-4173",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D16",
+          "route_id": "D16",
+          "direct": 54,
+          "candidate_alias_only": 152,
+          "total": 206
+        },
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 31,
+          "candidate_alias_only": 88,
+          "total": 119
+        },
+        {
+          "pattern_id": "PT3",
+          "route_id": "PT3",
+          "direct": 15,
+          "candidate_alias_only": 84,
+          "total": 99
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "f03a4855-48b9-47e5-a7e1-b1bea56e0445",
+      "siu_name": "CIRCUNVALAR VIA 40",
+      "source_occurrences": 132,
+      "direct_stop_id_present": 22,
+      "candidate_alias_only_present": 108,
+      "direct_used_in_any_pattern": 22,
+      "alias_only_used_in_any_pattern": 108,
+      "historical_amb_candidate": "PT4-4104|PT5-4105",
+      "historical_decision": "candidate_variant_unresolved",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT4",
+          "route_id": "PT4",
+          "direct": 22,
+          "candidate_alias_only": 105,
+          "total": 127
+        },
+        {
+          "pattern_id": "PT3",
+          "route_id": "PT3",
+          "direct": 20,
+          "candidate_alias_only": 96,
+          "total": 116
+        },
+        {
+          "pattern_id": "D16",
+          "route_id": "D16",
+          "direct": 10,
+          "candidate_alias_only": 76,
+          "total": 86
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "2ab246d7-a178-47a7-bc31-ae2e4e626be8",
+      "siu_name": "EL BOSQUE CAMPO ALEGRE",
+      "source_occurrences": 210,
+      "direct_stop_id_present": 145,
+      "candidate_alias_only_present": 60,
+      "direct_used_in_any_pattern": 145,
+      "alias_only_used_in_any_pattern": 60,
+      "historical_amb_candidate": "B8-4124",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B8",
+          "route_id": "B8",
+          "direct": 145,
+          "candidate_alias_only": 60,
+          "total": 205
+        },
+        {
+          "pattern_id": "A11",
+          "route_id": "A11",
+          "direct": 51,
+          "candidate_alias_only": 13,
+          "total": 64
+        },
+        {
+          "pattern_id": "B6",
+          "route_id": "B6",
+          "direct": 27,
+          "candidate_alias_only": 10,
+          "total": 37
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "150f3958-cdd6-478f-a20a-dba5fe2bed79",
+      "siu_name": "EL CAMPITO",
+      "source_occurrences": 148,
+      "direct_stop_id_present": 90,
+      "candidate_alias_only_present": 36,
+      "direct_used_in_any_pattern": 90,
+      "alias_only_used_in_any_pattern": 36,
+      "historical_amb_candidate": "C2-B-4187",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C2B",
+          "route_id": "C2B",
+          "direct": 81,
+          "candidate_alias_only": 36,
+          "total": 117
+        },
+        {
+          "pattern_id": "C3",
+          "route_id": "C3",
+          "direct": 12,
+          "candidate_alias_only": 20,
+          "total": 32
+        },
+        {
+          "pattern_id": "B2A",
+          "route_id": "B2A",
+          "direct": 4,
+          "candidate_alias_only": 19,
+          "total": 23
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "db95a2c3-722f-4e29-a4ab-f70c7ec7de26",
+      "siu_name": "JUAN MINA",
+      "source_occurrences": 170,
+      "direct_stop_id_present": 90,
+      "candidate_alias_only_present": 62,
+      "direct_used_in_any_pattern": 90,
+      "alias_only_used_in_any_pattern": 62,
+      "historical_amb_candidate": "PT1-4101",
+      "historical_decision": "selected_best_coverage",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT1",
+          "route_id": "PT1",
+          "direct": 90,
+          "candidate_alias_only": 61,
+          "total": 151
+        },
+        {
+          "pattern_id": "PT1VSP",
+          "route_id": "PT1",
+          "direct": 23,
+          "candidate_alias_only": 54,
+          "total": 77
+        },
+        {
+          "pattern_id": "C19",
+          "route_id": "C19",
+          "direct": 8,
+          "candidate_alias_only": 26,
+          "total": 34
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "9f519500-e807-440b-99ca-192e841ee7d7",
+      "siu_name": "LAS FLORES CORDIALIDAD",
+      "source_occurrences": 239,
+      "direct_stop_id_present": 161,
+      "candidate_alias_only_present": 75,
+      "direct_used_in_any_pattern": 161,
+      "alias_only_used_in_any_pattern": 75,
+      "historical_amb_candidate": "B12-4127",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B12",
+          "route_id": "B12",
+          "direct": 161,
+          "candidate_alias_only": 73,
+          "total": 234
+        },
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 17,
+          "candidate_alias_only": 39,
+          "total": 56
+        },
+        {
+          "pattern_id": "B18B",
+          "route_id": "B18B",
+          "direct": 20,
+          "candidate_alias_only": 16,
+          "total": 36
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "19bbd43c-6779-4888-84fd-815f2b8f5011",
+      "siu_name": "LAS GAVIOTAS CALLE 76",
+      "source_occurrences": 148,
+      "direct_stop_id_present": 58,
+      "candidate_alias_only_present": 71,
+      "direct_used_in_any_pattern": 58,
+      "alias_only_used_in_any_pattern": 71,
+      "historical_amb_candidate": "A16-4161",
+      "historical_decision": "selected_corrected_kmz_variant",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A16B",
+          "route_id": "A16B",
+          "direct": 55,
+          "candidate_alias_only": 64,
+          "total": 119
+        },
+        {
+          "pattern_id": "A16A",
+          "route_id": "A16A",
+          "direct": 30,
+          "candidate_alias_only": 51,
+          "total": 81
+        },
+        {
+          "pattern_id": "D14",
+          "route_id": "D14",
+          "direct": 6,
+          "candidate_alias_only": 18,
+          "total": 24
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "959c9f39-27af-42b8-aa0b-01fbcf9aac4a",
+      "siu_name": "LAS NIEVES",
+      "source_occurrences": 174,
+      "direct_stop_id_present": 95,
+      "candidate_alias_only_present": 66,
+      "direct_used_in_any_pattern": 95,
+      "alias_only_used_in_any_pattern": 66,
+      "historical_amb_candidate": "C6-4137",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C6",
+          "route_id": "C6",
+          "direct": 92,
+          "candidate_alias_only": 64,
+          "total": 156
+        },
+        {
+          "pattern_id": "C5",
+          "route_id": "C5",
+          "direct": 13,
+          "candidate_alias_only": 34,
+          "total": 47
+        },
+        {
+          "pattern_id": "C12B",
+          "route_id": "C12B",
+          "direct": 13,
+          "candidate_alias_only": 25,
+          "total": 38
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "9850d5a6-2a3c-4f38-851c-cd4660864662",
+      "siu_name": "LAS PALMAS",
+      "source_occurrences": 159,
+      "direct_stop_id_present": 73,
+      "candidate_alias_only_present": 62,
+      "direct_used_in_any_pattern": 73,
+      "alias_only_used_in_any_pattern": 62,
+      "historical_amb_candidate": "C5-4135",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C5",
+          "route_id": "C5",
+          "direct": 70,
+          "candidate_alias_only": 62,
+          "total": 132
+        },
+        {
+          "pattern_id": "C6",
+          "route_id": "C6",
+          "direct": 11,
+          "candidate_alias_only": 31,
+          "total": 42
+        },
+        {
+          "pattern_id": "A1B",
+          "route_id": "A1B",
+          "direct": 13,
+          "candidate_alias_only": 18,
+          "total": 31
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "68f94e0d-6d60-4163-839e-5c7d989c37fa",
+      "siu_name": "LOS ROBLES CALLE 72",
+      "source_occurrences": 125,
+      "direct_stop_id_present": 84,
+      "candidate_alias_only_present": 15,
+      "direct_used_in_any_pattern": 84,
+      "alias_only_used_in_any_pattern": 15,
+      "historical_amb_candidate": "C4-4135",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C4",
+          "route_id": "C4",
+          "direct": 79,
+          "candidate_alias_only": 15,
+          "total": 94
+        },
+        {
+          "pattern_id": "D20",
+          "route_id": "D20",
+          "direct": 24,
+          "candidate_alias_only": 3,
+          "total": 27
+        },
+        {
+          "pattern_id": "C8",
+          "route_id": "C8",
+          "direct": 17,
+          "candidate_alias_only": 9,
+          "total": 26
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "acb3f70c-b5b1-46a8-a5d2-3cebd5755c5d",
+      "siu_name": "MAKRO",
+      "source_occurrences": 174,
+      "direct_stop_id_present": 46,
+      "candidate_alias_only_present": 122,
+      "direct_used_in_any_pattern": 46,
+      "alias_only_used_in_any_pattern": 122,
+      "historical_amb_candidate": "B17-4163",
+      "historical_decision": "strong_base",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B17",
+          "route_id": "B17",
+          "direct": 45,
+          "candidate_alias_only": 122,
+          "total": 167
+        },
+        {
+          "pattern_id": "A10B",
+          "route_id": "A10B",
+          "direct": 24,
+          "candidate_alias_only": 107,
+          "total": 131
+        },
+        {
+          "pattern_id": "A10A",
+          "route_id": "A10A",
+          "direct": 14,
+          "candidate_alias_only": 69,
+          "total": 83
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "9cf147dd-baec-4c78-bc8f-65d663b2e028",
+      "siu_name": "MIRAMAR ALAMEDA DEL RIO",
+      "source_occurrences": 156,
+      "direct_stop_id_present": 45,
+      "candidate_alias_only_present": 88,
+      "direct_used_in_any_pattern": 45,
+      "alias_only_used_in_any_pattern": 88,
+      "historical_amb_candidate": "A16-4161",
+      "historical_decision": "confirmed_base_title",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A16A",
+          "route_id": "A16A",
+          "direct": 37,
+          "candidate_alias_only": 75,
+          "total": 112
+        },
+        {
+          "pattern_id": "A16B",
+          "route_id": "A16B",
+          "direct": 15,
+          "candidate_alias_only": 76,
+          "total": 91
+        },
+        {
+          "pattern_id": "D14",
+          "route_id": "D14",
+          "direct": 3,
+          "candidate_alias_only": 21,
+          "total": 24
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "7dd44716-9a56-40a4-a41b-958f9939b3e0",
+      "siu_name": "PIMSA PLACA NEGRA",
+      "source_occurrences": 231,
+      "direct_stop_id_present": 114,
+      "candidate_alias_only_present": 99,
+      "direct_used_in_any_pattern": 114,
+      "alias_only_used_in_any_pattern": 99,
+      "historical_amb_candidate": "D15-4157",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D15",
+          "route_id": "D15",
+          "direct": 105,
+          "candidate_alias_only": 94,
+          "total": 199
+        },
+        {
+          "pattern_id": "D14",
+          "route_id": "D14",
+          "direct": 39,
+          "candidate_alias_only": 72,
+          "total": 111
+        },
+        {
+          "pattern_id": "D12",
+          "route_id": "D12",
+          "direct": 45,
+          "candidate_alias_only": 58,
+          "total": 103
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "ceba4f5f-6bb9-4c26-9e6d-e2b8cdc8978a",
+      "siu_name": "PUEBLO SAN PABLO CENTRO",
+      "source_occurrences": 121,
+      "direct_stop_id_present": 42,
+      "candidate_alias_only_present": 67,
+      "direct_used_in_any_pattern": 42,
+      "alias_only_used_in_any_pattern": 67,
+      "historical_amb_candidate": "C19-4178",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C19",
+          "route_id": "C19",
+          "direct": 42,
+          "candidate_alias_only": 66,
+          "total": 108
+        },
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 9,
+          "candidate_alias_only": 26,
+          "total": 35
+        },
+        {
+          "pattern_id": "PT1",
+          "route_id": "PT1",
+          "direct": 12,
+          "candidate_alias_only": 22,
+          "total": 34
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "4d2c4fad-472c-4ce3-94d7-fd82e9d7a03d",
+      "siu_name": "RIOMAR AMARILLA",
+      "source_occurrences": 249,
+      "direct_stop_id_present": 143,
+      "candidate_alias_only_present": 95,
+      "direct_used_in_any_pattern": 143,
+      "alias_only_used_in_any_pattern": 95,
+      "historical_amb_candidate": "B13-4128",
+      "historical_decision": "selected_best_supported_candidate",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B13",
+          "route_id": "B13",
+          "direct": 141,
+          "candidate_alias_only": 95,
+          "total": 236
+        },
+        {
+          "pattern_id": "B14",
+          "route_id": "B14",
+          "direct": 74,
+          "candidate_alias_only": 75,
+          "total": 149
+        },
+        {
+          "pattern_id": "B15A",
+          "route_id": "B15A",
+          "direct": 34,
+          "candidate_alias_only": 27,
+          "total": 61
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "053e0dff-c30d-44c0-a2ce-f2a29c47ceaa",
+      "siu_name": "ROJA RIOMAR",
+      "source_occurrences": 238,
+      "direct_stop_id_present": 130,
+      "candidate_alias_only_present": 100,
+      "direct_used_in_any_pattern": 130,
+      "alias_only_used_in_any_pattern": 100,
+      "historical_amb_candidate": "B14-4174",
+      "historical_decision": "strong_base",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B14",
+          "route_id": "B14",
+          "direct": 124,
+          "candidate_alias_only": 97,
+          "total": 221
+        },
+        {
+          "pattern_id": "B13",
+          "route_id": "B13",
+          "direct": 56,
+          "candidate_alias_only": 95,
+          "total": 151
+        },
+        {
+          "pattern_id": "B15B",
+          "route_id": "B15B",
+          "direct": 30,
+          "candidate_alias_only": 23,
+          "total": 53
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "5daf21ca-9a03-4e21-ac15-f7e3a379d02a",
+      "siu_name": "SANTUARIO PRADO",
+      "source_occurrences": 219,
+      "direct_stop_id_present": 131,
+      "candidate_alias_only_present": 69,
+      "direct_used_in_any_pattern": 131,
+      "alias_only_used_in_any_pattern": 69,
+      "historical_amb_candidate": "B9-4125",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B9",
+          "route_id": "B9",
+          "direct": 124,
+          "candidate_alias_only": 69,
+          "total": 193
+        },
+        {
+          "pattern_id": "B18A",
+          "route_id": "B18A",
+          "direct": 15,
+          "candidate_alias_only": 20,
+          "total": 35
+        },
+        {
+          "pattern_id": "B10",
+          "route_id": "B10",
+          "direct": 15,
+          "candidate_alias_only": 16,
+          "total": 31
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "ed844481-39d3-4a70-9cba-0a438d33bca0",
+      "siu_name": "SOLEDAD 2000 CORREDOR UNIVERSITARIO",
+      "source_occurrences": 230,
+      "direct_stop_id_present": 121,
+      "candidate_alias_only_present": 95,
+      "direct_used_in_any_pattern": 121,
+      "alias_only_used_in_any_pattern": 95,
+      "historical_amb_candidate": "C21-4182",
+      "historical_decision": "strong_operational_variant",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "C21B",
+          "route_id": "C21B",
+          "direct": 118,
+          "candidate_alias_only": 93,
+          "total": 211
+        },
+        {
+          "pattern_id": "C21A",
+          "route_id": "C21A",
+          "direct": 44,
+          "candidate_alias_only": 72,
+          "total": 116
+        },
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 15,
+          "candidate_alias_only": 56,
+          "total": 71
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "74423094-02df-4fcc-88e3-402fa0e178e1",
+      "siu_name": "SOLEDAD CALLE 84",
+      "source_occurrences": 168,
+      "direct_stop_id_present": 40,
+      "candidate_alias_only_present": 118,
+      "direct_used_in_any_pattern": 40,
+      "alias_only_used_in_any_pattern": 118,
+      "historical_amb_candidate": "A10-4114",
+      "historical_decision": "strong_operational_variant",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A10B",
+          "route_id": "A10B",
+          "direct": 40,
+          "candidate_alias_only": 118,
+          "total": 158
+        },
+        {
+          "pattern_id": "B17",
+          "route_id": "B17",
+          "direct": 23,
+          "candidate_alias_only": 108,
+          "total": 131
+        },
+        {
+          "pattern_id": "A10A",
+          "route_id": "A10A",
+          "direct": 23,
+          "candidate_alias_only": 71,
+          "total": 94
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "b49a4be1-8015-403c-bfdd-b14804e37101",
+      "siu_name": "SOLEDAD CALLE 84 VILLA CAROLINA",
+      "source_occurrences": 285,
+      "direct_stop_id_present": 130,
+      "candidate_alias_only_present": 138,
+      "direct_used_in_any_pattern": 130,
+      "alias_only_used_in_any_pattern": 138,
+      "historical_amb_candidate": "A10-4114",
+      "historical_decision": "strong_operational_variant",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "A10A",
+          "route_id": "A10A",
+          "direct": 130,
+          "candidate_alias_only": 136,
+          "total": 266
+        },
+        {
+          "pattern_id": "A10B",
+          "route_id": "A10B",
+          "direct": 20,
+          "candidate_alias_only": 76,
+          "total": 96
+        },
+        {
+          "pattern_id": "B17",
+          "route_id": "B17",
+          "direct": 14,
+          "candidate_alias_only": 71,
+          "total": 85
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "5d8f6b5f-4e34-43cc-b08b-cf42e26b4ccc",
+      "siu_name": "VIA 40 CIRCUNVALAR",
+      "source_occurrences": 124,
+      "direct_stop_id_present": 37,
+      "candidate_alias_only_present": 84,
+      "direct_used_in_any_pattern": 37,
+      "alias_only_used_in_any_pattern": 84,
+      "historical_amb_candidate": "PT4-4104|PT5-4105",
+      "historical_decision": "candidate_variant_unresolved",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT5",
+          "route_id": "PT5",
+          "direct": 36,
+          "candidate_alias_only": 82,
+          "total": 118
+        },
+        {
+          "pattern_id": "PT2B",
+          "route_id": "PT2B",
+          "direct": 32,
+          "candidate_alias_only": 66,
+          "total": 98
+        },
+        {
+          "pattern_id": "PT2",
+          "route_id": "PT2",
+          "direct": 29,
+          "candidate_alias_only": 59,
+          "total": 88
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "40b75eda-ff0e-433d-9d16-17398b517d38",
+      "siu_name": "VIA 40 MURILLO",
+      "source_occurrences": 211,
+      "direct_stop_id_present": 57,
+      "candidate_alias_only_present": 139,
+      "direct_used_in_any_pattern": 57,
+      "alias_only_used_in_any_pattern": 139,
+      "historical_amb_candidate": "PT3-4103",
+      "historical_decision": "strong_base",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT3",
+          "route_id": "PT3",
+          "direct": 53,
+          "candidate_alias_only": 135,
+          "total": 188
+        },
+        {
+          "pattern_id": "PT4",
+          "route_id": "PT4",
+          "direct": 21,
+          "candidate_alias_only": 99,
+          "total": 120
+        },
+        {
+          "pattern_id": "D16",
+          "route_id": "D16",
+          "direct": 20,
+          "candidate_alias_only": 84,
+          "total": 104
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "1c435034-9e6c-4b2d-a348-77a393ce143f",
+      "siu_name": "VIA 4O PLACA ROJA",
+      "source_occurrences": 221,
+      "direct_stop_id_present": 84,
+      "candidate_alias_only_present": 117,
+      "direct_used_in_any_pattern": 84,
+      "alias_only_used_in_any_pattern": 117,
+      "historical_amb_candidate": "D14-4156",
+      "historical_decision": "accepted_provisional_from_staged",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D14",
+          "route_id": "D14",
+          "direct": 72,
+          "candidate_alias_only": 109,
+          "total": 181
+        },
+        {
+          "pattern_id": "D15",
+          "route_id": "D15",
+          "direct": 46,
+          "candidate_alias_only": 67,
+          "total": 113
+        },
+        {
+          "pattern_id": "D12",
+          "route_id": "D12",
+          "direct": 37,
+          "candidate_alias_only": 61,
+          "total": 98
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "f0ce8b6d-6d9b-41ee-88ec-15bd1bee9724",
+      "siu_name": "VILLA CAROLINA ZOOLOGICO",
+      "source_occurrences": 139,
+      "direct_stop_id_present": 134,
+      "candidate_alias_only_present": 2,
+      "direct_used_in_any_pattern": 134,
+      "alias_only_used_in_any_pattern": 2,
+      "historical_amb_candidate": "B11-B-4192",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "B11",
+          "route_id": "B11",
+          "direct": 125,
+          "candidate_alias_only": 2,
+          "total": 127
+        },
+        {
+          "pattern_id": "B11B",
+          "route_id": "B11B",
+          "direct": 45,
+          "candidate_alias_only": 0,
+          "total": 45
+        },
+        {
+          "pattern_id": "B7",
+          "route_id": "B7",
+          "direct": 14,
+          "candidate_alias_only": 0,
+          "total": 14
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "97c55720-ca1c-4b3d-81a8-140c0478dd76",
+      "siu_name": "VILLA ESTADIO LAS FLORES",
+      "source_occurrences": 281,
+      "direct_stop_id_present": 59,
+      "candidate_alias_only_present": 196,
+      "direct_used_in_any_pattern": 59,
+      "alias_only_used_in_any_pattern": 196,
+      "historical_amb_candidate": "D19-4184",
+      "historical_decision": "accepted_provisional_from_staged_strong",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "D19",
+          "route_id": "D19",
+          "direct": 58,
+          "candidate_alias_only": 195,
+          "total": 253
+        },
+        {
+          "pattern_id": "D16",
+          "route_id": "D16",
+          "direct": 34,
+          "candidate_alias_only": 86,
+          "total": 120
+        },
+        {
+          "pattern_id": "A14",
+          "route_id": "A14",
+          "direct": 27,
+          "candidate_alias_only": 79,
+          "total": 106
+        }
+      ]
+    },
+    {
+      "siu_itinerary_uuid": "002b9fa0-a432-441e-b0c6-8e72843719b2",
+      "siu_name": "VILLA SAN PABLO",
+      "source_occurrences": 141,
+      "direct_stop_id_present": 50,
+      "candidate_alias_only_present": 74,
+      "direct_used_in_any_pattern": 50,
+      "alias_only_used_in_any_pattern": 74,
+      "historical_amb_candidate": "",
+      "historical_decision": "unmapped_pending_distinct_route_evidence",
+      "top_pattern_candidates": [
+        {
+          "pattern_id": "PT1VSP",
+          "route_id": "PT1",
+          "direct": 50,
+          "candidate_alias_only": 73,
+          "total": 123
+        },
+        {
+          "pattern_id": "PT1",
+          "route_id": "PT1",
+          "direct": 28,
+          "candidate_alias_only": 52,
+          "total": 80
+        },
+        {
+          "pattern_id": "B3",
+          "route_id": "B3",
+          "direct": 10,
+          "candidate_alias_only": 19,
+          "total": 29
+        }
+      ]
+    }
+  ]
+}

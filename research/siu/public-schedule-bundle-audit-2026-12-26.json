@@ -1,0 +1,72 @@
+{
+  "scope": "Two public entry scripts and four route-specific lazy chunks observed in HTML/runtime and main bundle; static text scan only; no protected operation invoked.",
+  "assets": [
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/11.9e070ff4.chunk.js",
+      "bytes": 2076255,
+      "sha256": "b0db521f8f8a7c9d79338816f1ca7ec52fcc7299f2279aa8bb7a33ff46a236b0",
+      "transit_operation_candidates": []
+    },
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/2.983e35a1.chunk.js",
+      "bytes": 15238,
+      "sha256": "4ab86ad3f1b5cd0d7ea11146bd9ab22889ec1c53521e05d9e0a2be62c79f2c0f",
+      "transit_operation_candidates": []
+    },
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/32.17425079.chunk.js",
+      "bytes": 243469,
+      "sha256": "2186e7c8bbc65150299269c5ec2eeb24553088d0b6ee2e2a6ba4d2bf79c7b291",
+      "transit_operation_candidates": []
+    },
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/37.4ac577f1.chunk.js",
+      "bytes": 41645,
+      "sha256": "ff0087cba2bf66114b76335a8a5a1f59514f6cae55666192a461506897bdbf2d",
+      "transit_operation_candidates": [
+        {
+          "type": "query",
+          "name": "ServiceMngCompressedItineraryListing"
+        },
+        {
+          "type": "subscription",
+          "name": "onServiceMngPisScheduleModified"
+        }
+      ]
+    },
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/7.fec28c5e.chunk.js",
+      "bytes": 65135,
+      "sha256": "1c24c48a5f72f8474718cd3df79a31a70aa7fad9c39cc411ef036a3aa954e27e",
+      "transit_operation_candidates": []
+    },
+    {
+      "public_asset": "https://siu.ambq.gov.co/siu/static/js/main.3437e7aa.chunk.js",
+      "bytes": 307072,
+      "sha256": "863f581226b2f4a85d611d292d726c61c1ae0267cc95a3b1a806df79c3c5c9a7",
+      "transit_operation_candidates": []
+    }
+  ],
+  "source_behavior": {
+    "progress": "static stop dis minus service td, ascending remaining distance, filter td>=0",
+    "punctuality_enum": [
+      "DELAYED",
+      "SLIGHTLY_DELAYED",
+      "ON_TIME",
+      "SLIGHTLY_AHEAD_OF_TIME",
+      "AHEAD_OF_TIME",
+      "NOT_APPLICABLE"
+    ],
+    "passage": "UI recognizes truthy dts and excludes already passed stop predictions based on latest marked ETA",
+    "refresh": "no-cache listing; initial load, explicit refresh and effect depending on schedule metadata subscription; no interval timer in route chunk",
+    "subscription_fields": [
+      "id",
+      "organizationId",
+      "name",
+      "description",
+      "active",
+      "metadata"
+    ]
+  },
+  "limitations": "No smaller public transit query or GPS feed found in these six assets; name scan does not prove absence elsewhere. No subscription invoked."
+}
