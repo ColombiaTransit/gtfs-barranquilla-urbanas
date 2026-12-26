@@ -1,0 +1,687 @@
+{
+  "method": "Direct anonymous POST, no browser, no cookies, no credentials",
+  "source": "https://siu.ambq.gov.co/api/pis-gateway/graphql/http",
+  "operation": "ServiceMngCompressedItineraryListing",
+  "organization_id": "11faeccb-148a-49ce-920b-33ac5807c2af",
+  "sample_target": 3,
+  "interval_seconds": 60,
+  "started_utc": "2026-12-26T16:28:18+00:00",
+  "samples": [
+    {
+      "started_utc": "2026-12-26T16:28:18+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1106281,
+      "result": "ok",
+      "compressed_bytes": 829588,
+      "decompressed_bytes": 4117674,
+      "elapsed_seconds": 9.59,
+      "finished_utc": "2026-12-26T16:28:28+00:00",
+      "sample": 1,
+      "itineraries": 37,
+      "regular_itineraries": 34,
+      "excluded_test_itineraries": 3,
+      "service_records": 162,
+      "distinct_nonempty_vin_values": 135,
+      "service_records_with_vin": 162,
+      "unambiguous_service_keys": 162,
+      "ambiguous_service_keys": 0,
+      "service_stop_records": 29747,
+      "ambiguous_service_stop_keys": 0,
+      "stop_id_matching": {
+        "with_id": 29747,
+        "id_matches_parent_itinerary": 29747
+      },
+      "statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 96,
+        "STARTED": 47,
+        "READY_TO_START": 19
+      },
+      "service_fields": {
+        "id": {
+          "types": {
+            "str": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vin": {
+          "types": {
+            "str": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vp": {
+          "types": {
+            "str": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "s": {
+          "types": {
+            "str": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "ts": {
+          "types": {
+            "NoneType": 115,
+            "str": 47
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "td": {
+          "types": {
+            "int": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {
+            "zero": 116,
+            "3600_to_86400": 42,
+            "60_to_3600": 4
+          }
+        },
+        "itt": {
+          "types": {
+            "str": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "newETA": {
+          "types": {
+            "NoneType": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "arrivedTimeStamp": {
+          "types": {
+            "NoneType": 162
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "service_stop_fields": {
+        "id": {
+          "types": {
+            "str": 29747
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "eta": {
+          "types": {
+            "int": 29747
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 29747
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 10395,
+            "past_5m_to_1h": 7546,
+            "past_0_to_5m": 800,
+            "future_0_to_5m": 793,
+            "future_5m_to_1h": 6515,
+            "future_1h_to_24h": 3698
+          },
+          "non_epoch_numeric_buckets": {}
+        },
+        "realETA": {
+          "types": {
+            "NoneType": 29747
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "dts": {
+          "types": {
+            "NoneType": 27546,
+            "int": 2201
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 2201
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 652,
+            "past_5m_to_1h": 1365,
+            "past_0_to_5m": 184
+          },
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "newETA_eta": {
+        "types": {},
+        "plausible_epoch_units": {},
+        "relative_time_buckets": {},
+        "non_epoch_numeric_buckets": {}
+      },
+      "vp_shapes": {
+        "non_coordinate_shape": 162
+      },
+      "eta_realETA_numeric_pairs": 0,
+      "eta_realETA_equal_pairs": 0
+    },
+    {
+      "started_utc": "2026-12-26T16:29:28+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1109677,
+      "result": "ok",
+      "compressed_bytes": 832136,
+      "decompressed_bytes": 4146613,
+      "elapsed_seconds": 6.01,
+      "finished_utc": "2026-12-26T16:29:34+00:00",
+      "sample": 2,
+      "itineraries": 37,
+      "regular_itineraries": 34,
+      "excluded_test_itineraries": 3,
+      "service_records": 164,
+      "distinct_nonempty_vin_values": 137,
+      "service_records_with_vin": 164,
+      "unambiguous_service_keys": 164,
+      "ambiguous_service_keys": 0,
+      "service_stop_records": 30013,
+      "ambiguous_service_stop_keys": 0,
+      "stop_id_matching": {
+        "with_id": 30013,
+        "id_matches_parent_itinerary": 30013
+      },
+      "statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 95,
+        "STARTED": 48,
+        "READY_TO_START": 21
+      },
+      "service_fields": {
+        "id": {
+          "types": {
+            "str": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vin": {
+          "types": {
+            "str": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vp": {
+          "types": {
+            "str": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "s": {
+          "types": {
+            "str": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "ts": {
+          "types": {
+            "NoneType": 115,
+            "str": 49
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "td": {
+          "types": {
+            "int": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {
+            "zero": 117,
+            "3600_to_86400": 42,
+            "60_to_3600": 5
+          }
+        },
+        "itt": {
+          "types": {
+            "str": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "newETA": {
+          "types": {
+            "NoneType": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "arrivedTimeStamp": {
+          "types": {
+            "NoneType": 164
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "service_stop_fields": {
+        "id": {
+          "types": {
+            "str": 30013
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "eta": {
+          "types": {
+            "int": 30013
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 30013
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 10348,
+            "past_5m_to_1h": 7632,
+            "past_0_to_5m": 805,
+            "future_0_to_5m": 812,
+            "future_5m_to_1h": 6714,
+            "future_1h_to_24h": 3702
+          },
+          "non_epoch_numeric_buckets": {}
+        },
+        "realETA": {
+          "types": {
+            "NoneType": 30013
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "dts": {
+          "types": {
+            "NoneType": 27757,
+            "int": 2256
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 2256
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 670,
+            "past_5m_to_1h": 1390,
+            "past_0_to_5m": 196
+          },
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "newETA_eta": {
+        "types": {},
+        "plausible_epoch_units": {},
+        "relative_time_buckets": {},
+        "non_epoch_numeric_buckets": {}
+      },
+      "vp_shapes": {
+        "non_coordinate_shape": 164
+      },
+      "eta_realETA_numeric_pairs": 0,
+      "eta_realETA_equal_pairs": 0,
+      "changes_vs_previous_successful_sample": {
+        "services": {
+          "matched": 162,
+          "new": 2,
+          "missing": 0,
+          "field_changes": {
+            "id": {
+              "both_nonnull": 162,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "vin": {
+              "both_nonnull": 162,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "vp": {
+              "both_nonnull": 162,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "s": {
+              "both_nonnull": 162,
+              "changed_nonnull": 2,
+              "changed_presence": 0
+            },
+            "ts": {
+              "both_nonnull": 47,
+              "changed_nonnull": 5,
+              "changed_presence": 2
+            },
+            "td": {
+              "both_nonnull": 162,
+              "changed_nonnull": 29,
+              "changed_presence": 0
+            },
+            "itt": {
+              "both_nonnull": 162,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "newETA": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "arrivedTimeStamp": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            }
+          }
+        },
+        "service_stops": {
+          "matched": 29747,
+          "new": 266,
+          "missing": 0,
+          "field_changes": {
+            "id": {
+              "both_nonnull": 29747,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "eta": {
+              "both_nonnull": 29747,
+              "changed_nonnull": 2753,
+              "changed_presence": 0
+            },
+            "realETA": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "dts": {
+              "both_nonnull": 2201,
+              "changed_nonnull": 0,
+              "changed_presence": 55
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_utc": "2026-12-26T16:30:35+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1130801,
+      "result": "ok",
+      "compressed_bytes": 847980,
+      "decompressed_bytes": 4213202,
+      "elapsed_seconds": 5.15,
+      "finished_utc": "2026-12-26T16:30:40+00:00",
+      "sample": 3,
+      "itineraries": 37,
+      "regular_itineraries": 34,
+      "excluded_test_itineraries": 3,
+      "service_records": 167,
+      "distinct_nonempty_vin_values": 140,
+      "service_records_with_vin": 167,
+      "unambiguous_service_keys": 167,
+      "ambiguous_service_keys": 0,
+      "service_stop_records": 30643,
+      "ambiguous_service_stop_keys": 0,
+      "stop_id_matching": {
+        "with_id": 30643,
+        "id_matches_parent_itinerary": 30643
+      },
+      "statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 97,
+        "STARTED": 50,
+        "READY_TO_START": 20
+      },
+      "service_fields": {
+        "id": {
+          "types": {
+            "str": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vin": {
+          "types": {
+            "str": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vp": {
+          "types": {
+            "str": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "s": {
+          "types": {
+            "str": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "ts": {
+          "types": {
+            "NoneType": 117,
+            "str": 50
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "td": {
+          "types": {
+            "int": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {
+            "zero": 118,
+            "3600_to_86400": 42,
+            "60_to_3600": 7
+          }
+        },
+        "itt": {
+          "types": {
+            "str": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "newETA": {
+          "types": {
+            "NoneType": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "arrivedTimeStamp": {
+          "types": {
+            "NoneType": 167
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "service_stop_fields": {
+        "id": {
+          "types": {
+            "str": 30643
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "eta": {
+          "types": {
+            "int": 30643
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 30643
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 10618,
+            "past_5m_to_1h": 7675,
+            "past_0_to_5m": 814,
+            "future_0_to_5m": 824,
+            "future_5m_to_1h": 6760,
+            "future_1h_to_24h": 3952
+          },
+          "non_epoch_numeric_buckets": {}
+        },
+        "realETA": {
+          "types": {
+            "NoneType": 30643
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "dts": {
+          "types": {
+            "NoneType": 28348,
+            "int": 2295
+          },
+          "plausible_epoch_units": {
+            "milliseconds": 2295
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 694,
+            "past_5m_to_1h": 1408,
+            "past_0_to_5m": 193
+          },
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "newETA_eta": {
+        "types": {},
+        "plausible_epoch_units": {},
+        "relative_time_buckets": {},
+        "non_epoch_numeric_buckets": {}
+      },
+      "vp_shapes": {
+        "non_coordinate_shape": 167
+      },
+      "eta_realETA_numeric_pairs": 0,
+      "eta_realETA_equal_pairs": 0,
+      "changes_vs_previous_successful_sample": {
+        "services": {
+          "matched": 164,
+          "new": 3,
+          "missing": 0,
+          "field_changes": {
+            "id": {
+              "both_nonnull": 164,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "vin": {
+              "both_nonnull": 164,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "vp": {
+              "both_nonnull": 164,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "s": {
+              "both_nonnull": 164,
+              "changed_nonnull": 1,
+              "changed_presence": 0
+            },
+            "ts": {
+              "both_nonnull": 49,
+              "changed_nonnull": 1,
+              "changed_presence": 0
+            },
+            "td": {
+              "both_nonnull": 164,
+              "changed_nonnull": 23,
+              "changed_presence": 0
+            },
+            "itt": {
+              "both_nonnull": 164,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "newETA": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "arrivedTimeStamp": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            }
+          }
+        },
+        "service_stops": {
+          "matched": 30013,
+          "new": 630,
+          "missing": 0,
+          "field_changes": {
+            "id": {
+              "both_nonnull": 30013,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "eta": {
+              "both_nonnull": 30013,
+              "changed_nonnull": 1835,
+              "changed_presence": 0
+            },
+            "realETA": {
+              "both_nonnull": 0,
+              "changed_nonnull": 0,
+              "changed_presence": 0
+            },
+            "dts": {
+              "both_nonnull": 2256,
+              "changed_nonnull": 0,
+              "changed_presence": 38
+            }
+          }
+        }
+      }
+    }
+  ],
+  "finished_utc": "2026-12-26T16:30:41+00:00"
+}
