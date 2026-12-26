@@ -1,0 +1,211 @@
+{
+  "method": "Direct anonymous POST, no browser, no cookies, no credentials",
+  "source": "https://siu.ambq.gov.co/api/pis-gateway/graphql/http",
+  "operation": "ServiceMngCompressedItineraryListing",
+  "organization_id": "11faeccb-148a-49ce-920b-33ac5807c2af",
+  "sample_target": 1,
+  "interval_seconds": 60,
+  "started_utc": "2026-12-26T16:31:41+00:00",
+  "samples": [
+    {
+      "started_utc": "2026-12-26T16:31:41+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 1132069,
+      "result": "ok",
+      "compressed_bytes": 848931,
+      "decompressed_bytes": 4236172,
+      "elapsed_seconds": 6.55,
+      "finished_utc": "2026-12-26T16:31:48+00:00",
+      "sample": 1,
+      "itineraries": 37,
+      "regular_itineraries": 34,
+      "excluded_test_itineraries": 3,
+      "service_records": 168,
+      "distinct_nonempty_vin_values": 140,
+      "service_records_with_vin": 168,
+      "unambiguous_service_keys": 168,
+      "ambiguous_service_keys": 0,
+      "service_stop_records": 30871,
+      "ambiguous_service_stop_keys": 0,
+      "stop_id_matching": {
+        "with_id": 30871,
+        "id_matches_parent_itinerary": 30871
+      },
+      "statuses": {
+        "WAITING_TO_ARRIVE_TO_STARTING_POINT": 98,
+        "STARTED": 49,
+        "READY_TO_START": 21
+      },
+      "service_fields": {
+        "id": {
+          "types": {
+            "str": 168
+          },
+          "string_formats": {
+            "other_string": 168
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vin": {
+          "types": {
+            "str": 168
+          },
+          "string_formats": {
+            "digits": 168
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "vp": {
+          "types": {
+            "str": 168
+          },
+          "string_formats": {
+            "three_letters_three_digits": 168
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "s": {
+          "types": {
+            "str": 168
+          },
+          "string_formats": {
+            "other_string": 168
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "ts": {
+          "types": {
+            "NoneType": 119,
+            "str": 49
+          },
+          "string_formats": {
+            "other_string": 49
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "td": {
+          "types": {
+            "int": 168
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {
+            "zero": 120,
+            "3600_to_86400": 42,
+            "60_to_3600": 6
+          }
+        },
+        "itt": {
+          "types": {
+            "str": 168
+          },
+          "string_formats": {
+            "other_string": 168
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "newETA": {
+          "types": {
+            "NoneType": 168
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "arrivedTimeStamp": {
+          "types": {
+            "NoneType": 168
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "service_stop_fields": {
+        "id": {
+          "types": {
+            "str": 30871
+          },
+          "string_formats": {
+            "uuid_like": 30871
+          },
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "eta": {
+          "types": {
+            "int": 30871
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {
+            "milliseconds": 30871
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 10692,
+            "past_5m_to_1h": 7697,
+            "past_0_to_5m": 821,
+            "future_0_to_5m": 816,
+            "future_5m_to_1h": 6793,
+            "future_1h_to_24h": 4052
+          },
+          "non_epoch_numeric_buckets": {}
+        },
+        "realETA": {
+          "types": {
+            "NoneType": 30871
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {},
+          "relative_time_buckets": {},
+          "non_epoch_numeric_buckets": {}
+        },
+        "dts": {
+          "types": {
+            "NoneType": 28619,
+            "int": 2252
+          },
+          "string_formats": {},
+          "plausible_epoch_units": {
+            "milliseconds": 2252
+          },
+          "relative_time_buckets": {
+            "past_1h_to_24h": 668,
+            "past_5m_to_1h": 1385,
+            "past_0_to_5m": 199
+          },
+          "non_epoch_numeric_buckets": {}
+        }
+      },
+      "newETA_eta": {
+        "types": {},
+        "string_formats": {},
+        "plausible_epoch_units": {},
+        "relative_time_buckets": {},
+        "non_epoch_numeric_buckets": {}
+      },
+      "vp_shapes": {
+        "non_coordinate_shape": 168
+      },
+      "eta_realETA_numeric_pairs": 0,
+      "eta_realETA_equal_pairs": 0
+    }
+  ],
+  "finished_utc": "2026-12-26T16:31:48+00:00"
+}
