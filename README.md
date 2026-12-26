@@ -27,6 +27,8 @@ This writes `build/gtfs-barranquilla-urbanas.zip` from the tables in `data/`. Th
 
 ## Research
 
+- **[SIU GTFS Realtime research handover](research/siu/GTFS-RT-HANDOVER.md)** — current findings, evidence and remaining work; no production realtime feed yet.
+
 - [Route maps](research/amb_route_maps/), [stops and routes of SIU](research/siu/) and [data from the resolutions](research/amb_resolutions/)
 - [Headway per route, with the source](research/route_service.csv). The hours in this table are from the posters of 2020
 - [Hours published by the companies](research/company_hours.csv)
